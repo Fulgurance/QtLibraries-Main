@@ -8,7 +8,11 @@ class Target < ISM::Software
     def configure
         super
 
-        runCmakeCommand(arguments:      "-B #{buildDirectoryPath}   \
+        runCmakeCommand(arguments:      "-DCMAKE_INSTALL_PREFIX=/usr        \
+                                        -DCMAKE_BUILD_TYPE=Release          \
+                                        -DBUILD_TESTING=OFF                 \
+                                        -DCMAKE_POLICY_VERSION_MINIMUM=3.5  \
+                                        -B #{buildDirectoryPath}            \
                                         -G Ninja",
                         path:           mainWorkDirectoryPath)
     end
