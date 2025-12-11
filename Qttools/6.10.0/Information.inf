@@ -13,7 +13,6 @@ WEBSITE
 DEPENDENCIES
         @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
         @ProgrammingLanguages-Main:Llvm>=18.1.8(Clang)
-        @QtLibraries-Main:Qttools-Litehtml>=0.9.0
 KERNELDEPENDENCIES
 OPTIONS
     name: Assistant
