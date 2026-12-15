@@ -56,7 +56,6 @@ OPTIONS
 
     name: Cups
     description: Enable cups support
-    active: false
     dependencies:
         @Utilities-Main:Cups>=2.4.6
     kernelDependencies:
@@ -69,5 +68,5 @@ OPTIONS
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
