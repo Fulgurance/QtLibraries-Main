@@ -1,0 +1,18 @@
+ID
+    0102-Fix-potential-leak-of-QPropertyAnimation-in-QLineEdi
+AUTHOR
+    Milian Wolff <milian.wolff@kdab.com>
+DATE
+    2024-01-04
+TITLE
+    Fix potential leak of QPropertyAnimation in QLineEditIconButton
+DESCRIPTION
+    Changes src/widgets/widgets/qlineedit_p.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cff11e3b2f8f480fe0b39295c79151ffa3310b46cd51ac084d45af67bc7eda687da8f47d596e15ad8230c4739a61803c7dd4252ad5a0b490f3bdef3fa8ee801b
+ORDER
+    1020
+STRIPLEVEL
+    1

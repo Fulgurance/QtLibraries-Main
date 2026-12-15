@@ -1,0 +1,18 @@
+ID
+    0101-QBitArray-correct-inline-keyword
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-01-29
+TITLE
+    QBitArray: correct inline keyword
+DESCRIPTION
+    Changes src/corelib/tools/qbitarray.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    98914c3867330426615c8c3ba22d511c2a48ca5581f3a6b4f5c1c1de0da82553e30f56c489adc4bf6c5882758b20544c60cd854d46a6ca5c27d4749c45779808
+ORDER
+    1010
+STRIPLEVEL
+    1

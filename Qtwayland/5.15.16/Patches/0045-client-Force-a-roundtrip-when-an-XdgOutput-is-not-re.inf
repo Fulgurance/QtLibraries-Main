@@ -1,0 +1,18 @@
+ID
+    0045-client-Force-a-roundtrip-when-an-XdgOutput-is-not-re
+AUTHOR
+    Marco Martin <notmart@gmail.com>
+DATE
+    2023-02-24
+TITLE
+    client: Force a roundtrip when an XdgOutput is not ready yet
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, tests/auto/client/shared/coreprotocol.cpp, tests/auto/client/shared/coreprotocol.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6f57559a6dad9193b22fd67c433626b9cd57ab2cbd5268aff43d64b114d14fbeed70c83fd39cf96e0ae72d02ace5e7c78b4241016df8b49b8d8b29423029281c
+ORDER
+    450
+STRIPLEVEL
+    1

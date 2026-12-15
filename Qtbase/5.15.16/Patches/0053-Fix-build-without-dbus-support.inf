@@ -1,0 +1,18 @@
+ID
+    0053-Fix-build-without-dbus-support
+AUTHOR
+    Andreas Sturmlechner <asturm@gentoo.org>
+DATE
+    2022-09-09
+TITLE
+    Fix build without dbus support
+DESCRIPTION
+    Changes src/platformsupport/services/genericunix/qgenericunixservices.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    faeee9ba3aa88b0586fd58258293c98b2e50295436eb7b30c5d56679a6de6b85cd6265d7c9d9bf7fadada4239edd037a36d050ca2561b540e9e4bd06bc1034e1
+ORDER
+    530
+STRIPLEVEL
+    1

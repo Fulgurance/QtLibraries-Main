@@ -1,0 +1,18 @@
+ID
+    0118-QFutureInterface-fix-build-with-GCC14-C-20-template-
+AUTHOR
+    Thiago Macieira <thiago.macieira@intel.com>
+DATE
+    2024-03-11
+TITLE
+    QFutureInterface: fix build with GCC14/C++20: template-id not allowed
+DESCRIPTION
+    Changes src/corelib/thread/qfutureinterface.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c765ec8b3e50ada15bdacb3ff33ea52be7efce10a71fd5f19962b45702b899862ab17d1a2effb4bbe14f7f7ac4c819f27418bcfb12b992a954b17574381dc854
+ORDER
+    1180
+STRIPLEVEL
+    1

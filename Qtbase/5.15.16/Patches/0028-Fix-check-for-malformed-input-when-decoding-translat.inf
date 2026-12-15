@@ -1,0 +1,18 @@
+ID
+    0028-Fix-check-for-malformed-input-when-decoding-translat
+AUTHOR
+    Volker Hilsheimer <volker.hilsheimer@qt.io>
+DATE
+    2020-06-04
+TITLE
+    Fix check for malformed input when decoding translations
+DESCRIPTION
+    Changes src/corelib/kernel/qtranslator.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6e745aa39c361b0623f9c900740c2c342dddbb485c80595b8d2af21465600c933671b7030728e89de89f757763c965e50697f9f052a9d0ef3421fc8434b9a938
+ORDER
+    280
+STRIPLEVEL
+    1

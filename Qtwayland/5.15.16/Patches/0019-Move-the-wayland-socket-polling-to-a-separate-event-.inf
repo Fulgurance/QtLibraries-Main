@@ -1,0 +1,18 @@
+ID
+    0019-Move-the-wayland-socket-polling-to-a-separate-event-
+AUTHOR
+    Adrien Faveraux <af@brain-networks.fr>
+DATE
+    2021-11-26
+TITLE
+    Move the wayland socket polling to a separate event thread
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp, src/client/qwaylanddisplay_p.h, src/client/qwaylandintegration.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6a42f8203dbe2c57f6c32e3ecc4c884451666c41ab3c7dca741f216f8d1e143e62c64e338c9406421c8f9c2d2b9ad6a58b94a659c93949b52fb0b8c39fa8c7f7
+ORDER
+    190
+STRIPLEVEL
+    1

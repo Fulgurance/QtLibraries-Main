@@ -1,0 +1,18 @@
+ID
+    0080-Qt3DRender-includemocs
+AUTHOR
+    Mike Krus <mike.krus@kdab.com>
+DATE
+    2022-06-21
+TITLE
+    Qt3DRender: includemocs
+DESCRIPTION
+    Changes src/gui/util/qshaderlanguage.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6b64cf17a51c2e813090762cf898e6c2b5af6f3229338870e9cfaef1524fd0efc0813dc17931f400f7b847fafae24f543117829c25220e024f514524c703259a
+ORDER
+    800
+STRIPLEVEL
+    1

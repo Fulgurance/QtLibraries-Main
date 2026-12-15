@@ -1,0 +1,18 @@
+ID
+    0009-Correctly-detect-if-image-format-is-supported-by-QIm
+AUTHOR
+    Jan Blackquill <uhhadd@gmail.com>
+DATE
+    2021-08-24
+TITLE
+    Correctly detect if image format is supported by QImageWriter
+DESCRIPTION
+    Changes src/shared/qwaylandmimehelper.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4778738f840f87d655fb23dae3458e4862909da12140651e546c126def8f2d3cd3fb5cc5d25c106c01b83666377feb8fd5e9dce2e43b8a0f6ff4613729f37d89
+ORDER
+    90
+STRIPLEVEL
+    1

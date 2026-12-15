@@ -1,0 +1,18 @@
+ID
+    0064-QKeySequence-Add-missing-modifier-names
+AUTHOR
+    Laszlo Papp <lpapp@kde.org>
+DATE
+    2022-05-12
+TITLE
+    QKeySequence: Add missing modifier names
+DESCRIPTION
+    Changes src/gui/kernel/qkeysequence.cpp, tests/auto/gui/kernel/qkeysequence/tst_qkeysequence.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f7d686fbdff864c86028470bfdbe54dd0eac0e5c079d0b49cd674565658ea91c343c6a233fb67d3c20b12cce55891c7f363e1e64d2e09b1e956bb329b6a7b127
+ORDER
+    640
+STRIPLEVEL
+    1

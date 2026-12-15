@@ -1,0 +1,18 @@
+ID
+    0052-tests-Fix-tst_xdgshell-minMaxSize
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2023-09-15
+TITLE
+    tests: Fix tst_xdgshell::minMaxSize()
+DESCRIPTION
+    Changes tests/auto/client/xdgshell/tst_xdgshell.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1e038e19474e77db54f6cd59e385fb3f86766c3d259dce0b34cb6dae5069e4133b1df3568839e1cd153b820ecef2a54c239fedf7e7fdce2f36434b4f4a4c67f6
+ORDER
+    520
+STRIPLEVEL
+    1

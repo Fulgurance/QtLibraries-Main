@@ -1,0 +1,18 @@
+ID
+    0001-Clear-frame-on-reconnect
+AUTHOR
+    Allan Sandfeld Jensen <allan.jensen@qt.io>
+DATE
+    2021-01-25
+TITLE
+    Clear frame on reconnect
+DESCRIPTION
+    Changes src/websockets/qwebsocketdataprocessor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e4eddc6eadb725953273a68c34dca4635789c0ccb72069c6205ae0321e3ea02b0b4eca00d9ab02b3b27c7a8aec54fd38eaa9bf3802ac1906498e297c33243ee9
+ORDER
+    10
+STRIPLEVEL
+    1

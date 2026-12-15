@@ -1,0 +1,18 @@
+ID
+    0010-Client-Don-t-always-recreate-frame-callbacks
+AUTHOR
+    Georges Basile Stavracas Neto <gbsneto@gnome.org>
+DATE
+    2021-05-27
+TITLE
+    Client: Don't always recreate frame callbacks
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, tests/auto/client/xdgshell/tst_xdgshell.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8072dde0885933ad0bc4ea737b140a4fcbdb38defb933343bc5ec3d3d1d3a13618749e3ce7c8405d8be3bd1aae0f2e421155228efbabae5d8104c2b33d42c80c
+ORDER
+    100
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0093-QDial-don-t-crash-when-min-max-and-setting-a-value-m
+AUTHOR
+    Christian Ehrlicher <ch.ehrlicher@gmx.de>
+DATE
+    2023-11-12
+TITLE
+    QDial: don't crash when min==max and setting a value != min & max
+DESCRIPTION
+    Changes src/widgets/widgets/qdial.cpp, tests/auto/widgets/widgets/qdial/tst_qdial.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d9bd5e07a42d564a2af5ff3bdaa49d5799f9c91faf19451e4a63205b98d342282b3b99f39b8734ad968d9ef117bf3b91ffbcb7049cc75aa8265dc5822d9347d9
+ORDER
+    930
+STRIPLEVEL
+    1

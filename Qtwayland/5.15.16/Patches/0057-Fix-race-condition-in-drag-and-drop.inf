@@ -1,0 +1,18 @@
+ID
+    0057-Fix-race-condition-in-drag-and-drop
+AUTHOR
+    Eskil Abrahamsen Blomfeldt <eskil.abrahamsen-blomfeldt@qt.io>
+DATE
+    2024-05-10
+TITLE
+    Fix race condition in drag and drop
+DESCRIPTION
+    Changes src/compositor/wayland_wrapper/qwldatadevice.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    45a306ba558e5f579a63162f215cede8bc5fe83101af3edaa8adee2f4ea36a7b7739b762edfa462274c3b14d833f49de765e90f0aeba07505de883318f850773
+ORDER
+    570
+STRIPLEVEL
+    1

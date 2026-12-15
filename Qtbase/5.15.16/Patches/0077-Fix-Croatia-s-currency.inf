@@ -1,0 +1,18 @@
+ID
+    0077-Fix-Croatia-s-currency
+AUTHOR
+    Volker Krause <vkrause@kde.org>
+DATE
+    2023-07-11
+TITLE
+    Fix Croatia's currency
+DESCRIPTION
+    Changes src/corelib/text/qlocale_data_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    da0226de0e3cd78a3e2649d7de802d9d0a658dfb9359f781f3fbf891152f161b01a74003de9962d2b30b293f5b62ea684c4d63387f8c0377f377e40ecbf8528f
+ORDER
+    770
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0004-Deprecate-QMutex-in-recursive-mode
+AUTHOR
+    Lars Knoll <lars.knoll@qt.io>
+DATE
+    2020-09-04
+TITLE
+    Deprecate QMutex in recursive mode
+DESCRIPTION
+    Changes src/corelib/thread/qmutex.cpp, src/corelib/thread/qmutex.h, src/corelib/thread/qwaitcondition_unix.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    14ce52ea1a7f239c459d72c9bf8a8d5d0140b6cd147fe9fa1db4d915e49fcf2013b13cce28ae7823b03e42604f7ae955988e7794ac4a7f4beca509212f7a9140
+ORDER
+    40
+STRIPLEVEL
+    1

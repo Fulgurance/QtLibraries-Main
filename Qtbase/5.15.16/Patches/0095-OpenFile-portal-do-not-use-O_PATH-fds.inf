@@ -1,0 +1,18 @@
+ID
+    0095-OpenFile-portal-do-not-use-O_PATH-fds
+AUTHOR
+    Jan Grulich <jgrulich@redhat.com>
+DATE
+    2023-05-02
+TITLE
+    OpenFile portal: do not use O_PATH fds
+DESCRIPTION
+    Changes src/platformsupport/services/genericunix/qgenericunixservices.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4d4f1a56b0a591d6ef9996088f05d7d9eaad27d9d140ce376b5ebec1650df66857188ad3d21ac2f3dd61f65c8e2e40b6b46e91f2f3eb1ee4ecac0051d624c923
+ORDER
+    950
+STRIPLEVEL
+    1

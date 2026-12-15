@@ -1,0 +1,18 @@
+ID
+    0003-Client-Connect-drags-being-accepted-to-updating-the-
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2021-02-09
+TITLE
+    Client: Connect drags being accepted to updating the source drag icon
+DESCRIPTION
+    Changes src/client/qwaylanddatadevice.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    38867f085c20dfd8e428c6a11efe0e6ea10870c7408a092b38f10854c78f2c99577434f40b42c45f5dd3e63d232248662ff2712e4b96fc68c6f5bb757d165017
+ORDER
+    30
+STRIPLEVEL
+    1

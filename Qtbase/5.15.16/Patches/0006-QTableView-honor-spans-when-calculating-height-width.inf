@@ -1,0 +1,18 @@
+ID
+    0006-QTableView-honor-spans-when-calculating-height-width
+AUTHOR
+    Christian Ehrlicher <ch.ehrlicher@gmx.de>
+DATE
+    2020-12-04
+TITLE
+    QTableView: honor spans when calculating height/width hint
+DESCRIPTION
+    Changes src/widgets/itemviews/qtableview.cpp, tests/auto/widgets/itemviews/qtableview/tst_qtableview.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    321f80aeba3a045a11c102880174ea26fe9cc3abfb560329503ffaa3bba4589a8cd7b90f8e4e0af8a51cd7077b9b1688b0bcc5c2691b4fd27bba89f1ac204257
+ORDER
+    60
+STRIPLEVEL
+    1

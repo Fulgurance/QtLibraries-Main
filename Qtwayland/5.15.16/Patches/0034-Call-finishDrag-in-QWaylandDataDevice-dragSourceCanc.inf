@@ -1,0 +1,18 @@
+ID
+    0034-Call-finishDrag-in-QWaylandDataDevice-dragSourceCanc
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2022-09-18
+TITLE
+    Call `finishDrag()` in `QWaylandDataDevice::dragSourceCancelled()`
+DESCRIPTION
+    Changes src/client/qwaylanddatadevice.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c76574aaaa2a38a1a159d72f77461d751cb1e14bd3cbc711db5bf34568207eb68620d22af48827eb804e46e3334fd74d813397edb83435059783484871dfcc0f
+ORDER
+    340
+STRIPLEVEL
+    1

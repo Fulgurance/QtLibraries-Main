@@ -1,0 +1,22 @@
+ID
+    0113-HTTP2-Delay-any-communication-until-encrypted-can-be
+AUTHOR
+    Mårten Nordheim <marten.nordheim@qt.io>
+DATE
+    2024-06-25
+TITLE
+    HTTP2: Delay any communication until encrypted() can be responded to
+DESCRIPTION
+    Changes src/network/access/qhttp2protocolhandler.cpp, src/network/access/qhttpnetworkconnectionchannel.cpp, src/network/access/qhttpnetworkconnectionchannel_p.h.
+CATEGORY
+    Security
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    584bb072775c8e15aa9875ae7fc5bddd066745fe765a15293f64200d40f9facdf8dbf376a8b59d04517b38dbe3408fcc48b119c9530f8b1e3b03a1f9c5008ec1
+CVES
+    CVE-2024-39936
+ORDER
+    1130
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0111-xcb-Avoid-repeatedly-registering-xsettings-callbacks
+AUTHOR
+    Lu YaNing <luyaning@uniontech.com>
+DATE
+    2024-05-08
+TITLE
+    xcb: Avoid repeatedly registering xsettings callbacks
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbcursor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ffb422472dbe22fbd8f817b2b82514ee88de36ef9f173e881f1d92460af9441aaea3fa3c4e71fb47a5eb23391e887c35b18aa4d5af661e65bc64c104ad82c290
+ORDER
+    1110
+STRIPLEVEL
+    1

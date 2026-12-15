@@ -1,0 +1,18 @@
+ID
+    0042-Widgets-use-QPlatformTheme-ButtonPressKeys-for-press
+AUTHOR
+    Noah Davis <noahadvs@gmail.com>
+DATE
+    2022-02-09
+TITLE
+    Widgets: use QPlatformTheme::ButtonPressKeys for pressing buttons
+DESCRIPTION
+    Changes src/widgets/widgets/qabstractbutton.cpp, src/widgets/widgets/qcombobox.cpp, src/widgets/widgets/qgroupbox.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    de9496b0dce66cf643cea807c002fadf38ed18692410938997577f3e79a214829026c50c7e209bbf6fc3322f36dde7be47b4882a4c0160ca9f79f8d37f762d5b
+ORDER
+    420
+STRIPLEVEL
+    1

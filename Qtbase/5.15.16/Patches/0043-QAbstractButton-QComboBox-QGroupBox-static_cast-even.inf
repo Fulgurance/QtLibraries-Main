@@ -1,0 +1,18 @@
+ID
+    0043-QAbstractButton-QComboBox-QGroupBox-static_cast-even
+AUTHOR
+    Noah Davis <noahadvs@gmail.com>
+DATE
+    2022-04-20
+TITLE
+    QAbstractButton/QComboBox/QGroupBox: static_cast event->key() to Qt::Key
+DESCRIPTION
+    Changes src/widgets/widgets/qabstractbutton.cpp, src/widgets/widgets/qcombobox.cpp, src/widgets/widgets/qgroupbox.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3cf0ec2c6405f0651069730083978f864274704e9ffcd89d3be988adb37b121fa0f52f5c6f9dcc5bc4a0e80025e46afbecfabd71ab73bf2f08e30ae06fc73eaf
+ORDER
+    430
+STRIPLEVEL
+    1

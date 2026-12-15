@@ -1,0 +1,18 @@
+ID
+    0035-Hold-surface-read-lock-throughout-QWaylandEglWindow-
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2022-09-12
+TITLE
+    Hold surface read lock throughout QWaylandEglWindow::updateSurface
+DESCRIPTION
+    Changes src/client/qwaylandwindow_p.h, src/hardwareintegration/client/wayland-egl/qwaylandeglwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ea00144b8c7f10b1898eb21be64acf9a6588eb3a49b24e9b4679a4dd01ba318fb95f5f9776e35752c481062987fd2afab9f0b9cef0adbe4789ac1c6de7fd46ab
+ORDER
+    350
+STRIPLEVEL
+    1

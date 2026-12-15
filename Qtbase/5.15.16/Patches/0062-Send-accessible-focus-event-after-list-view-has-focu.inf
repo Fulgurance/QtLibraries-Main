@@ -1,0 +1,18 @@
+ID
+    0062-Send-accessible-focus-event-after-list-view-has-focu
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2022-10-18
+TITLE
+    Send accessible focus event after list view has focus
+DESCRIPTION
+    Changes src/widgets/itemviews/qlistview.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e7a5b5b0ff163644873340927b12bab61983e0bd9783a80f9cf8e6d729f31c16f984d9dbaa90c99f9bd45c8a3eff373d3a189799d6dd1456fac0f2cb3cb09eb8
+ORDER
+    620
+STRIPLEVEL
+    1

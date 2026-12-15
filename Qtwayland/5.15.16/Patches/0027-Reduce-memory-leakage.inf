@@ -1,0 +1,18 @@
+ID
+    0027-Reduce-memory-leakage
+AUTHOR
+    Ulf Hermann <ulf.hermann@qt.io>
+DATE
+    2022-02-22
+TITLE
+    Reduce memory leakage
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    9aa5024e69f783932bf389598f92203076fc22c3d204da15764d8e01799c3f48e6f49450abd2853dd888128cac02b54c87da735755b5434f28b75e230f5049ca
+ORDER
+    270
+STRIPLEVEL
+    1

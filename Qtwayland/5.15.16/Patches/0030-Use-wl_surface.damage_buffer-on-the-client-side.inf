@@ -1,0 +1,18 @@
+ID
+    0030-Use-wl_surface.damage_buffer-on-the-client-side
+AUTHOR
+    Paul Olav Tvete <paul.tvete@qt.io>
+DATE
+    2020-07-06
+TITLE
+    Use wl_surface.damage_buffer on the client side
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp, src/client/qwaylandwindow.cpp, tests/auto/client/shared/coreprotocol.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4c778eb50e82b7519a2252973aced2a77405f45b144c2bfe4d64818f610e6974284a4b432b6fed696980fd17a94273d2fbfbf433755b2c68c4d2070211f61bfb
+ORDER
+    300
+STRIPLEVEL
+    1

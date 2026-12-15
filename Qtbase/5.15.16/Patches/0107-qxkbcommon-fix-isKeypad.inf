@@ -1,0 +1,18 @@
+ID
+    0107-qxkbcommon-fix-isKeypad
+AUTHOR
+    Yifan Zhu <fanzhuyifan@gmail.com>
+DATE
+    2024-03-11
+TITLE
+    qxkbcommon: fix isKeypad
+DESCRIPTION
+    Changes src/platformsupport/input/xkbcommon/qxkbcommon_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    7ec9cbb818aa240ca4b9ffcb10d8e9643b95746a1abefaebdc37ff96ff984d2418ae971943fa80b0b36800889b0346126f5482e3878e2292afb1949a6b186128
+ORDER
+    1070
+STRIPLEVEL
+    1

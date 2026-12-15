@@ -1,0 +1,18 @@
+ID
+    0037-QPushButton-fusion-style-don-t-ignore-QIcon-On-icon
+AUTHOR
+    Christian Ehrlicher <ch.ehrlicher@gmx.de>
+DATE
+    2020-12-21
+TITLE
+    QPushButton/fusion style: don't ignore QIcon::On icon
+DESCRIPTION
+    Changes src/widgets/styles/qfusionstyle.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    75ba15d5c9b054312ad48a48944ffc635aa6e2cbcd2941a3fd480e457483adf66351a10394e52e55e66161731f7574e79d4399a62343f05d8caabcb84b40e7a0
+ORDER
+    370
+STRIPLEVEL
+    1

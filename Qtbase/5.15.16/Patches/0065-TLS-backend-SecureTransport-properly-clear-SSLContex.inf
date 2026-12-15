@@ -1,0 +1,18 @@
+ID
+    0065-TLS-backend-SecureTransport-properly-clear-SSLContex
+AUTHOR
+    Timur Pocheptsov <timur.pocheptsov@qt.io>
+DATE
+    2022-12-21
+TITLE
+    TLS backend SecureTransport: properly clear SSLContextRef
+DESCRIPTION
+    Changes src/network/ssl/qsslsocket_mac.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bc943ae6f6c6420cf967cb2e608440ffc9277e3320eb321236effcd0adcec196157537cd7a195eb761e0f6447f0e7d66c59d777805f68b7fc9570e3743b8988f
+ORDER
+    650
+STRIPLEVEL
+    1

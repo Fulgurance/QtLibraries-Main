@@ -1,0 +1,18 @@
+ID
+    0031-QPA-add-ButtonPressKeys-ThemeHint
+AUTHOR
+    Noah Davis <noahadvs@gmail.com>
+DATE
+    2022-02-09
+TITLE
+    QPA: add ButtonPressKeys ThemeHint
+DESCRIPTION
+    Changes src/gui/kernel/qplatformtheme.cpp, src/gui/kernel/qplatformtheme.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3846143e386823d18a4433fb1b37ce0869268d7539d10d3c697bd27f69e16489bd823411b8b8dc044746b65a8b73482553080f5d2769aedd926ee8c7c0d2eb6f
+ORDER
+    310
+STRIPLEVEL
+    1

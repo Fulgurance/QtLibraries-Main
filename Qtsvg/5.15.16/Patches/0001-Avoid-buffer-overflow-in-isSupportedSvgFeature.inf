@@ -1,0 +1,18 @@
+ID
+    0001-Avoid-buffer-overflow-in-isSupportedSvgFeature
+AUTHOR
+    Robert Löhning <robert.loehning@qt.io>
+DATE
+    2021-02-17
+TITLE
+    Avoid buffer overflow in isSupportedSvgFeature
+DESCRIPTION
+    Changes src/svg/qsvgstructure.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6b9879e72c84bd91adb8b7cacf9b46906fcf401eca525c2b3ca34fc62e5fe3ce6650fc523db1233e4aac169c3dc89713416234c8f8b94bf420813d398d8392db
+ORDER
+    10
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0011-a11y-track-item-enabled-state
+AUTHOR
+    Harald Sitter <sitter@kde.org>
+DATE
+    2022-11-28
+TITLE
+    a11y: track item enabled state
+DESCRIPTION
+    Changes src/quick/accessible/qaccessiblequickitem.cpp, src/quick/items/qquickitem.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a6dc957312b01984e38a697432014b8f9a8138d589cc5f39a594cbd04bb2ed10db7720e1593bb01dba3ce08c730ff3923736c702b889a46769890ec94a68a81d
+ORDER
+    110
+STRIPLEVEL
+    1

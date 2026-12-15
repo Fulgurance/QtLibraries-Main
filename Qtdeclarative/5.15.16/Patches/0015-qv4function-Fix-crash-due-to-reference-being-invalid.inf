@@ -1,0 +1,18 @@
+ID
+    0015-qv4function-Fix-crash-due-to-reference-being-invalid
+AUTHOR
+    Maximilian Goldstein <max.goldstein@qt.io>
+DATE
+    2021-06-09
+TITLE
+    qv4function: Fix crash due to reference being invalidated
+DESCRIPTION
+    Changes src/qml/jsruntime/qv4function.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4bb35261feafa5e99a417568bc2c6acaa95171cbfc343ab296f4950e9684cce7877b2f1e256a5c51c31734591f17dcc4e20d75ff9c5b268741d06d7889eb74dd
+ORDER
+    150
+STRIPLEVEL
+    1

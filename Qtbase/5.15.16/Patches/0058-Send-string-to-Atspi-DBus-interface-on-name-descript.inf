@@ -1,0 +1,18 @@
+ID
+    0058-Send-string-to-Atspi-DBus-interface-on-name-descript
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2022-07-23
+TITLE
+    Send string to Atspi DBus interface on name/description changed
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/atspiadaptor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8acbfbbc4f5a87948bd03382941b924a59b7643c6cdf4c1bfdd77fc7dd1d6fa0ad2d2c787b90302c2b3cb80ce4e99a18661a8ef85e116cc30cc7cf5352aace06
+ORDER
+    580
+STRIPLEVEL
+    1

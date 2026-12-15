@@ -1,0 +1,18 @@
+ID
+    0081-Fix-UB-signed-char-passed-to-cctype-function
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2023-07-06
+TITLE
+    Fix UB (signed char passed to <cctype> function)
+DESCRIPTION
+    Changes src/gui/util/qshadergenerator.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b846241ca1f4ce89cbe60498c51f3b2b42314f6d1a39afb9de622143db3a8ef1204bc76518a7cad355430dc9918d2b14a5fc64acdbd577da6d1396cd9862abca
+ORDER
+    810
+STRIPLEVEL
+    1

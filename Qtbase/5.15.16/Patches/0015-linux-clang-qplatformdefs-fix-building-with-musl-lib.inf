@@ -1,0 +1,18 @@
+ID
+    0015-linux-clang-qplatformdefs-fix-building-with-musl-lib
+AUTHOR
+    Kylie McClain <kylie@somas.is>
+DATE
+    2019-11-30
+TITLE
+    linux-clang/qplatformdefs: fix building with musl libc
+DESCRIPTION
+    Changes mkspecs/linux-clang/qplatformdefs.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    fed0f63bc0cfe883468ef7b0f14f4189b5f75281381c5ae0cb067a4fad936b49379f727d8c863a8ff357d30ca948388aed4d9a10b1f93205bd616f65d165568f
+ORDER
+    150
+STRIPLEVEL
+    1

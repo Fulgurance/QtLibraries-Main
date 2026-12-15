@@ -1,0 +1,18 @@
+ID
+    0056-client-don-t-cache-one-type-in-QWaylandMimeData
+AUTHOR
+    Liang Qi <liang.qi@qt.io>
+DATE
+    2024-03-13
+TITLE
+    client: don't cache one type in QWaylandMimeData
+DESCRIPTION
+    Changes src/client/qwaylanddataoffer.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    abef1ef61e93c81ea609762661355f30392200ec85aae45fea0c090ed97d40f8556f59881ea43965a9a83aa9dcd907245a3dd69a029ab486898bc1e53191ddf9
+ORDER
+    560
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0110-QPainter-fix-assert-when-drawing-bitmaps-at-very-nea
+AUTHOR
+    Eirik Aavitsland <eirik.aavitsland@qt.io>
+DATE
+    2024-02-20
+TITLE
+    QPainter: fix assert when drawing bitmaps at very near to .5 coord
+DESCRIPTION
+    Changes src/gui/painting/qpaintengine_raster.cpp, tests/auto/gui/painting/qpainter/tst_qpainter.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    7856a288cc8647abeb97b45f9a456729da169ab8d74c6186b82332cfca6019114087391043a54660a2a9479009e9cffdabbeb7ff1a8724b35b80a031c12f697d
+ORDER
+    1100
+STRIPLEVEL
+    1

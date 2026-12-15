@@ -1,0 +1,18 @@
+ID
+    0047-client-Fix-crash-on-dnd-updates-after-client-facing-
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2023-06-07
+TITLE
+    client: Fix crash on dnd updates after client facing drag ends
+DESCRIPTION
+    Changes src/client/qwaylanddatadevice.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bc87cd534b87bb4da28c0ed9dc6c708664b4fb85439d9a6e2d2083d355c39caa6dec8fd7f8aa5d683281d5b5446eca7d7f72fbe634b13ba7b4970853020aa589
+ORDER
+    470
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0072-QCborValue-fix-incorrect-to-Array-Map-when-the-value
+AUTHOR
+    Thiago Macieira <thiago.macieira@intel.com>
+DATE
+    2021-11-09
+TITLE
+    QCborValue: fix incorrect to{Array,Map} when the value is empty
+DESCRIPTION
+    Changes src/corelib/serialization/qcborvalue.cpp, tests/auto/corelib/serialization/qcborvalue/tst_qcborvalue.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3372d33cef1152b43295caffdbc9f26f704bfdd9da4fa539b38e1f4fd6934d2af4de15758ccb1f6dd2cc68cf83b75f36dbeb1912b020406005b3651fa5aea2f2
+ORDER
+    720
+STRIPLEVEL
+    1

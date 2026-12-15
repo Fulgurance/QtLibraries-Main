@@ -1,0 +1,18 @@
+ID
+    0056-ANGLE-Fix-compilation-on-GCC-11
+AUTHOR
+    Johannes Kauffmann <johanneskauffmann@hotmail.com>
+DATE
+    2022-09-28
+TITLE
+    ANGLE: Fix compilation on GCC 11
+DESCRIPTION
+    Changes src/3rdparty/angle/src/libANGLE/HandleAllocator.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    729dbb1e35abb674094c161612b100db93b415ee49912f59e58a86a78fd247239e82fe5046e329cb016f86fe6d12ea505e4ae4eb3586290e7665de920f1e194f
+ORDER
+    560
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0109-XCB-Unset-the-connection-s-mousePressWindow-if-it-s-
+AUTHOR
+    Andy Shaw <andy.shaw@qt.io>
+DATE
+    2024-03-07
+TITLE
+    XCB: Unset the connection's mousePressWindow if it's this window
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e6be418f84acbd41adc74f7b45b033d4228206fe382ef7b6ed2d379190411d4a37ff25eaebac33bc0672d7c0b29a5f35f61ab7749f4a1ab0ab88140445dc48a1
+ORDER
+    1090
+STRIPLEVEL
+    1

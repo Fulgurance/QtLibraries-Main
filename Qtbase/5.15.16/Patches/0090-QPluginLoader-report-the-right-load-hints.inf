@@ -1,0 +1,18 @@
+ID
+    0090-QPluginLoader-report-the-right-load-hints
+AUTHOR
+    Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+DATE
+    2022-02-02
+TITLE
+    QPluginLoader: report the right load hints
+DESCRIPTION
+    Changes src/corelib/plugin/qpluginloader.cpp, tests/auto/corelib/plugin/qpluginloader/tst_qpluginloader.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e90fc800a97ea6700fc442335c8ab15543e29e2cb98f95dc8cd43e3137976555b0a00e0016e009854a3671d064aa1a5e801125bce70a7659bda0aa7ebc566161
+ORDER
+    900
+STRIPLEVEL
+    1

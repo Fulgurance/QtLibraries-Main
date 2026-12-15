@@ -1,0 +1,18 @@
+ID
+    0009-Send-ObjectShow-event-for-visible-components-after-i
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2022-11-05
+TITLE
+    Send ObjectShow event for visible components after initialized
+DESCRIPTION
+    Changes src/quick/items/qquickitem.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    eef62e71fd4988f75711c8cfac386e1661aedbd263d58187a3763139b86ce2ed87a10e7766b5dc8f8b27dff6f34ed04f1610424e8e4ade2b2fe6c0c31c1641f9
+ORDER
+    90
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0002-Drop-obsolete-QtOpengl-dependency
+AUTHOR
+    Andreas Sturmlechner <asturm@gentoo.org>
+DATE
+    2021-09-17
+TITLE
+    Drop obsolete QtOpengl dependency
+DESCRIPTION
+    Changes src/multimediawidgets/multimediawidgets.pro.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8b5fe956cee71f26c241704df5f391592b67477b4207274f5fc03120d9415a1106af00dececc4b03d9a07d24d11a9fb5bc34384acb53b9afb8c9198c3b69ff01
+ORDER
+    20
+STRIPLEVEL
+    1

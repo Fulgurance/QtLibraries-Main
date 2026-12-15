@@ -1,0 +1,18 @@
+ID
+    0005-Fix-QAbstractItemModelTester-false-positive
+AUTHOR
+    Luca Beldi <v.ronin@yahoo.it>
+DATE
+    2021-04-23
+TITLE
+    Fix QAbstractItemModelTester false positive
+DESCRIPTION
+    Changes src/testlib/qabstractitemmodeltester.cpp, tests/auto/testlib/qabstractitemmodeltester/tst_qabstractitemmodeltester.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    05a3c7cb92c2b12a27b965668b96cecaf354ec57e9bc31670aab453c0abdc085361c6f7e9fe9c425b352dfbab2c2633c962458c1905ff34df8819452f96a03cf
+ORDER
+    50
+STRIPLEVEL
+    1

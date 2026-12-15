@@ -1,0 +1,18 @@
+ID
+    0001-Remove-unused-QPointer-QQuickPointerMask
+AUTHOR
+    Albert Astals Cid <albert.astals.cid@kdab.com>
+DATE
+    2021-06-17
+TITLE
+    Remove unused QPointer<QQuickPointerMask>
+DESCRIPTION
+    Changes src/quick/items/qquickmousearea_p_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    84b8920a9641ebbb1dc19591f8336036d79cf2d5ca96f7966b945acb1a0eeda348d3ff451afdc10a1a026983825ff6fa403299b93204ec6a0a93f5e962c60729
+ORDER
+    10
+STRIPLEVEL
+    1

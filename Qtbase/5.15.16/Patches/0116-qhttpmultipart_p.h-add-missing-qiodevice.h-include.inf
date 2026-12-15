@@ -1,0 +1,18 @@
+ID
+    0116-qhttpmultipart_p.h-add-missing-qiodevice.h-include
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-05-28
+TITLE
+    qhttpmultipart_p.h: add missing qiodevice.h include
+DESCRIPTION
+    Changes src/network/access/qhttpmultipart_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    096dbf1d7cdd0143dd7606ffe5b6968fbaafcf978bbcfc45bb4578f1e8be0ec76ea32162874d4247e6e19819c083d5a47015dc5e24787bd6530ad057f0e8889b
+ORDER
+    1160
+STRIPLEVEL
+    1

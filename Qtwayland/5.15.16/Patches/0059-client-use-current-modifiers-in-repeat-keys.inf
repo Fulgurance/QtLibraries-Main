@@ -1,0 +1,18 @@
+ID
+    0059-client-use-current-modifiers-in-repeat-keys
+AUTHOR
+    Liang Qi <liang.qi@qt.io>
+DATE
+    2024-03-08
+TITLE
+    client: use current modifiers in repeat keys
+DESCRIPTION
+    Changes src/client/qwaylandinputdevice.cpp, src/client/qwaylandinputdevice_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    11129dbbcbcd0f443d4d678eb8275b57077f02c73739ae5094fe4d78e2f77bc176f6153cce0d8ec855156fb1a3a87a65e6ced8525fee68f7b56a790245b59181
+ORDER
+    590
+STRIPLEVEL
+    1

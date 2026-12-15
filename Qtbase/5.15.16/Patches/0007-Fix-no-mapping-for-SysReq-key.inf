@@ -1,0 +1,18 @@
+ID
+    0007-Fix-no-mapping-for-SysReq-key
+AUTHOR
+    Andrey Butirsky <butirsky@gmail.com>
+DATE
+    2021-03-24
+TITLE
+    Fix no mapping for SysReq key
+DESCRIPTION
+    Changes src/platformsupport/input/xkbcommon/qxkbcommon.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    73f4638ce4e4a71619b04d1553e6cc7eb40d6aed48e9da54dcfdad561b302e7808fcd76cc14f6d3796a3d7628d1d54a865f6ca54f468c2feff455093a1877ed2
+ORDER
+    70
+STRIPLEVEL
+    1

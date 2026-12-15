@@ -1,0 +1,18 @@
+ID
+    0005-Client-Set-XdgShell-size-hints-before-the-first-comm
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2021-05-03
+TITLE
+    Client: Set XdgShell size hints before the first commit
+DESCRIPTION
+    Changes src/plugins/shellintegration/xdg-shell/qwaylandxdgshell.cpp, tests/auto/client/xdgshell/tst_xdgshell.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    df879fc1135b03b152f0e44ba3239abc1aad894a3c2af21f399528463b903d1425335d11a1d6e1ca1fedfa19654e5ad70ae8c51584ad6380b433e3b4d960441d
+ORDER
+    50
+STRIPLEVEL
+    1

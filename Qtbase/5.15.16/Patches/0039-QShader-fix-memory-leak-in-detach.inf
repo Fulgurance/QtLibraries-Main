@@ -1,0 +1,18 @@
+ID
+    0039-QShader-fix-memory-leak-in-detach
+AUTHOR
+    David Faure <david.faure@kdab.com>
+DATE
+    2022-03-13
+TITLE
+    QShader: fix memory leak in detach()
+DESCRIPTION
+    Changes src/gui/rhi/qshader_p_p.h, src/gui/rhi/qshaderdescription_p_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    62e526500836995f82a31dfb4a6fd3802b905991a9f7b7b166f81a9fbc23b1d0fc2520f60353d96d98d3a13ac4793433b6bd23cbef94385012b391e4983b1c7d
+ORDER
+    390
+STRIPLEVEL
+    1

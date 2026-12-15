@@ -1,0 +1,18 @@
+ID
+    0003-QMetaObjectPublisher-Never-send-stale-queued-message
+AUTHOR
+    Arno Rehn <a.rehn@menlosystems.com>
+DATE
+    2021-12-08
+TITLE
+    QMetaObjectPublisher: Never send stale queued messages
+DESCRIPTION
+    Changes src/webchannel/qmetaobjectpublisher.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    842972b91c5019cfea220b128357aff585ed8153e991b2be086a60eba49b92f2f100bbab83caa5ab5143476078cde990c3454d0fd34bb2f468a04c5d7b932fb9
+ORDER
+    30
+STRIPLEVEL
+    1

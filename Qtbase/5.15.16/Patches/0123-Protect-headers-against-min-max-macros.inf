@@ -1,0 +1,18 @@
+ID
+    0123-Protect-headers-against-min-max-macros
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2022-02-22
+TITLE
+    Protect headers against min/max macros
+DESCRIPTION
+    Changes src/corelib/global/qendian.h, src/corelib/global/qrandom.h, src/corelib/kernel/qdeadlinetimer.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ef64b4248eb35ea240b542afaba8eb83fba1c509d766cb0653c5a6bca253787221fc38612fb1bd2dfba3c31fb6840004e39e6dd9355f4e1366473e18d3d02a76
+ORDER
+    1230
+STRIPLEVEL
+    1

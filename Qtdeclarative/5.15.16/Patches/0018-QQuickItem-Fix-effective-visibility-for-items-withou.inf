@@ -1,0 +1,18 @@
+ID
+    0018-QQuickItem-Fix-effective-visibility-for-items-withou
+AUTHOR
+    Volker Hilsheimer <volker.hilsheimer@qt.io>
+DATE
+    2022-11-18
+TITLE
+    QQuickItem: Fix effective visibility for items without parent
+DESCRIPTION
+    Changes src/quick/items/qquickitem.cpp, tests/auto/quick/qquickitem/tst_qquickitem.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e7009fb1f818590e748f1b5f9f0a079bdcb5ccd878bd6731acbfa0adea656a48b32db194a57e7fc63c572ac7366d1df8505b2ad70e8fc42a369343d5afe5b88f
+ORDER
+    180
+STRIPLEVEL
+    1

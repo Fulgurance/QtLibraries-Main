@@ -1,0 +1,18 @@
+ID
+    0023-Use-proper-dependencies-in-compile-tests
+AUTHOR
+    Fabian Vogt <fabian@ritter-vogt.de>
+DATE
+    2022-02-04
+TITLE
+    Use proper dependencies in compile tests
+DESCRIPTION
+    Changes src/client/configure.json, src/compositor/configure.json.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5573a05d239a6b7c4cfc3361778584b365ea231ad8e6a1c80e40b4c890ec9a5f64c3522045d20bddc60461f96d09bc4087e6326d669266f7d5b5df6942be5930
+ORDER
+    230
+STRIPLEVEL
+    1

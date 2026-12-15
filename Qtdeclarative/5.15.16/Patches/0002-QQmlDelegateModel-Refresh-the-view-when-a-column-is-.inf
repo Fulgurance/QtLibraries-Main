@@ -1,0 +1,18 @@
+ID
+    0002-QQmlDelegateModel-Refresh-the-view-when-a-column-is-
+AUTHOR
+    Aleix Pol <aleixpol@kde.org>
+DATE
+    2021-09-23
+TITLE
+    QQmlDelegateModel: Refresh the view when a column is added at 0
+DESCRIPTION
+    Changes src/qmlmodels/qqmldelegatemodel.cpp, src/qmlmodels/qqmldelegatemodel_p.h, tests/auto/qml/qqmldelegatemodel/data/redrawUponColumnChange.qml and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    37389712603566bbe63fbc4ce366982945573f3520323f271a5027ef105819b5a50a60eab168f83b259c2bd840a16dc5d977fa6601fe7baccbbcbfc815549259
+ORDER
+    20
+STRIPLEVEL
+    1

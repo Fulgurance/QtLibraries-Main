@@ -1,0 +1,18 @@
+ID
+    0049-xcb-Update-_NET_SUPPORTED-when-the-window-manager-ch
+AUTHOR
+    Tang Haixiang <tanghaixiang@uniontech.com>
+DATE
+    2021-02-25
+TITLE
+    xcb: Update _NET_SUPPORTED when the window manager changes it
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbconnection.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6191e7e1cd293f079036cba30d5a62a73036bcb8508ce3bcc965197ded102cb3bae216ebbfe488276c7a79dc92f59ff7db849fff687edeb111db9a8d894e5795
+ORDER
+    490
+STRIPLEVEL
+    1

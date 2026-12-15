@@ -1,0 +1,18 @@
+ID
+    0013-Fix-memory-leak-of-QOffscreenScreen-in-QOffscreenInt
+AUTHOR
+    Milian Wolff <milian.wolff@kdab.com>
+DATE
+    2021-07-01
+TITLE
+    Fix memory leak of QOffscreenScreen in QOffscreenIntegration
+DESCRIPTION
+    Changes src/plugins/platforms/offscreen/qoffscreenintegration.cpp, src/plugins/platforms/offscreen/qoffscreenintegration.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    621bc51088ceaf35f0b5970f1d84dddebd310020f071317d8970eb62d01d84ccd79f5c011e675e381b228e16ceb6f46b07f0710bc2669080808eebbdebf06494
+ORDER
+    130
+STRIPLEVEL
+    1

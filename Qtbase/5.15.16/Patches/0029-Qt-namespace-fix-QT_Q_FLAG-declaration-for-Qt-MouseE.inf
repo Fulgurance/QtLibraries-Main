@@ -1,0 +1,18 @@
+ID
+    0029-Qt-namespace-fix-QT_Q_FLAG-declaration-for-Qt-MouseE
+AUTHOR
+    Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+DATE
+    2022-03-01
+TITLE
+    Qt namespace: fix QT_Q_FLAG declaration for Qt::MouseEventFlags
+DESCRIPTION
+    Changes src/corelib/global/qnamespace.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bd61e62515b10015a1acd0d77e66b4b15ff65be4e6317efd27388b48fa07da51531dc94527b09667f5dbce25f711b22aa1b08cfdfa8b935cc76235a43bd836d5
+ORDER
+    290
+STRIPLEVEL
+    1

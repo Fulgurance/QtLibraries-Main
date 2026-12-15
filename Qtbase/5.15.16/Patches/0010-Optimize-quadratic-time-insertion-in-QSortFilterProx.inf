@@ -1,0 +1,18 @@
+ID
+    0010-Optimize-quadratic-time-insertion-in-QSortFilterProx
+AUTHOR
+    Igor Kushnir <igorkuo@gmail.com>
+DATE
+    2021-03-29
+TITLE
+    Optimize quadratic-time insertion in QSortFilterProxyModel
+DESCRIPTION
+    Changes src/corelib/itemmodels/qsortfilterproxymodel.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d475839363c4cc725c906a6f8c482613292da43780737d2bcb7fffc1f50c4e9733f8758b79085d3230339ef694bf6c5f3a72d8bf06290f1d8c9f42c3362ce8f3
+ORDER
+    100
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0067-QSysInfo-prettyProductName-add-missing-macOS-product
+AUTHOR
+    Yuhang Zhao <2546789017@qq.com>
+DATE
+    2022-05-24
+TITLE
+    QSysInfo::prettyProductName(): add missing macOS product names
+DESCRIPTION
+    Changes src/corelib/global/qglobal.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4bd50e2ba36f42e0484e2d3df108a5aefffff99f14fafe69b900cbd1e63af99fc4ec1ed0086995e3ef851667736e7c9c81f8e16a5312cb42bddc7006b9da53ab
+ORDER
+    670
+STRIPLEVEL
+    1

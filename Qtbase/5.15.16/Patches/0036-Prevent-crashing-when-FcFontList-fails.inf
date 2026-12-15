@@ -1,0 +1,18 @@
+ID
+    0036-Prevent-crashing-when-FcFontList-fails
+AUTHOR
+    Joni Poikelin <joni.poikelin@qt.io>
+DATE
+    2022-05-05
+TITLE
+    Prevent crashing when FcFontList fails
+DESCRIPTION
+    Changes src/platformsupport/fontdatabases/fontconfig/qfontconfigdatabase.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4d9683cc34d3fbae87f1e04cb1416f0edf3f6e94d8424c2cb06c7c872925c13d1b0de676a3d4fe28c5c0cb7da770851310c0c98d429165142c902a2ea8aa4e6d
+ORDER
+    360
+STRIPLEVEL
+    1

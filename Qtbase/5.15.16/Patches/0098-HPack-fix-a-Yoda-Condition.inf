@@ -1,0 +1,18 @@
+ID
+    0098-HPack-fix-a-Yoda-Condition
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2023-12-12
+TITLE
+    HPack: fix a Yoda Condition
+DESCRIPTION
+    Changes src/network/access/http2/hpacktable.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    7ee33c0def5bd0056cd16e2cf51913e7596797c340cf44edfa6a337a06dcf26bf923df3c2c86bf302b2905e355c48ff95b5b473905a6ce4650110440bcca3bd9
+ORDER
+    980
+STRIPLEVEL
+    1

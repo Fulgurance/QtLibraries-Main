@@ -1,0 +1,18 @@
+ID
+    0129-Opt-out-of-standard-library-memory_resource-on-macOS
+AUTHOR
+    Stefan Gerlach <stefan.gerlach@uni-konstanz.de>
+DATE
+    2024-05-19
+TITLE
+    Opt out of standard library memory_resource on macOS < 14 and iOS < 17
+DESCRIPTION
+    Changes src/corelib/tools/qduplicatetracker_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    44441cfdfb13841f31e620ba706e7113fb42920a6530793bd733e56156269145c6580a38b7b458a0c68a2a71e58aaffb470d9d839c3172cb47082ae658369de3
+ORDER
+    1290
+STRIPLEVEL
+    1

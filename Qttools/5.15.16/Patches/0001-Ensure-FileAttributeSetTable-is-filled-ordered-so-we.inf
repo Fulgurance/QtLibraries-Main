@@ -1,0 +1,18 @@
+ID
+    0001-Ensure-FileAttributeSetTable-is-filled-ordered-so-we
+AUTHOR
+    Albert Astals Cid <aacid@kde.org>
+DATE
+    2022-06-16
+TITLE
+    Ensure FileAttributeSetTable is filled ordered so we get the same qch file each time
+DESCRIPTION
+    Changes src/assistant/qhelpgenerator/helpgenerator.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2ed374d2393f4091c68805260034b9e70406c1b9c1928b5fcd9bea05f367df84ec22b3819fc891fb283b5d1f87fbb0942a592e66ad089b20f269c8ad6347ea4a
+ORDER
+    10
+STRIPLEVEL
+    1

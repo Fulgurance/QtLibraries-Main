@@ -1,0 +1,18 @@
+ID
+    0051-Use-class-scope-to-refer-to-static-function
+AUTHOR
+    Mårten Nordheim <marten.nordheim@qt.io>
+DATE
+    2022-07-25
+TITLE
+    Use class scope to refer to static function
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/dbusconnection.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    049af22ea0e7c69831ce124b8cc5fe80576e0e45ca7b2939785a2fdd907da4b83c46a328c3a6983fa89c2ffce655b22218b628d68f54deb0bbe335335ac9cac0
+ORDER
+    510
+STRIPLEVEL
+    1

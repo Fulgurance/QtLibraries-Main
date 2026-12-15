@@ -1,0 +1,18 @@
+ID
+    0115-Fix-crash-in-font-distancefield-computation
+AUTHOR
+    Eirik Aavitsland <eirik.aavitsland@qt.io>
+DATE
+    2024-08-12
+TITLE
+    Fix crash in font distancefield computation
+DESCRIPTION
+    Changes src/gui/painting/qpathsimplifier.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5c905462b9a097d4f645a4f3e026a1e066db1a5a4f458929de58932a1991456985f092d1e14e9ed342721024f3886a879fd763dd4db5136c1c81a5a04e6a0d51
+ORDER
+    1150
+STRIPLEVEL
+    1

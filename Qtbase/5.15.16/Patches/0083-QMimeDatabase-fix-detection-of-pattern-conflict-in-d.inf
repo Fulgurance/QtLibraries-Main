@@ -1,0 +1,18 @@
+ID
+    0083-QMimeDatabase-fix-detection-of-pattern-conflict-in-d
+AUTHOR
+    David Faure <david.faure@kdab.com>
+DATE
+    2023-08-28
+TITLE
+    QMimeDatabase: fix detection of pattern conflict in different prefixes
+DESCRIPTION
+    Changes src/corelib/mimetypes/qmimeprovider.cpp, src/corelib/mimetypes/qmimeprovider_p.h, tests/auto/corelib/mimetypes/qmimedatabase/testdata.qrc and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    fc1dfd2690ea489529238758b51bfa619e11562b83e22676b4e2ffec9b26f7fa661a26b4ac3833425653ab2ec2f2597cea5e3c82f54bcd862f9fcc41fddd4c2c
+ORDER
+    830
+STRIPLEVEL
+    1

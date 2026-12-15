@@ -1,0 +1,18 @@
+ID
+    0054-Fix-typo-in-code
+AUTHOR
+    Duan Ting <duanting@uniontech.com>
+DATE
+    2022-06-22
+TITLE
+    Fix typo in code
+DESCRIPTION
+    Changes src/plugins/platforms/eglfs/deviceintegration/eglfs_kms_support/qeglfskmseventreader.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0beda8947c7bb3380e6064a858f875100d79a48386330e0edfcd198feb58fd1b6f2d679f4f759966a95d1db1556e704a871fe2001cf67e00767908227b097da8
+ORDER
+    540
+STRIPLEVEL
+    1

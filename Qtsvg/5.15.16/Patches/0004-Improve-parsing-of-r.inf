@@ -1,0 +1,18 @@
+ID
+    0004-Improve-parsing-of-r
+AUTHOR
+    Allan Sandfeld Jensen <allan.jensen@qt.io>
+DATE
+    2021-03-05
+TITLE
+    Improve parsing of "r"
+DESCRIPTION
+    Changes src/svg/qsvghandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d8d4d4b0da4316264325af8715e8277cc4e8159ec0d40892e39b4707007327467eed3e7872a3c0f3bb7be924d6f27bde10cd7e9d1e8ee33cf4da50cd7ff0c1cf
+ORDER
+    40
+STRIPLEVEL
+    1

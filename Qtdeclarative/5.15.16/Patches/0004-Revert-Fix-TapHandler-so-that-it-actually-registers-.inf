@@ -1,0 +1,18 @@
+ID
+    0004-Revert-Fix-TapHandler-so-that-it-actually-registers-
+AUTHOR
+    Albert Astals Cid <aacid@kde.org>
+DATE
+    2021-11-16
+TITLE
+    Revert "Fix TapHandler so that it actually registers a tap"
+DESCRIPTION
+    Changes src/quick/handlers/qquickhandlerpoint.cpp, src/quick/handlers/qquicksinglepointhandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    87bcb5fb1f8bd88aae23f70c590a41e5bd3cc6f93e5a1e94748f0fed0bd77aba11cbd844e8f375c08313dce0ac9ac20dea325134e0aca7bf307757fd52d18ce0
+ORDER
+    40
+STRIPLEVEL
+    1

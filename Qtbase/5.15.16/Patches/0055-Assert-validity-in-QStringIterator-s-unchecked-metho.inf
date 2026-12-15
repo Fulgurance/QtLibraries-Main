@@ -1,0 +1,18 @@
+ID
+    0055-Assert-validity-in-QStringIterator-s-unchecked-metho
+AUTHOR
+    Edward Welbourne <edward.welbourne@qt.io>
+DATE
+    2020-08-12
+TITLE
+    Assert validity in QStringIterator's unchecked methods
+DESCRIPTION
+    Changes src/corelib/text/qstringiterator_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    84c22452e496775dca575e66dd45d97f552e850e6d305f5b95e0fe7d23af2a90d250cbc263d3104cfbea64d949f10636413bf1c84237e5ffada23c9abb349f42
+ORDER
+    550
+STRIPLEVEL
+    1

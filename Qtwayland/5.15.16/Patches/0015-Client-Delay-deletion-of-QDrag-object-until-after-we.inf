@@ -1,0 +1,18 @@
+ID
+    0015-Client-Delay-deletion-of-QDrag-object-until-after-we
+AUTHOR
+    Arjen Hiemstra <ahiemstra@heimr.nl>
+DATE
+    2021-11-18
+TITLE
+    Client: Delay deletion of QDrag object until after we're done with it
+DESCRIPTION
+    Changes src/client/qwaylanddnd.cpp, src/client/qwaylanddnd_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bc1fe2c8ca724568a3da9958f04e2c7abdc6211eb5b897c159c51389e864bf5819dc0d80c2dcce7c650439510394ef1b10c6de12859b9747069f27e0da1a0ef2
+ORDER
+    150
+STRIPLEVEL
+    1

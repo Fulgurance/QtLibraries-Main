@@ -1,0 +1,18 @@
+ID
+    0112-a11y-atspi-Add-null-checks-in-table-iface-methods
+AUTHOR
+    Volker Hilsheimer <volker.hilsheimer@qt.io>
+DATE
+    2024-06-03
+TITLE
+    a11y atspi: Add null checks in table iface methods
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/atspiadaptor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    53cfe8b5c2c9d7475464caef161e950e88ba10862e239a193f9211a61366400fdb90f6ef805ec4f2cdc53acb380ab01d6171707e28300cb64a382d16c339963b
+ORDER
+    1120
+STRIPLEVEL
+    1

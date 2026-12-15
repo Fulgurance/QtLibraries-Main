@@ -1,0 +1,18 @@
+ID
+    0020-Client-Remove-mWaitingForUpdateDelivery
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-02-01
+TITLE
+    Client: Remove mWaitingForUpdateDelivery
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, src/client/qwaylandwindow_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b96d93358426d24b4c69c47cb2b2b8dd2581166eeccdbcd3ca5385d0ccd8d74e5280ab62f795e61b9c00cc4c8fbdac68f02c77b4baeb85b0b23f1ba9e1e956ed
+ORDER
+    200
+STRIPLEVEL
+    1

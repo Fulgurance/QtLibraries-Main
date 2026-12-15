@@ -1,0 +1,18 @@
+ID
+    0124-Fix-Wdouble-promotion-in-FP-overload-of-convertDoubl
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-09-12
+TITLE
+    Fix -Wdouble-promotion in FP overload of convertDoubleTo()
+DESCRIPTION
+    Changes src/corelib/text/qlocale_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b668748081cafc70e34a063307a96d9c0a2564fa05968895da284126b00e1e819dd16dc622175a1c7c56250773fb42b93ee1fa5425745534ef55908474660e62
+ORDER
+    1240
+STRIPLEVEL
+    1

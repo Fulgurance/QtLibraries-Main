@@ -1,0 +1,18 @@
+ID
+    0016-Client-Avoid-processing-of-events-when-showing-windo
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2021-11-14
+TITLE
+    Client: Avoid processing of events when showing windows
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0e0f127f402220aa73fde251d181c03658a373a61182ac903aa5a77eff9558af10437ba645729161301c92875e6e28903567a207f414b92d03b515a7f66b0668
+ORDER
+    160
+STRIPLEVEL
+    1

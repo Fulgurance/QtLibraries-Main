@@ -1,0 +1,18 @@
+ID
+    0091-QLibraryPrivate-Actually-merge-load-hints
+AUTHOR
+    Ievgenii Meshcheriakov <ievgenii.meshcheriakov@qt.io>
+DATE
+    2023-06-13
+TITLE
+    QLibraryPrivate: Actually merge load hints
+DESCRIPTION
+    Changes src/corelib/plugin/qlibrary.cpp, src/corelib/plugin/qpluginloader.cpp, tests/auto/corelib/plugin/qfactoryloader/plugin1/plugin1.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cca8860134e5c5992e364924623fe30dd4f5325c73beec5ec94eaf9d13b8fe6b2e4dea9ee644abadf82311292fd129a87cfb52c067763082a87a62434dd8a074
+ORDER
+    910
+STRIPLEVEL
+    1

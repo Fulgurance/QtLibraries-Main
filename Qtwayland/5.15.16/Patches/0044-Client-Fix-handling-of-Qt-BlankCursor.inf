@@ -1,0 +1,18 @@
+ID
+    0044-Client-Fix-handling-of-Qt-BlankCursor
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-11-22
+TITLE
+    Client: Fix handling of Qt::BlankCursor
+DESCRIPTION
+    Changes src/client/qwaylandinputdevice.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    475bdf0aa422d5d287f8595b7fc765b6e997647f936736ea6d0bcbbb4175fb46507b6accace0f6c995512c22985eed90637620869c844820014b8ff1e783163f
+ORDER
+    440
+STRIPLEVEL
+    1

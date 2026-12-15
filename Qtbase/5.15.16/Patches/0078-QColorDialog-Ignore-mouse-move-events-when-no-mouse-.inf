@@ -1,0 +1,18 @@
+ID
+    0078-QColorDialog-Ignore-mouse-move-events-when-no-mouse-
+AUTHOR
+    Axel Spoerl <axel.spoerl@qt.io>
+DATE
+    2023-07-27
+TITLE
+    QColorDialog: Ignore mouse move events when no mouse button is pressed
+DESCRIPTION
+    Changes src/widgets/dialogs/qcolordialog.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ae41369b3081585151f0726d249df1b8be02a949ad4f99db20066cf9c70cb786b5ca5d99931a1340240470b59582d1bc8c337cad06a1194757ab048ef12a1367
+ORDER
+    780
+STRIPLEVEL
+    1

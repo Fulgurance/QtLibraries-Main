@@ -1,0 +1,18 @@
+ID
+    0016-Remove-checks-for-glibc-2-from-qplatformdefs.h-files
+AUTHOR
+    Joerg Bornemann <joerg.bornemann@qt.io>
+DATE
+    2020-04-20
+TITLE
+    Remove checks for glibc < 2 from qplatformdefs.h files
+DESCRIPTION
+    Changes mkspecs/common/android/qplatformdefs.h, mkspecs/linux-clang/qplatformdefs.h, mkspecs/linux-g++/qplatformdefs.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    15b6e081402556e0b552d441427bc603728685a8fb2a9c50de19ee9c7b2e556ba05448d5daf5b754f8ef204c2ed5ccc46a0ddceab4df91e8399401bcace75b69
+ORDER
+    160
+STRIPLEVEL
+    1

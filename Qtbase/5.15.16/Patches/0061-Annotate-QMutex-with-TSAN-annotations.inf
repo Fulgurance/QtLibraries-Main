@@ -1,0 +1,18 @@
+ID
+    0061-Annotate-QMutex-with-TSAN-annotations
+AUTHOR
+    Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+DATE
+    2022-04-10
+TITLE
+    Annotate QMutex with TSAN annotations
+DESCRIPTION
+    Changes src/corelib/thread/qfutex_p.h, src/corelib/thread/qmutex.h, src/corelib/thread/qtsan_impl.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f8f15975dae204d94e40a9d242b5764035cfb4748c238c786764a0fa95b9b7e89c4998002361e4ea99176202c67345cdd55781d074faf96b3c176528ca845349
+ORDER
+    610
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0011-Client-Always-destroy-frame-callback-in-the-actual-c
+AUTHOR
+    Georges Basile Stavracas Neto <gbsneto@gnome.org>
+DATE
+    2021-05-27
+TITLE
+    Client: Always destroy frame callback in the actual callback
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    674f4872c40ed7584b1c1edfbe603c461d68e1bc984007409b6fe051f1352d25a4063dbab81b422b682553aa4fe9f79dd09ab84d9c2e07036592c309c03a166d
+ORDER
+    110
+STRIPLEVEL
+    1

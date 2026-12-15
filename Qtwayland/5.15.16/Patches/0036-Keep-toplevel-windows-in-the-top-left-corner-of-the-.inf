@@ -1,0 +1,18 @@
+ID
+    0036-Keep-toplevel-windows-in-the-top-left-corner-of-the-
+AUTHOR
+    David Redondo <qt@david-redondo.de>
+DATE
+    2022-06-08
+TITLE
+    Keep toplevel windows in the top left corner of the screen
+DESCRIPTION
+    Changes src/client/qwaylandintegration.cpp, src/client/qwaylandwindow.cpp, src/client/qwaylandwindow_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    82fa57335cdaa5e88b65ea35d5253cc805cb7bc00426330397846446f105a6281e36a8081d16ea1cf4aaa191a17d838002258acf1461a87fe1e5647eb99e6443
+ORDER
+    360
+STRIPLEVEL
+    1

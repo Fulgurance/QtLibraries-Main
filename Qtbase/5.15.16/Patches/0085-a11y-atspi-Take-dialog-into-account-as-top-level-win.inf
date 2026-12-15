@@ -1,0 +1,18 @@
+ID
+    0085-a11y-atspi-Take-dialog-into-account-as-top-level-win
+AUTHOR
+    Michael Weghorn <m.weghorn@posteo.de>
+DATE
+    2022-07-18
+TITLE
+    a11y atspi: Take dialog into account as top-level window
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/atspiadaptor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    152aef2cf5ad7bc373248c6ac5cca2fa3a389fbd99fe020d5c83cc00ba09915de700028527f5874c95bd995a3c421ad604cfdc29ceb853b7418673e67fb0d0b1
+ORDER
+    850
+STRIPLEVEL
+    1

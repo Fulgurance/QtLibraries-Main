@@ -1,0 +1,18 @@
+ID
+    0126-QDuplicateTracker-fix-redundant
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-09-12
+TITLE
+    QDuplicateTracker: fix redundant ;
+DESCRIPTION
+    Changes src/corelib/tools/qduplicatetracker_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ca13a5b4c289750dc0a85c39077157e43aedd4da8ecd7f7cb9b97aa7d4536c652491d7bd6a520ba1b9c656da9b29917a35e330d0dad44757250f4b815dbf9020
+ORDER
+    1260
+STRIPLEVEL
+    1

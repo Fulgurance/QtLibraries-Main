@@ -1,0 +1,18 @@
+ID
+    0044-Drop-call-to-setPlatformScreen-in-QHighDpiScaling-se
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2022-06-29
+TITLE
+    Drop call to setPlatformScreen in QHighDpiScaling::setScreenFactor
+DESCRIPTION
+    Changes src/gui/kernel/qhighdpiscaling.cpp, src/gui/kernel/qscreen.cpp, src/gui/kernel/qscreen_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    fabacd5ddcfa5cde9a2c469a12303c4c96bdd433ca461cc4829ad00d0830d7ac90735c55fa2d14d8d8a89663ad3ae3c50a9057cd301a0d6dd17f7a265fbe71ec
+ORDER
+    440
+STRIPLEVEL
+    1

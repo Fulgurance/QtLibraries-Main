@@ -1,0 +1,18 @@
+ID
+    0014-Client-Implement-DataDeviceV3
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2021-02-16
+TITLE
+    Client: Implement DataDeviceV3
+DESCRIPTION
+    Changes src/client/qwaylanddatadevice.cpp, src/client/qwaylanddatadevice_p.h, src/client/qwaylanddatadevicemanager.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c474e93511701be305866ae3f2d5a844a6d7008d5f1b42cef79a688d308781111b6ec0953366806345bcc662fcee187f127b82e0d5c9aa78610367f49bfb1900
+ORDER
+    140
+STRIPLEVEL
+    1

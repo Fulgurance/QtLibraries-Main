@@ -1,0 +1,18 @@
+ID
+    0002-Fix-handling-of-surrogates-in-QBidiAlgorithm
+AUTHOR
+    Edward Welbourne <edward.welbourne@qt.io>
+DATE
+    2021-02-08
+TITLE
+    Fix handling of surrogates in QBidiAlgorithm
+DESCRIPTION
+    Changes src/gui/text/qtextengine.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d13d6653ceaac5603162ce91c2fba7f088a4da80d9af763ff89e039c925dea0efbf009dd1d16f7339e679b06d67618fb81b7cba2b53dabe63c122e6e1843c898
+ORDER
+    20
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0003-Don-t-own-unique-name-for-QDBusTrayIcon
+AUTHOR
+    Ilya Fedin <fedin-ilja2010@ya.ru>
+DATE
+    2021-04-12
+TITLE
+    Don't own unique name for QDBusTrayIcon
+DESCRIPTION
+    Changes src/platformsupport/themes/genericunix/dbusmenu/qdbusmenuconnection.cpp, src/platformsupport/themes/genericunix/dbusmenu/qdbusmenuconnection_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    872eb5091c45001083b4d59929b02bdf8b38e074e5ce6a68e6a2d44f4d20a4969ce435c664fb16ec88e7e2c338cab11eeee09a0bb158748f6c6a635f2a82b544
+ORDER
+    30
+STRIPLEVEL
+    1

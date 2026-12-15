@@ -1,0 +1,18 @@
+ID
+    0130-xcb-Sync-XCB-connection-after-reparenting-window
+AUTHOR
+    Tor Arne Vestbø <tor.arne.vestbo@qt.io>
+DATE
+    2024-08-28
+TITLE
+    xcb: Sync XCB connection after reparenting window
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    591eccc92a9d691e14b3c307d224c5e747776451e18f80fb5575f818c16b4ea2ba05be5454d738e8822cc06ad5686424db5238b3c6dcdcc76fff0ce84d29a7f6
+ORDER
+    1300
+STRIPLEVEL
+    1

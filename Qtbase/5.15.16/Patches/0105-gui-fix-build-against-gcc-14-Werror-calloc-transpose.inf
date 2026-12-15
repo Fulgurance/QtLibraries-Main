@@ -1,0 +1,18 @@
+ID
+    0105-gui-fix-build-against-gcc-14-Werror-calloc-transpose
+AUTHOR
+    Liang Qi <liang.qi@qt.io>
+DATE
+    2024-03-21
+TITLE
+    gui: fix build against gcc-14 (-Werror=calloc-transposed-args)
+DESCRIPTION
+    Changes src/gui/painting/qpaintengine_raster.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    7b9db2da3ec0f044a5ff6a374a0aa21c38abc9230c57e016a33539dc51cc529aa533dd78f7a5146d8ce084c62c895512e01535dc3602916f9676617cb5c4b19c
+ORDER
+    1050
+STRIPLEVEL
+    1

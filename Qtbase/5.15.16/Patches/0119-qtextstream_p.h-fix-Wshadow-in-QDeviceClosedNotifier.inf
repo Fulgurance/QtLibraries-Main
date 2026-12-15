@@ -1,0 +1,18 @@
+ID
+    0119-qtextstream_p.h-fix-Wshadow-in-QDeviceClosedNotifier
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-09-17
+TITLE
+    qtextstream_p.h: fix -Wshadow in QDeviceClosedNotifier
+DESCRIPTION
+    Changes src/corelib/serialization/qtextstream_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    80e3033667af0ab1123de5039b0237d54c8b9a2f3daa6eeebae4bbe24bfcbd2579107384cf2bbc1ee2f90375763fab5412920da485005568a678a2a98e681f1f
+ORDER
+    1190
+STRIPLEVEL
+    1

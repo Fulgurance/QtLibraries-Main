@@ -1,0 +1,18 @@
+ID
+    0063-Scale-BMP-color-samples-with-periodic-bit-expansion
+AUTHOR
+    Martin Walch <walch.martin@web.de>
+DATE
+    2022-10-01
+TITLE
+    Scale BMP color samples with periodic bit expansion
+DESCRIPTION
+    Changes src/gui/image/qbmphandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ceda527fd09c20ebc4a2862bb0bae365a3878f99c9a99ec031b480a045c5a804c39d37cc17ff74cedeaac1b2ca5b12930b0dae4e81027d7c20f1f270c22b9545
+ORDER
+    630
+STRIPLEVEL
+    1

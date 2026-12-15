@@ -1,0 +1,18 @@
+ID
+    0008-fix-Optimize-the-performance-of-the-inotify-file-sys
+AUTHOR
+    Gong Heng <gongheng@uniontech.com>
+DATE
+    2021-03-18
+TITLE
+    fix: Optimize the performance of the inotify file system monitoring program。
+DESCRIPTION
+    Changes src/corelib/io/qfilesystemwatcher_inotify.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0600bcf692450fdc94344f1303b0c93bcb55606cb7d8fa9cc6defcb02dcd581a6d0deca01e69360ceac97a670ea8d23cb864a1eb5d265f015357741941d54298
+ORDER
+    80
+STRIPLEVEL
+    1

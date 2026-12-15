@@ -1,0 +1,18 @@
+ID
+    0075-Fix-tst_moc-for-C-17
+AUTHOR
+    Olivier Goffart <ogoffart@woboq.com>
+DATE
+    2019-12-05
+TITLE
+    Fix tst_moc for C++17
+DESCRIPTION
+    Changes tests/auto/tools/moc/allmocs_baseline_in.json, tests/auto/tools/moc/moc.pro, dev/null and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    047bdcd847a2e27aee5d3e237fff1e074c95fce1c1c8df64478ebcac9c1a5f17cef88b0b653324172fe2e54907cfc9399d4df8b0ff8898b6af3314bcc7f81b52
+ORDER
+    750
+STRIPLEVEL
+    1

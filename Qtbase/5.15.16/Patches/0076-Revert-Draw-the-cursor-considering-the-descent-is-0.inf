@@ -1,0 +1,18 @@
+ID
+    0076-Revert-Draw-the-cursor-considering-the-descent-is-0
+AUTHOR
+    Albert Astals Cid <aacid@kde.org>
+DATE
+    2023-06-12
+TITLE
+    Revert "Draw the cursor considering the descent is 0"
+DESCRIPTION
+    Changes src/gui/text/qtextlayout.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bf3a5017fccafa8c313f85049de12ec9c9c5995579288c3f6f439279c655817182fca2f31b4a90b35f4848e46ca21447f6f219369b30f08215625ba13d291aee
+ORDER
+    760
+STRIPLEVEL
+    1

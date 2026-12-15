@@ -1,0 +1,18 @@
+ID
+    0052-add-color-picking-support-on-wayland-using-the-XDG-d
+AUTHOR
+    Harald Sitter <sitter@kde.org>
+DATE
+    2022-07-11
+TITLE
+    add color picking support on wayland using the XDG desktop portal
+DESCRIPTION
+    Changes src/gui/kernel/qplatformservices.cpp, src/gui/kernel/qplatformservices.h, src/platformsupport/services/genericunix/qgenericunixservices.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f34d9c7518b1e19f13a097829c5bf3e78bd6c860a0aa12425609093f1427ab9a2a824d30e85bded7348b80270f766a7c3ac1615c3f8bf87f917355e56096237e
+ORDER
+    520
+STRIPLEVEL
+    1

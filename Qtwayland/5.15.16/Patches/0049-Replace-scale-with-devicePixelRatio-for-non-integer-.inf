@@ -1,0 +1,18 @@
+ID
+    0049-Replace-scale-with-devicePixelRatio-for-non-integer-
+AUTHOR
+    Jungi Byun <jungi.byun@lge.com>
+DATE
+    2021-01-27
+TITLE
+    Replace scale with devicePixelRatio for non-integer scaling
+DESCRIPTION
+    Changes src/client/qwaylandabstractdecoration.cpp, src/client/qwaylandshmbackingstore.cpp, src/client/qwaylandshmbackingstore_p.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    aea9a46daa2cf6cab0682c6aeeb749be21e58c9f0edb52a0e88706c0b0e59270aaa8cdf3270b05fc4f8c989dc861a5078caf3969b3ff2afed50e8ead97713147
+ORDER
+    490
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0088-QTextLayout-Reconsider-cursor-drawing-on-TextObject
+AUTHOR
+    Tang Haixiang <tanghaixiang@uniontech.com>
+DATE
+    2022-10-14
+TITLE
+    QTextLayout: Reconsider cursor drawing on TextObject
+DESCRIPTION
+    Changes src/gui/text/qtextlayout.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e4679bb2e4b7c658ac63b7280efc618eaaa0de75cfaaa68db4361651fbefc10505141f082ca661ea71d680c54e1bed951eb878ab04a3211745aeeccab64d2747
+ORDER
+    880
+STRIPLEVEL
+    1

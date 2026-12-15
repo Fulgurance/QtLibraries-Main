@@ -1,0 +1,18 @@
+ID
+    0025-Fix-race-condition-on-mWaitingForUpdateDelivery
+AUTHOR
+    Paul Olav Tvete <paul.tvete@qt.io>
+DATE
+    2022-03-15
+TITLE
+    Fix race condition on mWaitingForUpdateDelivery
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, src/client/qwaylandwindow_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c849629619b242aba5bb2045afc91b5472258fd9081c8edf689406637ff6ee04dea88e9966d26fae2fb02244cd8b260eeb7c36f908c85665dee19b91fab5478c
+ORDER
+    250
+STRIPLEVEL
+    1

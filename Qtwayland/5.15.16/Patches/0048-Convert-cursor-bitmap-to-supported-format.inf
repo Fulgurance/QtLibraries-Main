@@ -1,0 +1,18 @@
+ID
+    0048-Convert-cursor-bitmap-to-supported-format
+AUTHOR
+    Michael Weghorn <m.weghorn@posteo.de>
+DATE
+    2023-02-20
+TITLE
+    Convert cursor bitmap to supported format
+DESCRIPTION
+    Changes src/client/qwaylandcursor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e007bfb34fbd3ccc3e3403a667dc4515bf8ab095828de893439bd2912aebde819419851f2fe30033c7893541e7f03ee696ec559ce100503c19ce05334fb80bba
+ORDER
+    480
+STRIPLEVEL
+    1

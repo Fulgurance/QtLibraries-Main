@@ -1,0 +1,18 @@
+ID
+    0003-Fix-text-x-y-when-the-length-is-not-in-pixels
+AUTHOR
+    Albert Astals Cid <albert.astals.cid@kdab.com>
+DATE
+    2021-10-11
+TITLE
+    Fix text x/y when the length is not in pixels
+DESCRIPTION
+    Changes src/svg/qsvghandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b4cefabcbe2640919afdf942503b8088537896b028b82f5d07d320997232b307c4eb2736aa36f9bad27484eac67049c0906869b4e66dae5818e6cc5466cca16d
+ORDER
+    30
+STRIPLEVEL
+    1

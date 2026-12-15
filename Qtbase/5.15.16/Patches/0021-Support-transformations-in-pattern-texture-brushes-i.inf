@@ -1,0 +1,18 @@
+ID
+    0021-Support-transformations-in-pattern-texture-brushes-i
+AUTHOR
+    Eirik Aavitsland <eirik.aavitsland@qt.io>
+DATE
+    2021-10-01
+TITLE
+    Support transformations in pattern/texture brushes in pdf
+DESCRIPTION
+    Changes src/gui/painting/qpdf.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c74aa1fc0099bff03a6800726b640ee8988a8050bb2005178d7f61e1d39f9fc556788c0ea8e7b9085c1d00da65d5f95b1a5a020f5f4f50a6f89c2641aff81c94
+ORDER
+    210
+STRIPLEVEL
+    1

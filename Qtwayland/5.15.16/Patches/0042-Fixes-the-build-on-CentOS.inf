@@ -1,0 +1,18 @@
+ID
+    0042-Fixes-the-build-on-CentOS
+AUTHOR
+    Aleix Pol <aleixpol@kde.org>
+DATE
+    2022-12-19
+TITLE
+    Fixes the build on CentOS
+DESCRIPTION
+    Changes src/client/qwaylandshmbackingstore.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4ac32bf8d0ef6a07fb4e197b94737a1dfe1c0cb65a5025646fea2fcd658d037ed8c308846fd9ae6f018f70a544fcb113dc3a96013ad33220ca4ae3656cc8b0b3
+ORDER
+    420
+STRIPLEVEL
+    1

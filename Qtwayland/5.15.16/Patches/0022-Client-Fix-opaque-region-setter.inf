@@ -1,0 +1,18 @@
+ID
+    0022-Client-Fix-opaque-region-setter
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-02-19
+TITLE
+    Client: Fix opaque region setter
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    9fca8ecff9985a6f573f37c05dd466e646695f2d230eaf3f2ec9ca5be5912c6b932f155e668999a261be6169233656703e7e1854cfa367c2e4b7097d3dffbc78
+ORDER
+    220
+STRIPLEVEL
+    1

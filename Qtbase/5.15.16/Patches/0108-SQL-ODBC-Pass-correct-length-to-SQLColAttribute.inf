@@ -1,0 +1,18 @@
+ID
+    0108-SQL-ODBC-Pass-correct-length-to-SQLColAttribute
+AUTHOR
+    Christian Ehrlicher <ch.ehrlicher@gmx.de>
+DATE
+    2023-01-22
+TITLE
+    SQL/ODBC: Pass correct length to SQLColAttribute()
+DESCRIPTION
+    Changes src/plugins/sqldrivers/odbc/qsql_odbc.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b85635f132ab2b16c0dcbb489cd70acae7d550d213b90f9cf87d2dc04a6471f921986b7307a7fa4f70fcd3b97d473941c1b5db160617f0778bff96e8e360172e
+ORDER
+    1080
+STRIPLEVEL
+    1

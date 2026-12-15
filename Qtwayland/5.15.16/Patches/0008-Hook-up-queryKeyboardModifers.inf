@@ -1,0 +1,18 @@
+ID
+    0008-Hook-up-queryKeyboardModifers
+AUTHOR
+    David Redondo <qt@david-redondo.de>
+DATE
+    2021-05-26
+TITLE
+    Hook up queryKeyboardModifers
+DESCRIPTION
+    Changes src/client/qwaylandintegration.cpp, src/client/qwaylandintegration_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    81467f8149ad3812201d69ff48465f18fac0a61427455ae21db5e95c4b7a9a6f6eeeb2e9755633aa715f0c0d6d35fbf3f49ac555b3521316376b1e1f3e6cd15c
+ORDER
+    80
+STRIPLEVEL
+    1

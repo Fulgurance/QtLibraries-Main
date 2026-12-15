@@ -1,0 +1,18 @@
+ID
+    0122-Add-__attribute__-format-printf-to-q-v-nprintf
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-07-29
+TITLE
+    Add __attribute__((format(printf()))) to q(v)nprintf()
+DESCRIPTION
+    Changes src/corelib/text/qbytearray.h, tests/auto/corelib/text/qbytearray/tst_qbytearray.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a0e363d135dd654b4cb57e8e4c8f077c42296de337af555ed989470b93fdae675f5dd466aac644e4828870da1b85263a45727cf6a0cfeb29d56c3ea5803a921b
+ORDER
+    1220
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0120-qendian_p.h-fix-Wshadow-warning
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-09-12
+TITLE
+    qendian_p.h: fix -Wshadow warning
+DESCRIPTION
+    Changes src/corelib/global/qendian_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3f9430c2c37171b1578fd256fafe86c552827ac361413562bd22c9e3e48c187fbe89906870b6cdc3d2dd1cc569f1a9dff24fe5f504ea96d0746e23e9101bd02a
+ORDER
+    1200
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0089-a11y-atspi-Map-ButtonMenu-role-to-AT-SPI-equivalent
+AUTHOR
+    Michael Weghorn <m.weghorn@posteo.de>
+DATE
+    2023-07-13
+TITLE
+    a11y atspi: Map ButtonMenu role to AT-SPI equivalent
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/bridge.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a05899f07ab4212bc003d54e6a0eca77f676b0c842659405b27208ad9358fca18cb8e01293b3414ad2ae374caa3226c4d9810668e0b51fbabe925556459d3fdf
+ORDER
+    890
+STRIPLEVEL
+    1

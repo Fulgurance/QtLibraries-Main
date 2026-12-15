@@ -1,0 +1,18 @@
+ID
+    0040-Fix-frame-sync-related-to-unprotected-multithread-ac
+AUTHOR
+    Weng Xuetian <wengxt@gmail.com>
+DATE
+    2022-11-27
+TITLE
+    Fix frame sync related to unprotected multithread access
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, src/client/qwaylandwindow_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    29de398c15b63540b8d62f8d164404697aff41be46d107799d6aa20fb3fb6cdea9b00bca01bedabd4ef8a9a833bfe6db74c2114bdab176c341d4f048054d3474
+ORDER
+    400
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0023-Revert-Fix-highdpi-conversion-of-QTabletEvent-coordi
+AUTHOR
+    Albert Astals Cid <aacid@kde.org>
+DATE
+    2021-10-12
+TITLE
+    Revert "Fix highdpi conversion of QTabletEvent coordinates on xcb"
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbconnection_xi2.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ab42b1381b62df080e4c68a7f38b8d7f9e02319c7863c59e14f4d28005d0c85383b67723f18b692afc478d933dde9562524a45367e58c8012ab7ede782ced62e
+ORDER
+    230
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0005-Make-sure-QQuickWidget-and-its-offscreen-window-s-sc
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-01-29
+TITLE
+    Make sure QQuickWidget and its offscreen window's screens are always in sync
+DESCRIPTION
+    Changes src/quickwidgets/qquickwidget.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5cadea8b94877d61ecc31f75a4348dab1a2e1163cba07c20ecf386cbdc8add0149b393d03ad8b8e1f38dd7c1fa095265c901c425afbc976d880b0cb48cb171f3
+ORDER
+    50
+STRIPLEVEL
+    1

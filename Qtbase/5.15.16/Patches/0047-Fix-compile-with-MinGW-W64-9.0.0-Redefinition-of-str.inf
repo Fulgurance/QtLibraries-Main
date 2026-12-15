@@ -1,0 +1,18 @@
+ID
+    0047-Fix-compile-with-MinGW-W64-9.0.0-Redefinition-of-str
+AUTHOR
+    Jonas Kvinge <jonas@jkvinge.net>
+DATE
+    2021-08-16
+TITLE
+    Fix compile with MinGW-W64 9.0.0: Redefinition of 'struct _FILE_ID_INFO'
+DESCRIPTION
+    Changes src/corelib/io/qfilesystemengine_win.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    82dc506959c9815261214da564374ce5e1599c2b7f2f0638df6695ec7ac3d208e6ea6dbff57ee12cf455bc621e06b407d14db1b1c3626a1c550cba156bbf4f9d
+ORDER
+    470
+STRIPLEVEL
+    1

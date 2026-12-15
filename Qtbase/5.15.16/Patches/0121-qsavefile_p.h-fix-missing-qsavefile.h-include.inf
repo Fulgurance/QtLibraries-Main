@@ -1,0 +1,18 @@
+ID
+    0121-qsavefile_p.h-fix-missing-qsavefile.h-include
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-09-16
+TITLE
+    qsavefile_p.h: fix missing qsavefile.h include
+DESCRIPTION
+    Changes src/corelib/io/qsavefile_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e2de7e7ecb14cdc333c5b881632f8ec84102e8e8c483adcd2acf3d1f935cd87fd3f9724940f69d142d35dd3e09a4793bc7472a6b455f8929941f6882def3fb69
+ORDER
+    1210
+STRIPLEVEL
+    1

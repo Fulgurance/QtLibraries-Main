@@ -1,0 +1,18 @@
+ID
+    0033-Fix-compile-tests
+AUTHOR
+    Albert Astals Cid <aacid@kde.org>
+DATE
+    2022-09-09
+TITLE
+    Fix compile tests
+DESCRIPTION
+    Changes tests/auto/client/seatv5/tst_seatv5.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    95a8cb64206c2476f8d78ebad7b96970458f39494e1fb692f47a1e30fd11f3e989c3efcd8d20af69bd2b5469c9d8636f2ecaea3f8e4863ac946b93b71cc61183
+ORDER
+    330
+STRIPLEVEL
+    1

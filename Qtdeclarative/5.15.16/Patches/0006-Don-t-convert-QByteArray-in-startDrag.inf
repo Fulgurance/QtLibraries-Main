@@ -1,0 +1,18 @@
+ID
+    0006-Don-t-convert-QByteArray-in-startDrag
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2022-11-01
+TITLE
+    Don't convert QByteArray in `startDrag`
+DESCRIPTION
+    Changes src/quick/items/qquickdrag.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2d207c11938c8315f804b0198a3cd42461cc4aeeb243c71ce561e97678aa84f47ee5b479b9593a8514d40dafbbe5c90f0de75ea89518bc769eff9857e0bdc1da
+ORDER
+    60
+STRIPLEVEL
+    1

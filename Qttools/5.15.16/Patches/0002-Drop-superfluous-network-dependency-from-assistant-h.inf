@@ -1,0 +1,18 @@
+ID
+    0002-Drop-superfluous-network-dependency-from-assistant-h
+AUTHOR
+    Andreas Sturmlechner <asturm@gentoo.org>
+DATE
+    2022-03-18
+TITLE
+    Drop superfluous network dependency from assistant/{help,qhelpgenerator}.pro
+DESCRIPTION
+    Changes src/assistant/help/help.pro, src/assistant/qhelpgenerator/qhelpgenerator.pro.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b4ebfbf4f60c98b2ddfaecebcff3fd8e40af578f30fc0d562ebd4abc96f9d77f3c9616615b8cc1d8887cb59ad09a355cb8d0f52d8dae7952e314cb833efa9ca6
+ORDER
+    20
+STRIPLEVEL
+    1

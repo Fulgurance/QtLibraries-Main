@@ -1,0 +1,18 @@
+ID
+    0082-Fix-highdpi-conversion-of-QTabletEvent-coordinates-o
+AUTHOR
+    Shawn Rutledge <shawn.rutledge@qt.io>
+DATE
+    2020-12-04
+TITLE
+    Fix highdpi conversion of QTabletEvent coordinates on xcb
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbconnection_xi2.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    795d17e474dc258ab2008aa90e945b72287b5248c5e4585e6600ab1f32bff5d722773d3d327f26b6f99e8b58af292b426caf7ae3e979cc9864f7708a6cb4eb9a
+ORDER
+    820
+STRIPLEVEL
+    1

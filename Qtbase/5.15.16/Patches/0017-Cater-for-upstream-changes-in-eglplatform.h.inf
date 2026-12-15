@@ -1,0 +1,18 @@
+ID
+    0017-Cater-for-upstream-changes-in-eglplatform.h
+AUTHOR
+    Laszlo Agocs <laszlo.agocs@qt.io>
+DATE
+    2021-09-20
+TITLE
+    Cater for upstream changes in eglplatform.h
+DESCRIPTION
+    Changes src/gui/configure.json, src/platformsupport/eglconvenience/qt_egl_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    4f3cf607b6449fc107c92189a70598e3abbc90611adb23f6b0da85f32e8fedd2b02aa8baa1d21b964612e2ef6c9d83c1ef838b9e6753e3f3ce26a31cea5b7967
+ORDER
+    170
+STRIPLEVEL
+    1

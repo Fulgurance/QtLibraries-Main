@@ -1,0 +1,18 @@
+ID
+    0035-Fix-a-QDBusConnection-crash-with-pending-calls-when-
+AUTHOR
+    Johannes Rosenqvist <xeroc81@gmail.com>
+DATE
+    2022-05-04
+TITLE
+    Fix a QDBusConnection crash with pending calls when connection is closed
+DESCRIPTION
+    Changes src/dbus/qdbusintegrator.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    30778b9f2cf7db334e152666033e9a60e855f30e02ab1c66e9390ee7e0f1f999b3ffc66a24e46bb0d3b88bb2972e9d4e9679b2a18fc581c11a8058f8c45af706
+ORDER
+    350
+STRIPLEVEL
+    1

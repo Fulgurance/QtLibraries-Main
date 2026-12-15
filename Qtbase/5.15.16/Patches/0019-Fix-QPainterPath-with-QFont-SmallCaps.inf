@@ -1,0 +1,18 @@
+ID
+    0019-Fix-QPainterPath-with-QFont-SmallCaps
+AUTHOR
+    Albert Astals Cid <albert.astals.cid@kdab.com>
+DATE
+    2021-09-28
+TITLE
+    Fix QPainterPath with QFont::SmallCaps
+DESCRIPTION
+    Changes src/gui/painting/qpainterpath.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    9f0299feb9778fec28a1ff69679cd3c017bdabe9827efe3e40209c5fc4131845246cf463a58c93f550fb991ce66d2ba4f80ed23e586e3ecdb038f523e90ff40f
+ORDER
+    190
+STRIPLEVEL
+    1

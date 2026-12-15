@@ -1,0 +1,18 @@
+ID
+    0031-Client-clear-focus-on-touch-cancel
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2022-08-05
+TITLE
+    Client: clear focus on touch cancel
+DESCRIPTION
+    Changes src/client/qwaylandinputdevice.cpp, tests/auto/client/seatv5/tst_seatv5.cpp, tests/auto/client/shared/coreprotocol.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3320fb632cc258d63257416a1d13b84cde1df6882fc1bf4c7651fe486ec3338b993d18b3a5118a742c3a766a56c543a3000f1d451ffac539b013ebc6380f70c4
+ORDER
+    310
+STRIPLEVEL
+    1

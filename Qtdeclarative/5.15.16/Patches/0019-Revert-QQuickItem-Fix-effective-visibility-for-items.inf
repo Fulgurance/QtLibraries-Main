@@ -1,0 +1,18 @@
+ID
+    0019-Revert-QQuickItem-Fix-effective-visibility-for-items
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2023-04-21
+TITLE
+    Revert "QQuickItem: Fix effective visibility for items without parent"
+DESCRIPTION
+    Changes src/quick/items/qquickitem.cpp, tests/auto/quick/qquickitem/tst_qquickitem.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    df0a6eea5e37c0291a8bb4ab578380a56930f05a3434c02659b87eb8b26b97f7dacdfef822e85a0a4019ed0b5e5cc76911f8316fbc5cd447a72649caaae64335
+ORDER
+    190
+STRIPLEVEL
+    1

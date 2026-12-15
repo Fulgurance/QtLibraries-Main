@@ -1,0 +1,18 @@
+ID
+    0040-QAbstractItemDelegate-fix-rect-given-to-tooltip-hand
+AUTHOR
+    David Faure <david.faure@kdab.com>
+DATE
+    2021-03-02
+TITLE
+    QAbstractItemDelegate: fix rect given to tooltip handing
+DESCRIPTION
+    Changes src/widgets/itemviews/qabstractitemdelegate.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    27127533a00afcf52937784b7612944f5b0ed8c5d24bc5e38a3d5977cf9ccaaaf14dba9b263eddcad813437486aece5f1f6ba1955cac377684ebcc21feb60b4e
+ORDER
+    400
+STRIPLEVEL
+    1

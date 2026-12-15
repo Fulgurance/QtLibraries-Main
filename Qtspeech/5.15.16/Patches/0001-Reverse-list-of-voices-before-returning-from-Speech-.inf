@@ -1,0 +1,18 @@
+ID
+    0001-Reverse-list-of-voices-before-returning-from-Speech-
+AUTHOR
+    Jeremy Whiting <jpwhiting@kde.org>
+DATE
+    2022-02-08
+TITLE
+    Reverse list of voices before returning from Speech-Dispatcher
+DESCRIPTION
+    Changes src/plugins/tts/speechdispatcher/qtexttospeech_speechd.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2cb1e7f65f82eb169baabd8d9bed15115432075fc934a91920561832c7f09b45a97af8605363d95e792aaa2ecc1147a5640258c6a299b00115c4adf3d3372bb2
+ORDER
+    10
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0032-QGnomeTheme-Allow-Space-Return-Enter-and-Select-to-p
+AUTHOR
+    Noah Davis <noahadvs@gmail.com>
+DATE
+    2022-02-16
+TITLE
+    QGnomeTheme: Allow Space, Return, Enter and Select to press buttons
+DESCRIPTION
+    Changes src/platformsupport/themes/genericunix/qgenericunixthemes.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1771a19ca1ca95e947762881cb2364a33d512b2d13b44863739088a23f4ae890faf1ec9811c69dab73b005ccbe8af511f99d7f6b386574330ca20b032485d1b1
+ORDER
+    320
+STRIPLEVEL
+    1

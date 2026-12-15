@@ -1,0 +1,18 @@
+ID
+    0068-QSysInfo-prettyProductName-Add-macOS-Ventura-product
+AUTHOR
+    Alexander Rezepkin <etu@vivaldi.net>
+DATE
+    2022-12-07
+TITLE
+    QSysInfo::prettyProductName(): Add macOS Ventura product name
+DESCRIPTION
+    Changes src/corelib/global/qglobal.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2994b835d84dd1137e2da5b7f01573f972b045622f0d0985b9205c2f699a8b53bda653d3a58f38c4b4f1e8ff3064aeeac7f904e08e70f93c2c184fdc08388d5c
+ORDER
+    680
+STRIPLEVEL
+    1

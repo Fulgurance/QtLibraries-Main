@@ -1,0 +1,18 @@
+ID
+    0051-Client-Commit-the-initial-surface-state-explicitly
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2023-08-25
+TITLE
+    Client: Commit the initial surface state explicitly
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0fe39ed2700d7923d21caebe45abc41fce27d6281e44c6737f68c1086e8440bce55c239a9d0668a3d59665ad60b547b44dbc658272db986c221fd4dbe45f3d21
+ORDER
+    510
+STRIPLEVEL
+    1

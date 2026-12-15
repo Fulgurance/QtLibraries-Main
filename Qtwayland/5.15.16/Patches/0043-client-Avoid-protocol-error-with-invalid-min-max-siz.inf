@@ -1,0 +1,18 @@
+ID
+    0043-client-Avoid-protocol-error-with-invalid-min-max-siz
+AUTHOR
+    Eskil Abrahamsen Blomfeldt <eskil.abrahamsen-blomfeldt@qt.io>
+DATE
+    2022-05-23
+TITLE
+    client: Avoid protocol error with invalid min/max size
+DESCRIPTION
+    Changes src/plugins/shellintegration/xdg-shell/qwaylandxdgshell.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e2337ccb4c5b39f6aeb848117129dae1f03ad7bdebd9df3a836709646ddd3e7cf70ea32e364cd1da3758f23ff3bd6786fa5c71d65edcaa27d18b9143c4a9ed10
+ORDER
+    430
+STRIPLEVEL
+    1

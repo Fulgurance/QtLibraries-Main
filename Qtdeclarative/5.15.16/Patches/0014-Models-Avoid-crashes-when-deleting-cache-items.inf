@@ -1,0 +1,18 @@
+ID
+    0014-Models-Avoid-crashes-when-deleting-cache-items
+AUTHOR
+    Ulf Hermann <ulf.hermann@qt.io>
+DATE
+    2023-03-29
+TITLE
+    Models: Avoid crashes when deleting cache items
+DESCRIPTION
+    Changes tests/auto/qml/qqmldelegatemodel/tst_qqmldelegatemodel.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    da6ca88dee69ac5f244b5fb5680173098c1e0ff65135f15cb129e639fb361dad795a5690760a30270f3dfea679e81d022672641b59a29493b08c4c0f0b38f4af
+ORDER
+    140
+STRIPLEVEL
+    1

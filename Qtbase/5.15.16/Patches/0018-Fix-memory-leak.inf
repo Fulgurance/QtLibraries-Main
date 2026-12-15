@@ -1,0 +1,18 @@
+ID
+    0018-Fix-memory-leak
+AUTHOR
+    JiDe Zhang <zhangjide@uniontech.com>
+DATE
+    2021-09-28
+TITLE
+    Fix memory leak
+DESCRIPTION
+    Applies 0018-Fix-memory-leak.patch to Qtbase.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    75ac4b422101f3a58704fad2aa4943d4c36f861704e07fb1f1901f15e0c2e04aa4a33b6a6f9f07ce5be5257de9811263a12ab7b9d6cdbad5c3103385bc840763
+ORDER
+    180
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0059-offer-an-opt-out-of-automatic-xdg-desktop-portal-use
+AUTHOR
+    Harald Sitter <sitter@kde.org>
+DATE
+    2022-10-17
+TITLE
+    offer an opt out of automatic xdg-desktop-portal use
+DESCRIPTION
+    Changes src/platformsupport/services/genericunix/qgenericunixservices.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    30218ca890c8b61912b127900f35c6bcec64ab374780b62e273d94c482c94a2e6e10c2bab94b61c5d69409164b17132d14d9e1d7d4c69c569b6a5f8434e39531
+ORDER
+    590
+STRIPLEVEL
+    1

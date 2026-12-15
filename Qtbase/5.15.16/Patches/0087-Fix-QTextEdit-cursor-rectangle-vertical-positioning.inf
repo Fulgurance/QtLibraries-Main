@@ -1,0 +1,18 @@
+ID
+    0087-Fix-QTextEdit-cursor-rectangle-vertical-positioning
+AUTHOR
+    Andreas Sturmlechner <asturm@gentoo.org>
+DATE
+    2023-06-12
+TITLE
+    Fix QTextEdit cursor rectangle vertical positioning
+DESCRIPTION
+    Changes src/gui/text/qtextlayout.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a29d628f057f55b9ec5aa4fe3a5e2de6d527a7f575e415f23edb6915d17ac7a14de95dd76da9c0ee6f7b9570b9900c4764dd724276e6ac4eaf33dd135a41aecd
+ORDER
+    870
+STRIPLEVEL
+    1

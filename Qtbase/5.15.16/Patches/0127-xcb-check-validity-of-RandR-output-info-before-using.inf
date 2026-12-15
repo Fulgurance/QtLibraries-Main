@@ -1,0 +1,18 @@
+ID
+    0127-xcb-check-validity-of-RandR-output-info-before-using
+AUTHOR
+    Liang Qi <liang.qi@qt.io>
+DATE
+    2024-09-16
+TITLE
+    xcb: check validity of RandR output info before using it
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbconnection_screens.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5f8590fe5b16d387d7e824b2c5ce3159d0daad1cf17543855459a1ba6910c012810a54e549cb918b30e9c9a3c80e73da98668c5cf190c92779597635846067dd
+ORDER
+    1270
+STRIPLEVEL
+    1

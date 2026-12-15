@@ -1,0 +1,18 @@
+ID
+    0004-Client-Disconnect-registry-listener-on-destruction
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2021-05-14
+TITLE
+    Client: Disconnect registry listener on destruction
+DESCRIPTION
+    Changes src/client/global/qwaylandclientextension.cpp, src/client/global/qwaylandclientextension.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    997c358f9fc58de709c4fe0da0d2c74b54dce5f3f85bffd324e51086ef535f70126a038ea427d42ce67513c889ad160b56654b2eb26e1e04d3c219806e9cbb44
+ORDER
+    40
+STRIPLEVEL
+    1

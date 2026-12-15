@@ -1,0 +1,18 @@
+ID
+    0002-Support-font-size-not-in-pixels
+AUTHOR
+    Albert Astals Cid <albert.astals.cid@kdab.com>
+DATE
+    2021-10-11
+TITLE
+    Support font size not in pixels
+DESCRIPTION
+    Changes src/svg/qsvghandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    557fc3d5f1a9153d234cae187385eca428a5b1489ccaba9d2d702ea91674514022fe2f88c3773a7e67c4b96f44ddcebc8086c542593ef7820f08edf8f5cc1cb8
+ORDER
+    20
+STRIPLEVEL
+    1

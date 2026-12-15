@@ -1,0 +1,18 @@
+ID
+    0001-QAbstractOAuth-fix-data-race-and-poor-seeding-in-gen
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-05-08
+TITLE
+    QAbstractOAuth: fix data race and poor seeding in generateRandomString()
+DESCRIPTION
+    Changes src/oauth/qabstractoauth.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f69fe3cfc519c471ed38b3fdf456bbc5b05c30fb82c02bc0fb30637962a70b651de23b29fae981cb1589ea1882bd3c86f97b7209d4a143d8801b5df702401bd2
+ORDER
+    10
+STRIPLEVEL
+    1

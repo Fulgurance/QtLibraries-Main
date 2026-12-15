@@ -1,0 +1,18 @@
+ID
+    0034-testlib-qasciikey-Add-keypad-navigation-keys
+AUTHOR
+    Noah Davis <noahadvs@gmail.com>
+DATE
+    2022-02-17
+TITLE
+    testlib/qasciikey: Add keypad navigation keys
+DESCRIPTION
+    Changes src/testlib/qasciikey.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ee96f41314b63e02f21a4db9373e0cea4de2727ecd081e4d391201cc2097a015b1dd174a38148cd8d7ab30bfaa416b32f491a58a5fa8f0716be4a5a7e8d39f36
+ORDER
+    340
+STRIPLEVEL
+    1

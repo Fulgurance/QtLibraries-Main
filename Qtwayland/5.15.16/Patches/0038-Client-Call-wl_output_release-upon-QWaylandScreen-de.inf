@@ -1,0 +1,18 @@
+ID
+    0038-Client-Call-wl_output_release-upon-QWaylandScreen-de
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-11-21
+TITLE
+    Client: Call wl_output_release() upon QWaylandScreen destruction
+DESCRIPTION
+    Changes src/client/qwaylandscreen.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5912da583aa7514d60d34cc346a0ea01a67686d49dd318e56623dea4f9e8387e882655c0eed5947876a6c9a3deb2e1ca5ddf3b0a6a3f459581cf22571d52583e
+ORDER
+    380
+STRIPLEVEL
+    1

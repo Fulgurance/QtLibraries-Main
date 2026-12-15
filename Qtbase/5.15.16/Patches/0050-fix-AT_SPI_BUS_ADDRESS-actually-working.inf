@@ -1,0 +1,18 @@
+ID
+    0050-fix-AT_SPI_BUS_ADDRESS-actually-working
+AUTHOR
+    Harald Sitter <sitter@kde.org>
+DATE
+    2022-07-18
+TITLE
+    fix AT_SPI_BUS_ADDRESS actually working
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/dbusconnection.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5e3f59ecda09d55898059f9501e81c16313f848e5a59373029a86aebe0db89a60e77bfda10f18d130b19b6acc26350d55d122b0c850cbce068703d19545d16c5
+ORDER
+    500
+STRIPLEVEL
+    1

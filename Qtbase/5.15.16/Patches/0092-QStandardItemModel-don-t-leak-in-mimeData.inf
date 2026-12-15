@@ -1,0 +1,18 @@
+ID
+    0092-QStandardItemModel-don-t-leak-in-mimeData
+AUTHOR
+    Christian Ehrlicher <ch.ehrlicher@gmx.de>
+DATE
+    2023-11-11
+TITLE
+    QStandardItemModel: don't leak in mimeData()
+DESCRIPTION
+    Changes src/gui/itemmodels/qstandarditemmodel.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    975221fbfdb78ce64bb2bda7c639589dbf7be10796ecd615e03210109be4aac0b31c18fc6ba2fbb33d529ea250e3fa62af341d84bca4dfd942fc8b5accd8e5a3
+ORDER
+    920
+STRIPLEVEL
+    1

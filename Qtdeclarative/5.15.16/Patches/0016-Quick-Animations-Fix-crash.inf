@@ -1,0 +1,18 @@
+ID
+    0016-Quick-Animations-Fix-crash
+AUTHOR
+    Fabian Kosmale <fabian.kosmale@qt.io>
+DATE
+    2022-03-29
+TITLE
+    Quick Animations: Fix crash
+DESCRIPTION
+    Changes tests/manual/quickcontrols2/swipedelegate/CloseOnCompletedWorks.qml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    47f9b656b8a7713eff0cb13dab84862fc221f547ffa3f7555ae6b66c909a2361a3033c1e5727bd77ae41104c839d28071deb5f57bf00e6c3c6dae7e58919993a
+ORDER
+    160
+STRIPLEVEL
+    1

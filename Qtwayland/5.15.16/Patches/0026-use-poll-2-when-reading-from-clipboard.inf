@@ -1,0 +1,18 @@
+ID
+    0026-use-poll-2-when-reading-from-clipboard
+AUTHOR
+    Kenneth Topp <ken@bllue.org>
+DATE
+    2022-04-04
+TITLE
+    use poll(2) when reading from clipboard
+DESCRIPTION
+    Changes src/client/qwaylanddataoffer.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    632e3fff4cb8464e4b151abb979f9f74ffa839b0af22dcb921dd4087ff8c23eb2b5a171e09fabf73d573dc63334709a31f7615bfc865c234392962cfd24e14eb
+ORDER
+    260
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0029-Check-pointer-for-null-before-use-in-ASSERT
+AUTHOR
+    Roman Genkhel <roman.genhel@lge.com>
+DATE
+    2020-11-12
+TITLE
+    Check pointer for null before use in ASSERT
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    20cb6742ac38da8086c6dbe440dcc87766103207406321a936524f11178b5bd51058edbb6251f2feae6d47cc4813a17a999ae339ca09607a51dc1c5825fa3e7c
+ORDER
+    290
+STRIPLEVEL
+    1

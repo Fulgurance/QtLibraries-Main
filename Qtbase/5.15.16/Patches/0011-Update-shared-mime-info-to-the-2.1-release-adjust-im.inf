@@ -1,0 +1,18 @@
+ID
+    0011-Update-shared-mime-info-to-the-2.1-release-adjust-im
+AUTHOR
+    David Faure <david.faure@kdab.com>
+DATE
+    2021-06-24
+TITLE
+    Update shared-mime-info to the 2.1 release, adjust implementation
+DESCRIPTION
+    Changes src/corelib/mimetypes/mime/packages/freedesktop.org.xml, src/corelib/mimetypes/qmimedatabase.cpp, src/corelib/mimetypes/qmimeglobpattern.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a1b38890515490692ced498144e619785b2991108a223af7ccab5c3293a32a96e056ffdb81ee5761ef9335c4aff3f39eca7408ecc99a2825b38291f685da703c
+ORDER
+    110
+STRIPLEVEL
+    1

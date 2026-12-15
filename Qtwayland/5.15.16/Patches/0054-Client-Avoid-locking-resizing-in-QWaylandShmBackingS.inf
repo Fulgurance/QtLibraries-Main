@@ -1,0 +1,18 @@
+ID
+    0054-Client-Avoid-locking-resizing-in-QWaylandShmBackingS
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2023-08-30
+TITLE
+    Client: Avoid locking resizing in QWaylandShmBackingStore
+DESCRIPTION
+    Changes src/client/qwaylandshmbackingstore.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    9436cd6df8eb53722538cb959f2458e2235a996c5be07533f072134ebea2cf23869e0e2c96e436237bded635d0aefb7fb56784604d718c39fd8cfbe86a1e2ffd
+ORDER
+    540
+STRIPLEVEL
+    1

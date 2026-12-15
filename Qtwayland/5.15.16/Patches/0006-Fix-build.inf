@@ -1,0 +1,18 @@
+ID
+    0006-Fix-build
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2021-06-14
+TITLE
+    Fix build
+DESCRIPTION
+    Changes src/client/global/qwaylandclientextension.cpp, src/client/global/qwaylandclientextension_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3346ec709b1332bd65159c3e44a8c00184ab58723673b092c6c20437051307d79ced06249a3cff290de7d787970fa4f7b5b9e894ac720a6879c700eccf0eafd0
+ORDER
+    60
+STRIPLEVEL
+    1

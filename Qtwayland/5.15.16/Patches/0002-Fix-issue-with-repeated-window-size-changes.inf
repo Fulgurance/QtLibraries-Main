@@ -1,0 +1,18 @@
+ID
+    0002-Fix-issue-with-repeated-window-size-changes
+AUTHOR
+    Jaeyoon Jung <jaeyoon.jung@lge.com>
+DATE
+    2021-02-15
+TITLE
+    Fix issue with repeated window size changes
+DESCRIPTION
+    Changes src/hardwareintegration/client/wayland-egl/qwaylandeglwindow.cpp, src/hardwareintegration/client/wayland-egl/qwaylandeglwindow.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    26019b2341d2ea72d7fe4052ea9a44a504b05f832b26dfcdc4664001dfa27b2370e376489fe68942644308414b1ea659cb2c5fb0d25333597f9098cecf367552
+ORDER
+    20
+STRIPLEVEL
+    1

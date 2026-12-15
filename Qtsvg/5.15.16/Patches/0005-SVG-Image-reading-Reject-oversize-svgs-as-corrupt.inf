@@ -1,0 +1,18 @@
+ID
+    0005-SVG-Image-reading-Reject-oversize-svgs-as-corrupt
+AUTHOR
+    Eirik Aavitsland <eirik.aavitsland@qt.io>
+DATE
+    2021-10-25
+TITLE
+    SVG Image reading: Reject oversize svgs as corrupt
+DESCRIPTION
+    Changes src/plugins/imageformats/svg/qsvgiohandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    eb196f1a5c4b92059227653c8169f574dc6472e733f6dc8f4156d066a84d718a691e5d8c8a4d3af3fcaed2e29b373dabd51b4eb3b639b79841c66a08faf86269
+ORDER
+    50
+STRIPLEVEL
+    1

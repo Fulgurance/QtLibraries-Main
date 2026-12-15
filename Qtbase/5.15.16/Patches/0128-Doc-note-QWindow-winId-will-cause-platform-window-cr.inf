@@ -1,0 +1,18 @@
+ID
+    0128-Doc-note-QWindow-winId-will-cause-platform-window-cr
+AUTHOR
+    Eirik Aavitsland <eirik.aavitsland@qt.io>
+DATE
+    2022-12-09
+TITLE
+    Doc: note QWindow::winId() will cause platform window creation
+DESCRIPTION
+    Changes src/gui/kernel/qwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    acfd0d32b1935ca2adb3e9c734728f7570af3ed170ea189bb77a8aefbec71840d7fc988de11634c44a82b1fb41152b985f3b273d69960953bd59fffd8cef7e44
+ORDER
+    1280
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0002-Disconnect-when-handshake-fails
+AUTHOR
+    Mårten Nordheim <marten.nordheim@qt.io>
+DATE
+    2022-12-13
+TITLE
+    Disconnect when handshake fails
+DESCRIPTION
+    Changes src/websockets/qwebsocket_p.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    87d20abbc7ba458193c8f2ef3e832c4d088e9518e63b12813d6a15b0833f8888fb575d1320bb31ad3a3dad398e26139bef3ba145d399fe760bcf017573ecc001
+ORDER
+    20
+STRIPLEVEL
+    1

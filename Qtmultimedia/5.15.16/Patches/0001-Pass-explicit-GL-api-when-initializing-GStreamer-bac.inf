@@ -1,0 +1,18 @@
+ID
+    0001-Pass-explicit-GL-api-when-initializing-GStreamer-bac
+AUTHOR
+    Joshua Goins <josh@redstrate.com>
+DATE
+    2023-01-22
+TITLE
+    Pass explicit GL api when initializing GStreamer backend
+DESCRIPTION
+    Changes src/gsttools/qgstvideorenderersink.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    abe2c923b146e5b4705d0812ab3379b6546293ec568afc3b65e47c08540a676f904397c616a759101b301ca0e947875277f7dd6949418849a7e9ac07b72feec4
+ORDER
+    10
+STRIPLEVEL
+    1

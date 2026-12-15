@@ -1,0 +1,18 @@
+ID
+    0001-Fix-get-out-of-bounds-index-in-QSortFilterProxyModel
+AUTHOR
+    ChunLin Wang <wangchunlin@uniontech.com>
+DATE
+    2021-03-31
+TITLE
+    Fix get out of bounds index in QSortFilterProxyModel::filterAcceptsRow
+DESCRIPTION
+    Changes src/corelib/itemmodels/qsortfilterproxymodel.cpp, tests/auto/corelib/itemmodels/qconcatenatetablesproxymodel/tst_qconcatenatetablesproxymodel.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e2a5758a6a5364dd70dbfc254a5f7b219fed9c10c9b990651614a81259408a8cf646d69d2c04e77d58f2a8754787db779fa7216bdf8f2cefdb8812e40ea0ecf9
+ORDER
+    10
+STRIPLEVEL
+    1

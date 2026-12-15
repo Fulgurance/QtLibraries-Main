@@ -1,0 +1,18 @@
+ID
+    0046-Destroy-frame-queue-before-display
+AUTHOR
+    David Redondo <qt@david-redondo.de>
+DATE
+    2023-04-11
+TITLE
+    Destroy frame queue before display
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    63aa6128bc58362d35b694710b4ce665eae91302bc3cb3fb7c63867db6ff7ef1ec421c23132762245129177eaac99d08c34b85e80bcf4086756dda85d497a384
+ORDER
+    460
+STRIPLEVEL
+    1

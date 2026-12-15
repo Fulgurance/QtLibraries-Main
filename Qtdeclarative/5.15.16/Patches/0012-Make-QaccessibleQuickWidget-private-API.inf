@@ -1,0 +1,18 @@
+ID
+    0012-Make-QaccessibleQuickWidget-private-API
+AUTHOR
+    Fabian Kosmale <fabian.kosmale@qt.io>
+DATE
+    2021-06-01
+TITLE
+    Make QaccessibleQuickWidget private API
+DESCRIPTION
+    Changes src/quickwidgets/qaccessiblequickwidget.cpp, src/quickwidgets/qaccessiblequickwidget_p.h, src/quickwidgets/qaccessiblequickwidgetfactory.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e3f653b4371456409c247b99d3a60752d1edc8095b369c910eae272a8015a46afae851949c19f57a250a0b91f286920575644583f6c16b5e05cb7f042c37872f
+ORDER
+    120
+STRIPLEVEL
+    1

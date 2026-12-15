@@ -1,0 +1,18 @@
+ID
+    0020-Respect-font-stretch-if-set-together-with-font-style
+AUTHOR
+    Albert Astals Cid <albert.astals.cid@kdab.com>
+DATE
+    2021-09-28
+TITLE
+    Respect font stretch if set together with font style
+DESCRIPTION
+    Changes src/gui/text/qfontdatabase.cpp, tests/auto/gui/text/qfontdatabase/tst_qfontdatabase.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5602174077a70e34687a97cb50180391b36ea903ab2915acd740b87ce33b50c93dc7c7e1c018ec17fd93a389e4e70dc586c4bc4cdc28c2daf65c8ffedd0ece1a
+ORDER
+    200
+STRIPLEVEL
+    1

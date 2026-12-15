@@ -1,0 +1,18 @@
+ID
+    0117-qfuturewatcher_p.h-fix-missing-qfuturewatcher.h-incl
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-06-11
+TITLE
+    qfuturewatcher_p.h: fix missing qfuturewatcher.h include
+DESCRIPTION
+    Changes src/corelib/thread/qfuturewatcher_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    62ee4c5c6b88c74263b4a2c4dcbcc47468560866a098d795f268e041a7e737838c3f5fcceaf85aa78b0e9c46589475445581092671779f64f55092dd20470482
+ORDER
+    1170
+STRIPLEVEL
+    1

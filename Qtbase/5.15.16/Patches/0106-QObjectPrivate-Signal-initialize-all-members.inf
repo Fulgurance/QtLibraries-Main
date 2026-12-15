@@ -1,0 +1,18 @@
+ID
+    0106-QObjectPrivate-Signal-initialize-all-members
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-03-20
+TITLE
+    QObjectPrivate::Signal: initialize all members
+DESCRIPTION
+    Changes src/corelib/kernel/qobject_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0dab16954b2581acdc39e01183ab4d6c671cabe8fc98cdad55b0d344128db514345fd57b66af950f63532e583e75479ed914681e9045a16da979a85ed0e3e502
+ORDER
+    1060
+STRIPLEVEL
+    1

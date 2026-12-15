@@ -1,0 +1,18 @@
+ID
+    0022-QtQml-Clean-up-QQmlData-ctor
+AUTHOR
+    Ulf Hermann <ulf.hermann@qt.io>
+DATE
+    2023-07-10
+TITLE
+    QtQml: Clean up QQmlData ctor
+DESCRIPTION
+    Changes src/qml/qml/qqmldata_p.h, src/qml/qml/qqmlengine.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    53a87ea25f5af1f7867270b2653e0cde6ebae491efde4b907e608e1389505be62dfc6781f386501bf7a66cda6a6692ca4b1e7b66d598120525da2d120d70f7cd
+ORDER
+    220
+STRIPLEVEL
+    1

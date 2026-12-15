@@ -1,0 +1,18 @@
+ID
+    0041-Client-Handle-zwp_primary_selection_device_manager_v
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-09-27
+TITLE
+    Client: Handle zwp_primary_selection_device_manager_v1 global removal
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp, src/client/qwaylandprimaryselectionv1.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    14fd12d64760b468a7ff8f9ce2e993ce9b132c2a46427bf14ed2e63b96670a992d89a867bc44eeb415f2025bfa736b0872584174892e59995df462b222c0221a
+ORDER
+    410
+STRIPLEVEL
+    1

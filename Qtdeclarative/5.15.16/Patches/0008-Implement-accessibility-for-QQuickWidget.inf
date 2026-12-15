@@ -1,0 +1,18 @@
+ID
+    0008-Implement-accessibility-for-QQuickWidget
+AUTHOR
+    Morten Johan Sørvig <morten.sorvig@qt.io>
+DATE
+    2021-05-07
+TITLE
+    Implement accessibility for QQuickWidget
+DESCRIPTION
+    Changes src/quick/accessible/qaccessiblequickitem.cpp, src/quick/accessible/qaccessiblequickview_p.h, src/quickwidgets/qaccessiblequickwidget.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    332a72c0b45461b669e0704580971e0bdc02a02e2902c01c619886c2fb183d83ded3c662924e138f0b6d9ab3f7840749b4cb28ecbc50236b3625861f7b6d2026
+ORDER
+    80
+STRIPLEVEL
+    1

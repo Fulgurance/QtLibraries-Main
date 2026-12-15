@@ -1,0 +1,18 @@
+ID
+    0007-Fix-remove-listener
+AUTHOR
+    Zhang Liang <zhanglianga@uniontech.com>
+DATE
+    2021-02-01
+TITLE
+    Fix: remove listener
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f2930a567ceebe89106563685aec0b2b0472527621d614815cb797603ba0c6db2d046126e083ee74975b00f11141eb9ad2de4add90d710666528232bf0fe00e9
+ORDER
+    70
+STRIPLEVEL
+    1

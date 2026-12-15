@@ -1,0 +1,18 @@
+ID
+    0020-QML-Fortify-qmlExecuteDeferred-some-more
+AUTHOR
+    Ulf Hermann <ulf.hermann@qt.io>
+DATE
+    2023-02-08
+TITLE
+    QML: Fortify qmlExecuteDeferred some more
+DESCRIPTION
+    Changes src/qml/qml/qqmlengine.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    06517289097a1f7a726b33ae5095668e2e8d0ca95bf053c6a5783d4bb6aa5854259638a50ab23e0606b599bc0ca952fa88b714e4bae85a5c198bab8b6b2d44e2
+ORDER
+    200
+STRIPLEVEL
+    1

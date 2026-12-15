@@ -1,0 +1,18 @@
+ID
+    0094-QSystemTrayIcon-properly-disconnect-old-menu-in-setC
+AUTHOR
+    Vladimir Belyavsky <belyavskyv@gmail.com>
+DATE
+    2023-11-12
+TITLE
+    QSystemTrayIcon: properly disconnect old menu in setContextMenu()
+DESCRIPTION
+    Changes src/widgets/util/qsystemtrayicon.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    60d13b147572ffeb0b37df6a6c11f85fdfa4ca092e9d6cbeebb4214ffc7965c93562e2fdb8a68208033f93b3cbd49787bed113da8b933877983b01a7a1b69407
+ORDER
+    940
+STRIPLEVEL
+    1

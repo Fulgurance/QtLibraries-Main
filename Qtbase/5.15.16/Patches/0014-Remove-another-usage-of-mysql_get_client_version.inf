@@ -1,0 +1,18 @@
+ID
+    0014-Remove-another-usage-of-mysql_get_client_version
+AUTHOR
+    Antonio Rojas <arojas@archlinux.org>
+DATE
+    2021-08-11
+TITLE
+    Remove another usage of mysql_get_client_version()
+DESCRIPTION
+    Changes src/plugins/sqldrivers/mysql/qsql_mysql.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2fc307370b98fc4ff73ad5598dc8115add028c33b1df69b7152d021867142991fbb7a6a2b92d03ceeac9daa189c741a0f069d5115016a3ce02ad3854b24bfa50
+ORDER
+    140
+STRIPLEVEL
+    1

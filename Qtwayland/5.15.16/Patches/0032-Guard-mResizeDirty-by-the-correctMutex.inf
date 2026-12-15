@@ -1,0 +1,18 @@
+ID
+    0032-Guard-mResizeDirty-by-the-correctMutex
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2022-02-03
+TITLE
+    Guard mResizeDirty by the correctMutex
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    5e4780c506d713c48add1963b155375ea7f5b1207f88732ae693b1e23ffcaab58f1287c513f0c644658ec8b5437ba7be302e0376472db8bda26b379046f82ffe
+ORDER
+    320
+STRIPLEVEL
+    1

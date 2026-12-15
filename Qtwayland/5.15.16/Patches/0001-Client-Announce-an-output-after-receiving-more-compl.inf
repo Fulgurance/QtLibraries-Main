@@ -1,0 +1,18 @@
+ID
+    0001-Client-Announce-an-output-after-receiving-more-compl
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2021-05-05
+TITLE
+    Client: Announce an output after receiving more complete state
+DESCRIPTION
+    Changes src/client/qwaylandscreen.cpp, src/client/qwaylandscreen_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2bfc2ee929bda6da1db038c286a1d1ecda120ddbaa6ae84d71988be35c2140ea5bf7dd0a4951e3f8d3b88ebc4f50c745015df602f6650ac367c1691643c0ff61
+ORDER
+    10
+STRIPLEVEL
+    1

@@ -1,0 +1,22 @@
+ID
+    0104-Improve-KTX-file-reading-memory-safety
+AUTHOR
+    Fabian Vogt <fabian@ritter-vogt.de>
+DATE
+    2024-02-15
+TITLE
+    Improve KTX file reading memory safety
+DESCRIPTION
+    Changes src/gui/util/qktxhandler.cpp, src/gui/util/qktxhandler_p.h.
+CATEGORY
+    Security
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c163c93f67ebaaa3280d8b3faa51b5165ec6ffdba61b6dc0d897afd247a6826a9bc1333ba527f218589516f6995a8c8344f52b82a0065a534cda34c803160e86
+CVES
+    CVE-2024-25580
+ORDER
+    1040
+STRIPLEVEL
+    1

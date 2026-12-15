@@ -1,0 +1,18 @@
+ID
+    0074-qxcbwindow.cpp-Fix-sign-compare-and-another-warnings
+AUTHOR
+    Liang Qi <liang.qi@qt.io>
+DATE
+    2023-01-11
+TITLE
+    qxcbwindow.cpp: Fix sign-compare and another warnings
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3521169d88f5bac591cbdaa58e12f07abba7b78a2f401e623427219beed77856408065168595448d92e57d419a04c38c1e550671f24bb765d1fc3c337143c818
+ORDER
+    740
+STRIPLEVEL
+    1

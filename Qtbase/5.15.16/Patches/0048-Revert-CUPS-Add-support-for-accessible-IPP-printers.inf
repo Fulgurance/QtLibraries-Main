@@ -1,0 +1,18 @@
+ID
+    0048-Revert-CUPS-Add-support-for-accessible-IPP-printers
+AUTHOR
+    Volker Hilsheimer <volker.hilsheimer@qt.io>
+DATE
+    2022-07-28
+TITLE
+    Revert "CUPS: Add support for accessible IPP printers"
+DESCRIPTION
+    Changes src/plugins/printsupport/cups/qcupsprintersupport.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    65050812c1ef1f0ca4e1b6aa786ef9b80db08df6768a160f2fd3f8d24f18953c8ab0b58decf8fe44053f80e639a10eb915dfb8b6967ef8802937ebfcda4169ff
+ORDER
+    480
+STRIPLEVEL
+    1

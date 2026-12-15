@@ -1,0 +1,18 @@
+ID
+    0096-xcb-only-set-base-size-when-it-s-valid
+AUTHOR
+    Liang Qi <liang.qi@qt.io>
+DATE
+    2023-11-16
+TITLE
+    xcb: only set base size when it's valid
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1e3dfbdefa33b60982ea70ef9c52487cdac99afaa99d8976f9cc69ff11dbbb4642a2b7e36b767a645d47070c0c38cb6328fad889d313355cd28ed84bc3d82107
+ORDER
+    960
+STRIPLEVEL
+    1

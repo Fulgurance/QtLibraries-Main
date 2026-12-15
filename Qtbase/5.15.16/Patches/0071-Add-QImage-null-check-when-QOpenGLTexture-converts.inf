@@ -1,0 +1,18 @@
+ID
+    0071-Add-QImage-null-check-when-QOpenGLTexture-converts
+AUTHOR
+    Laszlo Agocs <laszlo.agocs@qt.io>
+DATE
+    2023-03-17
+TITLE
+    Add QImage null check when QOpenGLTexture converts
+DESCRIPTION
+    Changes src/gui/opengl/qopengltexture.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    d026c50257be8b96d8375ca6ea1ce857648852feec4e35f12d7de3d76fb8c1256e3fb5dd85827441dad8aa026316e2124fb3ce2612e9edabf4920b88e74e4804
+ORDER
+    710
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0017-Handle-registry_global-out-of-constructor
+AUTHOR
+    Elvis Lee <kwangwoong.lee@lge.com>
+DATE
+    2021-02-18
+TITLE
+    Handle registry_global out of constructor
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp, src/client/qwaylanddisplay_p.h, src/client/qwaylandintegration.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8c82230a3a331b9582e713e501b14111b43130e8b2ebe6e07f763093b9728570c34a7b59388b1d9b98e42a4dd658de72cfd1be295be9ea9b81360323791b925f
+ORDER
+    170
+STRIPLEVEL
+    1

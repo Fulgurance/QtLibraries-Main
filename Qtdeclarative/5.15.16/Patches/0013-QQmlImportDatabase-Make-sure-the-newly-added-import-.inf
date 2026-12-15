@@ -1,0 +1,18 @@
+ID
+    0013-QQmlImportDatabase-Make-sure-the-newly-added-import-
+AUTHOR
+    Jaeyoon Jung <jaeyoon.jung@lge.com>
+DATE
+    2021-02-19
+TITLE
+    QQmlImportDatabase: Make sure the newly added import path be first
+DESCRIPTION
+    Changes src/qml/qml/qqmlimport.cpp, tests/auto/qml/qqmlimport/tst_qqmlimport.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1eb3a571b6f4efdac376b8747740ba31f7f646d62dd9b4a7eb2debfcd7a4052b99024564d91d3f15085e080b158561e40fa07c198fcf22415266c93b8806b623
+ORDER
+    130
+STRIPLEVEL
+    1

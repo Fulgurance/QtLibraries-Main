@@ -1,0 +1,18 @@
+ID
+    0053-Client-Remove-some-surface-commits
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2023-08-25
+TITLE
+    Client: Remove some surface commits
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, src/plugins/shellintegration/xdg-shell/qwaylandxdgshell.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c03884b16a0ba27a0737e06798536afed993b0397eb884f8bcf8d61498abb37933728938c7e35c4834f5c040fb879ac5a491be1b7895b995c9dddfdd3541d5b0
+ORDER
+    530
+STRIPLEVEL
+    1

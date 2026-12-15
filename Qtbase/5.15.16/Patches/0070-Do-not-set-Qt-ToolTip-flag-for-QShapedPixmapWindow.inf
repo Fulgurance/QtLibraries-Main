@@ -1,0 +1,18 @@
+ID
+    0070-Do-not-set-Qt-ToolTip-flag-for-QShapedPixmapWindow
+AUTHOR
+    Magnus Groß <magnus.gross@rwth-aachen.de>
+DATE
+    2021-11-18
+TITLE
+    Do not set Qt::ToolTip flag for QShapedPixmapWindow
+DESCRIPTION
+    Changes src/gui/kernel/qshapedpixmapdndwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bc0d84538215da9d03d11a4d4e9c086a9a0d221b4b5b03f38bc0122df1c99a1140bdd3710192abc4a2efdaa1dd3d092e7bb521e5aab80d3a5ddfe40a39b60dcf
+ORDER
+    700
+STRIPLEVEL
+    1

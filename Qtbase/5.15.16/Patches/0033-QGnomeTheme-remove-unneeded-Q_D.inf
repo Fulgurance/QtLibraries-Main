@@ -1,0 +1,18 @@
+ID
+    0033-QGnomeTheme-remove-unneeded-Q_D
+AUTHOR
+    Noah Davis <noahadvs@gmail.com>
+DATE
+    2022-02-17
+TITLE
+    QGnomeTheme: remove unneeded Q_D
+DESCRIPTION
+    Changes src/platformsupport/themes/genericunix/qgenericunixthemes.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0f07b392bfbc31c6ec655ca0a5258efb836a73d592c25689c3cfbf28a6a78b92ff8c7745b25d5a44d7f802cd8e077c35583b5e72a052dd1a8d1d7e0db555dc6e
+ORDER
+    330
+STRIPLEVEL
+    1

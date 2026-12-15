@@ -1,0 +1,18 @@
+ID
+    0013-Client-do-not-empty-clipboard-when-a-new-popup-windo
+AUTHOR
+    Jan Grulich <jgrulich@redhat.com>
+DATE
+    2021-07-16
+TITLE
+    Client: do not empty clipboard when a new popup/window is opened
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp, src/client/qwaylandinputdevice.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    55640a126ad7719cef37006770868130285baf93c528169f58f09cf3b1085ffc8b3e693ee81de8cfa18946aef678b7943ed33e562b61ac21182b321f1d2c0dbf
+ORDER
+    130
+STRIPLEVEL
+    1

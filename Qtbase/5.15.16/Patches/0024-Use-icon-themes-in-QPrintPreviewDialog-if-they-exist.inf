@@ -1,0 +1,18 @@
+ID
+    0024-Use-icon-themes-in-QPrintPreviewDialog-if-they-exist
+AUTHOR
+    Albert Astals Cid <albert.astals.cid@kdab.com>
+DATE
+    2021-05-28
+TITLE
+    Use icon themes in QPrintPreviewDialog [if they exist]
+DESCRIPTION
+    Changes src/printsupport/dialogs/qprintdialog.qrc, src/printsupport/dialogs/qprintpreviewdialog.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3aea8a59770a9ea686eb8d5bfa69a4c1a5108af41b6d51346113d43c68999a1686f269263c4cf7ab5f3cd4eee2254d0922a1d9405cc817cead6fc29f964cfcf8
+ORDER
+    240
+STRIPLEVEL
+    1

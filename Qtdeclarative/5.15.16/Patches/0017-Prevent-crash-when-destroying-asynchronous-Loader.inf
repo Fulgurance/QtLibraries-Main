@@ -1,0 +1,18 @@
+ID
+    0017-Prevent-crash-when-destroying-asynchronous-Loader
+AUTHOR
+    Joni Poikelin <joni.poikelin@qt.io>
+DATE
+    2020-09-03
+TITLE
+    Prevent crash when destroying asynchronous Loader
+DESCRIPTION
+    Changes src/qml/qml/qqmlvmemetaobject.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6eb93b2a2bcaf68df6362c85b6840933ab393d5b3e2638be4837f6f81faa35da0a3e4d39578ca10afdcff23ac9ecd21d9fe9987b7c09ab0bbde74977970e3207
+ORDER
+    170
+STRIPLEVEL
+    1

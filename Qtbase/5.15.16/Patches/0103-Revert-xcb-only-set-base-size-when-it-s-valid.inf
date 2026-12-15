@@ -1,0 +1,18 @@
+ID
+    0103-Revert-xcb-only-set-base-size-when-it-s-valid
+AUTHOR
+    Andreas Sturmlechner <asturm@gentoo.org>
+DATE
+    2024-02-01
+TITLE
+    Revert "xcb: only set base size when it's valid"
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    912912c2895f6590101628387d2bfa6a88ff89a44c12ac77a1c96b03d2b04892b70f90413fce1dd203f4c563aa7b04a3c006381fc04835fa71a4b02d30a3a077
+ORDER
+    1030
+STRIPLEVEL
+    1

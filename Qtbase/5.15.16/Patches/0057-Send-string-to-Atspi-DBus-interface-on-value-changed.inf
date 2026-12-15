@@ -1,0 +1,18 @@
+ID
+    0057-Send-string-to-Atspi-DBus-interface-on-value-changed
+AUTHOR
+    Fushan Wen <qydwhotmail@gmail.com>
+DATE
+    2022-07-23
+TITLE
+    Send string to Atspi DBus interface on value changed for comboboxes
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/atspiadaptor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1933d5f4734fe143a7279a46e1b3b7a88ff673f73d78a59744d25a234fb3dec88ccaef84ee9f10c49d8ec5f493cb9fa15e14916877a3f7ff29685804035c1a99
+ORDER
+    570
+STRIPLEVEL
+    1

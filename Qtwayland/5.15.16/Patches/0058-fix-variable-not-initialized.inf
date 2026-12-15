@@ -1,0 +1,18 @@
+ID
+    0058-fix-variable-not-initialized
+AUTHOR
+    Liu Zheng <liuzheng@uniontech.com>
+DATE
+    2024-07-24
+TITLE
+    fix: variable not initialized
+DESCRIPTION
+    Changes src/hardwareintegration/client/wayland-egl/qwaylandeglwindow.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    338ad17d8038fb01204f5614a6f097bc065d257730e97f082093b5584eff365f5ca2dec87fb6e52ba1f6f26c5f51373c1d9f65ca165c026ae2fd1b7560335e55
+ORDER
+    580
+STRIPLEVEL
+    1

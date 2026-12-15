@@ -1,0 +1,18 @@
+ID
+    0079-Fix-capitalization-error-in-auto-generated-qdbusmacr
+AUTHOR
+    Dmitry Shachnev <mitya57@gmail.com>
+DATE
+    2023-04-18
+TITLE
+    Fix capitalization error in auto-generated qdbusmacros.h include
+DESCRIPTION
+    Changes sync.profile.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8fa3f597615df1ae0dba74593bb6058b7d4d429beaa358e24cf058c0cbede19dbe3a0bc418aa7110461451131e5c7d56329f40162ce8d0afdf2650fca411d80e
+ORDER
+    790
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0012-xcb-Remove-need-for-QXCBScreen-to-resolve-QXcbGlInte
+AUTHOR
+    Tor Arne Vestbø <tor.arne.vestbo@qt.io>
+DATE
+    2020-06-18
+TITLE
+    xcb: Remove need for QXCBScreen to resolve QXcbGlIntegration
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbintegration.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    80fce64b570c4dd86c0cbc844b89800b94524f8f8bad667ff6e5709c30f801cb71f7e6f73a9852e19a12c934982b08b6879fc18f187407b6f5fda657caf21750
+ORDER
+    120
+STRIPLEVEL
+    1

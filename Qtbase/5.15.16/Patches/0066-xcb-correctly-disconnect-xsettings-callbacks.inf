@@ -1,0 +1,18 @@
+ID
+    0066-xcb-correctly-disconnect-xsettings-callbacks
+AUTHOR
+    David Edmundson <kde@davidedmundson.co.uk>
+DATE
+    2022-10-17
+TITLE
+    xcb: correctly disconnect xsettings callbacks
+DESCRIPTION
+    Changes src/plugins/platforms/xcb/qxcbcursor.cpp, src/plugins/platforms/xcb/qxcbcursor.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    87d8a571c827084918f4607af23e65af8b2d4cece6ba35587c8c3e5387899d9772aa8e29652257f33974daf93b6a50f1ea40c8d322c1f9eb8c793b16fa12c3c4
+ORDER
+    660
+STRIPLEVEL
+    1

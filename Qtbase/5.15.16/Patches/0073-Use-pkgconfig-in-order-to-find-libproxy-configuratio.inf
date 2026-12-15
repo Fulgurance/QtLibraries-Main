@@ -1,0 +1,18 @@
+ID
+    0073-Use-pkgconfig-in-order-to-find-libproxy-configuratio
+AUTHOR
+    Andreas Sturmlechner <asturm@gentoo.org>
+DATE
+    2023-05-24
+TITLE
+    Use pkgconfig in order to find libproxy configuration
+DESCRIPTION
+    Changes src/network/configure.json.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    6b33073b11994c8ac5b6720f805eb3eb56998424a7f00f36b46e0d5b550c39d9d7c081c60af3abab9e0a8b9856881552435aa1afbb8dbb59b7a1e176af362982
+ORDER
+    730
+STRIPLEVEL
+    1

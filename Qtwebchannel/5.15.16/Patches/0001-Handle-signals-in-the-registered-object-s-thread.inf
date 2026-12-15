@@ -1,0 +1,18 @@
+ID
+    0001-Handle-signals-in-the-registered-object-s-thread
+AUTHOR
+    Milian Wolff <milian.wolff@kdab.com>
+DATE
+    2019-12-13
+TITLE
+    Handle signals in the registered object's thread
+DESCRIPTION
+    Changes src/webchannel/qmetaobjectpublisher.cpp, src/webchannel/qmetaobjectpublisher_p.h, src/webchannel/signalhandler_p.h and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f9deb13c7e8ee3fd34f24d1585adb6c4f51b38ebcad0d5985385591e99cb8cbc7c2a76d40e66cbfc13f71d1ea457da658c322f6aec5c25bded9e8059e6986e1d
+ORDER
+    10
+STRIPLEVEL
+    1

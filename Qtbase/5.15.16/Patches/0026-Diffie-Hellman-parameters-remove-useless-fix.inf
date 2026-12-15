@@ -1,0 +1,18 @@
+ID
+    0026-Diffie-Hellman-parameters-remove-useless-fix
+AUTHOR
+    Timur Pocheptsov <timur.pocheptsov@qt.io>
+DATE
+    2021-07-09
+TITLE
+    Diffie-Hellman parameters: remove useless 'fix'
+DESCRIPTION
+    Changes src/network/ssl/qssldiffiehellmanparameters_openssl.cpp, src/network/ssl/qsslsocket_openssl_symbols.cpp, src/network/ssl/qsslsocket_openssl_symbols_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c8a712c2001440f248b3a7551e3632dd842088e211294591a62b176784b953475ab6d040a681a9bca75ac7d7c44a8f1a1b58a62c7a1fe32ac4c83b8ae451e6da
+ORDER
+    260
+STRIPLEVEL
+    1

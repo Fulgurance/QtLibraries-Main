@@ -1,0 +1,18 @@
+ID
+    0021-masm-Don-t-crash-on-failed-MADV_DONTNEED-on-Linux
+AUTHOR
+    Antonio Napolitano <anton@polit.no>
+DATE
+    2023-12-30
+TITLE
+    masm: Don't crash on failed MADV_DONTNEED on Linux
+DESCRIPTION
+    Changes src/3rdparty/masm/wtf/OSAllocatorPosix.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    1ee4077673c22dc149c92f61e15005204dcfcc26dac7879ff4de335770ee5f4ffb1e4434b688f83b49c9ecbfaa0a88ec1e0fa6fd900e44d784ad1bfab8eea32b
+ORDER
+    210
+STRIPLEVEL
+    1

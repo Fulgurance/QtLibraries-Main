@@ -1,0 +1,18 @@
+ID
+    0003-Fix-TapHandler-so-that-it-actually-registers-a-tap
+AUTHOR
+    Jan Arve Sæther <jan-arve.saether@qt.io>
+DATE
+    2020-09-03
+TITLE
+    Fix TapHandler so that it actually registers a tap
+DESCRIPTION
+    Changes src/quick/handlers/qquickhandlerpoint.cpp, src/quick/handlers/qquicksinglepointhandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    c346c6b433703111875a73533ece0481538a7cfb3d3ead17b3fff8224d62d5a6e770a409753cab10283cc2de4e0e5fb15759881992e0e2ff1cebf8639a659cbb
+ORDER
+    30
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0038-CUPS-Add-support-for-accessible-IPP-printers
+AUTHOR
+    Lu YaNing <luyaning@uniontech.com>
+DATE
+    2022-03-31
+TITLE
+    CUPS: Add support for accessible IPP printers
+DESCRIPTION
+    Changes src/plugins/printsupport/cups/qcupsprintersupport.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    338495c01050e92a3fb11b9230462a9963f0327379ddef68a6b9f327d99672b847739c037d288cd518e749f4c8910c8bd38d753f299b129499c1eadb1ecb5bb4
+ORDER
+    380
+STRIPLEVEL
+    1

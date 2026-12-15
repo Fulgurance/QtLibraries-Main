@@ -1,0 +1,18 @@
+ID
+    0045-Add-QXdgDesktopPortalFileDialog-useNativeFileDialog
+AUTHOR
+    Ilya Fedin <fedin-ilja2010@ya.ru>
+DATE
+    2022-06-06
+TITLE
+    Add QXdgDesktopPortalFileDialog::useNativeFileDialog()
+DESCRIPTION
+    Changes src/plugins/platformthemes/xdgdesktopportal/qxdgdesktopportalfiledialog.cpp, src/plugins/platformthemes/xdgdesktopportal/qxdgdesktopportalfiledialog_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    015d38689bf80ff2c6a632c435d3a548ff49a4dd56c55ecd5347e4b10e3ce1f8787be6af42ae2deca23602d041660a7178b38b3dcc94a48c74c733f3c67e438e
+ORDER
+    450
+STRIPLEVEL
+    1

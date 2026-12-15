@@ -1,0 +1,18 @@
+ID
+    0060-a11y-support-GetAccessibleId-for-at-spi
+AUTHOR
+    Harald Sitter <sitter@kde.org>
+DATE
+    2022-08-10
+TITLE
+    a11y: support GetAccessibleId for at-spi
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/atspiadaptor.cpp, tests/auto/other/qaccessibilitylinux/tst_qaccessibilitylinux.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    bbd4401557386dbcf04fd88cd9125ad386e918861d0d5a529297958626aaa37a6f07681d844ca05ff5f9bb7359b3cf40a5c7d517a7de54c9d33c876c71144157
+ORDER
+    600
+STRIPLEVEL
+    1

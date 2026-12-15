@@ -1,0 +1,18 @@
+ID
+    0030-QAction-Add-NOTIFY-changed-declaration-to-priority-p
+AUTHOR
+    Kai Uwe Broulik <kde@privat.broulik.de>
+DATE
+    2022-03-16
+TITLE
+    QAction: Add NOTIFY changed declaration to priority property
+DESCRIPTION
+    Changes src/widgets/kernel/qaction.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    95e23fe3d2c7ca9221d445ec791f4b79917d0fc52ac4192aead86f56650fa8d95e6153872b77d4558a999112e1f634cbcf0df7d6743f6fee4428dce37c45bbcc
+ORDER
+    300
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0100-Http2-fix-potential-overflow-in-assemble_hpack_block
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2023-12-19
+TITLE
+    Http2: fix potential overflow in assemble_hpack_block()
+DESCRIPTION
+    Changes src/network/access/qhttp2protocolhandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cd49c42a58423bf9545dd042deebcc156728e097ea7123ea74ca61de4dc41684b2c2e30be2cba0062a4d61eec2b4bdb09e19a0359f96dfc956b1f5a62124ac4a
+ORDER
+    1000
+STRIPLEVEL
+    1

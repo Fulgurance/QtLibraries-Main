@@ -1,0 +1,18 @@
+ID
+    0009-Fix-copy-and-paste-bug-in-QDTEP-getMaximum
+AUTHOR
+    Edward Welbourne <edward.welbourne@qt.io>
+DATE
+    2021-06-02
+TITLE
+    Fix copy-and-paste bug in QDTEP::getMaximum()
+DESCRIPTION
+    Changes src/widgets/widgets/qdatetimeedit_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    09b3c2abf52f66cee7e16ffc98ba1969c5409797ecb9e722f50dc1c6fd1636ff79a759270e454613d4908087c5e525fe331b2e1f5b75da8c63cb0d071255c624
+ORDER
+    90
+STRIPLEVEL
+    1

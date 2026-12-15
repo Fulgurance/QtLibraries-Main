@@ -1,0 +1,18 @@
+ID
+    0114-Avoid-crash-in-font-distancefield-computation
+AUTHOR
+    Eirik Aavitsland <eirik.aavitsland@qt.io>
+DATE
+    2024-06-24
+TITLE
+    Avoid crash in font distancefield computation
+DESCRIPTION
+    Changes src/gui/painting/qpathsimplifier.cpp, src/gui/text/qdistancefield.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a166a410dcfc56c32aeca13e7c8b18a37383ce39a5ea3f4ca45b35928025ad1abebc19a59d6ef284a7b82fc7fcb15a6dd33513faf35a57dd3e5aaea52e392dac
+ORDER
+    1140
+STRIPLEVEL
+    1

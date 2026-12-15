@@ -1,0 +1,18 @@
+ID
+    0001-Fix-build-with-system-assimp
+AUTHOR
+    Albert Astals Cid <aacid@kde.org>
+DATE
+    2021-06-05
+TITLE
+    Fix build with system assimp
+DESCRIPTION
+    Changes src/plugins/assetimporters/assimp/assimp.pro.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cef7a98c4fa9f0e1064e45cf072abd1e2b94fa42630d3b31de75e667df367efb60267f5752a624620993992ab2b12a561047f0fb3960235718cf2a7627e1a888
+ORDER
+    10
+STRIPLEVEL
+    1

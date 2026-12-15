@@ -1,0 +1,18 @@
+ID
+    0012-Wayland-client-use-wl_keyboard-to-determine-active-s
+AUTHOR
+    Méven Car <meven.car@enioka.com>
+DATE
+    2021-08-18
+TITLE
+    Wayland client: use wl_keyboard to determine active state
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp, src/client/qwaylanddisplay_p.h, src/client/qwaylandwindow.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f6681127ab01b2cddcb251bcd277d38f395b9d51b7636bc06328ac983936382ba3dce35097ef1dc63ee01e5390e7d2a9647f62c57f26e6e04bbe6f454dc4f08b
+ORDER
+    120
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0039-Client-Bump-wl_output-version
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-11-22
+TITLE
+    Client: Bump wl_output version
+DESCRIPTION
+    Changes src/client/qwaylandscreen.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ce4a74142c9a4c160683f35c0f67296ffa813766aba0365f037c3b43f73de1af172c94c35abcfef1330da3004153f2cc43e92e0b398bc73d33cb408928a906ba
+ORDER
+    390
+STRIPLEVEL
+    1

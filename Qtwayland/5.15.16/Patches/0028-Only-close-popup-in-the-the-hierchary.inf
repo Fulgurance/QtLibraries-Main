@@ -1,0 +1,18 @@
+ID
+    0028-Only-close-popup-in-the-the-hierchary
+AUTHOR
+    Weng Xuetian <wengxt@gmail.com>
+DATE
+    2022-07-20
+TITLE
+    Only close popup in the the hierchary
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, src/client/qwaylandwindow_p.h, src/plugins/shellintegration/xdg-shell-v5/qwaylandxdgpopupv5.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    69be7575e54cc2ca3d1ff335608f47105d6781cc59873bc007bdd5fe682b2f91acc16cd9870de93216140ef7d845187c02970ddf3cea598140bf86060218b7df
+ORDER
+    280
+STRIPLEVEL
+    1

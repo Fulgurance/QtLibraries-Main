@@ -1,0 +1,18 @@
+ID
+    0086-a11y-atspi-translate-coords-for-GetOffsetAtPoint-the
+AUTHOR
+    Michael Weghorn <m.weghorn@posteo.de>
+DATE
+    2022-08-01
+TITLE
+    a11y atspi: translate coords for GetOffsetAtPoint the right way
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/atspiadaptor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    82885c49072183a8fd2e4f914b84fadca4e66ee448ef09ee57a11464224ae7d728d75572e35b45a4e7668f3fdb47fa758344e41b206a493a09e7111ff75f7c9c
+ORDER
+    860
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0041-QDBusMenuConnection-Close-open-D-Bus-connection
+AUTHOR
+    Jonas Kvinge <jonas@jkvinge.net>
+DATE
+    2021-06-16
+TITLE
+    QDBusMenuConnection: Close open D-Bus connection
+DESCRIPTION
+    Changes src/platformsupport/themes/genericunix/dbusmenu/qdbusmenuconnection.cpp, src/platformsupport/themes/genericunix/dbusmenu/qdbusmenuconnection_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    74e390b7a1e6ec0ee7bac09745ea6b47e3e35ed2ecfaf3c53060aec94b8deeb3ba53f810ba642a25e9b9115d0bcdc2eb95d9b388ef5653185b73aaa75f1133c5
+ORDER
+    410
+STRIPLEVEL
+    1

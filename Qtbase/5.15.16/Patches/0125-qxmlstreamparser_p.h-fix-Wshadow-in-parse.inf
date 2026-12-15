@@ -1,0 +1,18 @@
+ID
+    0125-qxmlstreamparser_p.h-fix-Wshadow-in-parse
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2024-09-17
+TITLE
+    qxmlstreamparser_p.h: fix -Wshadow in parse()
+DESCRIPTION
+    Changes src/corelib/serialization/qxmlstream.g, src/corelib/serialization/qxmlstream_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    971147f358d7ea097901e04ef96814b9c40885c92539b20fdbe502c1ec5105d5f74e6200192f75ae0352f3322cdf8b1dd0a589f7de54346b02f16ee90e89c579
+ORDER
+    1250
+STRIPLEVEL
+    1

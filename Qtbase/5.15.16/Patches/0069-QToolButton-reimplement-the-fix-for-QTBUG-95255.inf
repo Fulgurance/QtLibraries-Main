@@ -1,0 +1,18 @@
+ID
+    0069-QToolButton-reimplement-the-fix-for-QTBUG-95255
+AUTHOR
+    Marco Martin <notmart@gmail.com>
+DATE
+    2023-01-17
+TITLE
+    QToolButton: reimplement the fix for QTBUG-95255
+DESCRIPTION
+    Changes src/widgets/widgets/qtoolbutton.cpp, src/widgets/widgets/qtoolbutton.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2cdac215c873b4faedea0edf2f5347fd0d650d90de3520adf38da31e806f99bee6348769c985b54acf9f27b2a28e23874b18448ca0b904bd801bd28b1d91ac6b
+ORDER
+    690
+STRIPLEVEL
+    1

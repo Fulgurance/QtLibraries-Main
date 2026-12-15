@@ -1,0 +1,18 @@
+ID
+    0099-HPack-fix-incorrect-integer-overflow-check
+AUTHOR
+    Marc Mutz <marc.mutz@qt.io>
+DATE
+    2023-12-12
+TITLE
+    HPack: fix incorrect integer overflow check
+DESCRIPTION
+    Changes src/network/access/http2/hpacktable.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b97802dd169d660340a628451e5e127607eab421cb61d072ec28b4424e840b4aa315d86889e434474f57e5e81c14c968d9dc9f16bb04e3993089171c3e1959fd
+ORDER
+    990
+STRIPLEVEL
+    1

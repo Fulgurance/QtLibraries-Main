@@ -1,0 +1,18 @@
+ID
+    0055-Client-Fix-enter-event-cursor-position-with-xdg-popu
+AUTHOR
+    Ilya Fedin <fedin-ilja2010@ya.ru>
+DATE
+    2023-12-03
+TITLE
+    Client: Fix enter event cursor position with xdg-popup and QHighDpiScaling
+DESCRIPTION
+    Changes src/plugins/shellintegration/xdg-shell/qwaylandxdgshell.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    56de87cbcd582fc05033ad44a6693c4302845eb86fe4ff0571f762558dbd4fc32979cdad58a5b191c4e03f21cd6bc803e6d4fe32574a5d2eafc189878a6a7f8e
+ORDER
+    550
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0084-a11y-atspi-Fix-incorrect-use-of-x-instead-of-y-posit
+AUTHOR
+    Michael Weghorn <m.weghorn@posteo.de>
+DATE
+    2022-07-18
+TITLE
+    a11y atspi: Fix incorrect use of x instead of y position
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/atspiadaptor.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    9b0c131020a25438a201e7dedbe278515a4acbd07ebd386039671d5274e7699b289df00a003ab0edc5b73d5ed195787c49ac8c7f51f4cd983edd0f2d17a974f3
+ORDER
+    840
+STRIPLEVEL
+    1

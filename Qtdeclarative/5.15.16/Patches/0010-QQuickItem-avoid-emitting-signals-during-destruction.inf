@@ -1,0 +1,18 @@
+ID
+    0010-QQuickItem-avoid-emitting-signals-during-destruction
+AUTHOR
+    Volker Hilsheimer <volker.hilsheimer@qt.io>
+DATE
+    2022-11-09
+TITLE
+    QQuickItem: avoid emitting signals during destruction
+DESCRIPTION
+    Changes src/quick/items/qquickitem.cpp, src/quick/items/qquickitem_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    19fc12cc76ea2d92fc41c42fb47835b779d39214c94f27751adc98c64d53deb43845db024a0a42e9a51772f52ffa583c04e17b6f1833d143cea268399f55b096
+ORDER
+    100
+STRIPLEVEL
+    1

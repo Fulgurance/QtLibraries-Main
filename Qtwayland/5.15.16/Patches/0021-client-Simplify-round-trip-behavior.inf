@@ -1,0 +1,18 @@
+ID
+    0021-client-Simplify-round-trip-behavior
+AUTHOR
+    David Edmundson <davidedmundson@kde.org>
+DATE
+    2022-02-09
+TITLE
+    client: Simplify round trip behavior
+DESCRIPTION
+    Changes src/client/qwaylanddisplay.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    97b265de5cf522bf3325bcbfe66ce8f3f0b75323336f9a36e1fa59d44f1e9e07c88b6bc524a1bda2c2b69008f5ebe7f69367ce9efd32ec7b76678499b0d4e06a
+ORDER
+    210
+STRIPLEVEL
+    1

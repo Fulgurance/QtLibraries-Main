@@ -1,0 +1,18 @@
+ID
+    0027-Respect-AT_SPI_BUS_ADDRESS-env-var-on-Linux
+AUTHOR
+    Patrick Griffis <tingping@tingping.se>
+DATE
+    2022-02-07
+TITLE
+    Respect AT_SPI_BUS_ADDRESS env var on Linux
+DESCRIPTION
+    Changes src/platformsupport/linuxaccessibility/dbusconnection.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2e2b30455dc70324e898a66d3c9a251e0b949e530642679bae2f46d108c1e0ba2564c3a9d8b7e0f83bf7a3b000548c40c05baaf656d7f44adf9b95f70e0cb3a7
+ORDER
+    270
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    0025-Dont-s-use-DTLS_MAX_VERSION-when-setting-SSL_CTX
+AUTHOR
+    Timur Pocheptsov <timur.pocheptsov@qt.io>
+DATE
+    2021-07-09
+TITLE
+    Dont's use DTLS_MAX_VERSION when setting SSL_CTX
+DESCRIPTION
+    Changes src/network/ssl/qsslcontext_openssl.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a0c1659f4a6c634fa371948ada747250e26e79c5392cd0e28b42cd6f1b5347995c219b67e0094ef983a3868895cc6602a6183f6e9cd6089ac46822f28b968411
+ORDER
+    250
+STRIPLEVEL
+    1

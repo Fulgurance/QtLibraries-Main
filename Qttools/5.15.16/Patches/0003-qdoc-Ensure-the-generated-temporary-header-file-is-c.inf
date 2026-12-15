@@ -1,0 +1,18 @@
+ID
+    0003-qdoc-Ensure-the-generated-temporary-header-file-is-c
+AUTHOR
+    Topi Reinio <topi.reinio@qt.io>
+DATE
+    2023-01-16
+TITLE
+    qdoc: Ensure the generated temporary header file is closed properly
+DESCRIPTION
+    Changes src/qdoc/clangcodeparser.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8744edc6235a38df1034d9e12a74c6af4d7e922ca1607f9519d21f9904d56bf45d7c29f530f85d9f677aff58bd1a3c88b10189b772a75878cc47f98f5cb75712
+ORDER
+    30
+STRIPLEVEL
+    1

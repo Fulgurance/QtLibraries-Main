@@ -1,0 +1,18 @@
+ID
+    0037-Client-Add-F_SEAL_SHRINK-seal-to-shm-backing-file
+AUTHOR
+    Vlad Zahorodnii <vlad.zahorodnii@kde.org>
+DATE
+    2022-11-17
+TITLE
+    Client: Add F_SEAL_SHRINK seal to shm backing file
+DESCRIPTION
+    Changes src/client/qwaylandshmbackingstore.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e720cc39eb13ce74241d58d5141502411e419f9cdefe2c82b674f6ddf83c26db9aa5e001cb92da8994f69256a8ee14644c3fd7da4025a0dfee08cd37c53f27fa
+ORDER
+    370
+STRIPLEVEL
+    1

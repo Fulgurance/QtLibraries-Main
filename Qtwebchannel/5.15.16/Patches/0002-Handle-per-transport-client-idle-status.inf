@@ -1,0 +1,18 @@
+ID
+    0002-Handle-per-transport-client-idle-status
+AUTHOR
+    Øystein Heskestad <oystein.heskestad@qt.io>
+DATE
+    2021-05-07
+TITLE
+    Handle per-transport client idle status
+DESCRIPTION
+    Changes src/webchannel/qmetaobjectpublisher.cpp, src/webchannel/qmetaobjectpublisher_p.h, tests/auto/qml/testwebchannel.cpp and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    068b237d3b43c16921f7f6a38005fdb1061a00d546b4bfac5b268d85786c24fea2a0dc56f40adb7b1bfc11cbf66e3eadb40212b28efac5af372c80a999098920
+ORDER
+    20
+STRIPLEVEL
+    1

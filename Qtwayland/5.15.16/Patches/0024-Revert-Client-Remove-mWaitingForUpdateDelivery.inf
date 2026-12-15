@@ -1,0 +1,18 @@
+ID
+    0024-Revert-Client-Remove-mWaitingForUpdateDelivery
+AUTHOR
+    Paul Olav Tvete <paul.tvete@qt.io>
+DATE
+    2022-03-15
+TITLE
+    Revert "Client: Remove mWaitingForUpdateDelivery"
+DESCRIPTION
+    Changes src/client/qwaylandwindow.cpp, src/client/qwaylandwindow_p.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e452058f41b74026b7f77b5949689ce8cf9d1b3923a51605049babb2a0e6768752ecd48e6677bf05b69d7e831e5425efecd850043ef7713ae4edbb53caefe89b
+ORDER
+    240
+STRIPLEVEL
+    1
