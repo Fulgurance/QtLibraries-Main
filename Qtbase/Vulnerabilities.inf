@@ -1,0 +1,37 @@
+VULNERABILITIES
+    ENTRY
+        ID
+            CVE-2024-25580
+        TITLE
+            Memory safety issue when reading KTX images
+        SEVERITY
+            medium
+        SCORE
+            6.2
+        DATE
+            2024-03-27
+        REFERENCEURL
+            https://ubuntu.com/security/CVE-2024-25580
+        AFFECTEDVERSIONS
+            5.15.16
+        REQUIREDPATCHES
+            0104-Improve-KTX-file-reading-memory-safety
+        PATCHCHECKSUMS
+            c163c93f67ebaaa3280d8b3faa51b5165ec6ffdba61b6dc0d897afd247a6826a9bc1333ba527f218589516f6995a8c8344f52b82a0065a534cda34c803160e86
+    ENTRY
+        ID
+            CVE-2024-39936
+        TITLE
+            Premature HTTP/2 communication before certificate checks finish
+        SEVERITY
+            high
+        SCORE
+            7.5
+        REFERENCEURL
+            https://ubuntu.com/security/CVE-2024-39936
+        AFFECTEDVERSIONS
+            5.15.16
+        REQUIREDPATCHES
+            0113-HTTP2-Delay-any-communication-until-encrypted-can-be
+        PATCHCHECKSUMS
+            584bb072775c8e15aa9875ae7fc5bddd066745fe765a15293f64200d40f9facdf8dbf376a8b59d04517b38dbe3408fcc48b119c9530f8b1e3b03a1f9c5008ec1
