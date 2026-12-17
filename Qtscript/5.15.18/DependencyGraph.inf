@@ -1,0 +1,36 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    746fe77d2a2c537bc02a90c5696880bc8e1175f9cb3141731744b1fcaea8eaa373e236c7f0b205c9332becf69c78e3ec7f6bbccea5fe87fa58fc1f89a7ca9be7
+INDEX
+    id: 0
+    port: QtLibraries-Main
+    name: Qtscript
+    version: 5.15.18
+    checksum: 746fe77d2a2c537bc02a90c5696880bc8e1175f9cb3141731744b1fcaea8eaa373e236c7f0b205c9332becf69c78e3ec7f6bbccea5fe87fa58fc1f89a7ca9be7
+    branches:
+        option: ""
+        offset: 0
+        length: 141
+    id: 1
+    port: QtLibraries-Main
+    name: Qtscript
+    version: 5.15.16
+    checksum: 57ae086213243c9216d28c52f957bc73c2430d6cffc5d1f6e709fcdd18698e13d9313f0be808577a4c645750c27bd4cf3930410eb1f5e6975492b3315aeb9a8c
+    branches:
+        option: ""
+        offset: 141
+        length: 141
+BRANCHES
+    software: @QtLibraries-Main:Qtscript
+    requirement: >=5.0.0 ~ <6.0.0
+    versions: 5.15.16,5.15.18
+    candidates:
+        0
+        1
+    software: @QtLibraries-Main:Qtscript
+    requirement: >=5.0.0 ~ <6.0.0
+    versions: 5.15.16,5.15.18
+    candidates:
+        0
+        1
