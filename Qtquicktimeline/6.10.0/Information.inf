@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtquicktimeline
 DEPENDENCIES
+        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
         @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
 KERNELDEPENDENCIES
 OPTIONS

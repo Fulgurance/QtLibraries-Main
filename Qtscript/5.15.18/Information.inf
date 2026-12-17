@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtscript
 DEPENDENCIES
+        @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
         @QtLibraries-Main:Qtscript>=5.0.0 ~ <6.0.0
 KERNELDEPENDENCIES
 OPTIONS

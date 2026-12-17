@@ -70,3 +70,7 @@ OPTIONS
 UNIQUEDEPENDENCIES
 OPTIONGROUPS
 ALLOWCODEPENDENCIES
+PROVIDEDENVIRONMENT
+    name: QT_BINDIR
+    value: /usr/bin/qt${majorVersion}
+    operation: set

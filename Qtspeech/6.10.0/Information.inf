@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtspeech
 DEPENDENCIES
+        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
         @QtLibraries-Main:Qtmultimedia>=6.0.0 ~ <7.0.0
 KERNELDEPENDENCIES
 OPTIONS

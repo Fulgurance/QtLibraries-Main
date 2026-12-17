@@ -11,7 +11,7 @@ class Target < ISM::Software
         runCmakeCommand(arguments:      "-B #{buildDirectoryPath}   \
                                         -G Ninja",
                         path:           mainWorkDirectoryPath,
-                        environment:    {"PATH" => "/usr/bin/qt#{majorVersion}:/usr/lib/llvm/#{softwareMajorVersion("@ProgrammingLanguages-Main:Llvm")}/bin:$PATH"})
+                        environment:    {"PATH" => "${QT_BINDIR}:${LLVM_DIR}/bin:$PATH"})
     end
 
     def build
