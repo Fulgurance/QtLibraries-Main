@@ -10,7 +10,7 @@ class Target < ISM::Software
 
         runQmakeCommand(arguments:  "..",
                         path:       buildDirectoryPath,
-                        environment:    {"PATH" => "${QT_BINDIR}:${LLVM_DIR}/bin:$PATH"})
+                        environment:    {"LLVM_INSTALL_DIR" => "${LLVM_DIR}"})
     end
     
     def build

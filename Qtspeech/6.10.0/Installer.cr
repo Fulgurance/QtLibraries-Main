@@ -10,8 +10,7 @@ class Target < ISM::Software
 
         runCmakeCommand(arguments:      "-B #{buildDirectoryPath}   \
                                         -G Ninja",
-                        path:           mainWorkDirectoryPath,
-                        environment:    {"PATH" => "${QT_BINDIR}:$PATH"})
+                        path:           mainWorkDirectoryPath)
     end
 
     def build
