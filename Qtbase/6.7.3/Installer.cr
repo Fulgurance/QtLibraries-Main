@@ -14,6 +14,8 @@ class Target < ISM::Software
                                         -DINSTALL_ARCHDATADIR=/usr/lib/qt#{majorVersion}                    \
                                         -DINSTALL_BINDIR=/usr/bin/qt#{majorVersion}                         \
                                         -DINSTALL_PLUGINSDIR=/usr/lib/qt#{majorVersion}/plugins             \
+                                        -DINSTALL_QMLDIR=/usr/lib/qt#{majorVersion}/qml                     \
+                                        -DINSTALL_LIBEXECDIR=/usr/lib/qt#{majorVersion}/libexec             \
                                         -DINSTALL_INCLUDEDIR=/usr/include/qt#{majorVersion}                 \
                                         -DINSTALL_DATADIR=/usr/share/qt#{majorVersion}                      \
                                         -DINSTALL_DOCDIR=/usr/share/doc/qt#{majorVersion}                   \
@@ -56,36 +58,21 @@ class Target < ISM::Software
                         environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
 
         makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/etc/profile.d")
 
-        if File.exists?("#{rootPath}etc/profile.d/qt.sh")
-            copyFile(   "/etc/profile.d/qt.sh",
-                        "#{builtSoftwareDirectoryPath}#{rootPath}etc/profile.d/qt.sh")
-        else
-            generateEmptyFile("#{builtSoftwareDirectoryPath}#{rootPath}etc/profile.d/qt.sh")
-        end
+        directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+            fileName = File.basename(filePath)
+            next if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
 
-        qtData = <<-CODE
-        QT#{majorVersion}DIR=/usr
-        export QT#{majorVersion}DIR
-        pathappend $QT#{majorVersion}DIR/bin
-        pathappend /usr/lib/qt#{majorVersion}/plugins QT_PLUGIN_PATH
-        pathappend $QT#{majorVersion}DIR/lib/plugins QT_PLUGIN_PATH
-        pathappend /usr/lib/qt#{majorVersion}/qml QML2_IMPORT_PATH
-        pathappend $QT#{majorVersion}DIR/lib/qml QML2_IMPORT_PATH
-        CODE
-        fileUpdateContent("#{builtSoftwareDirectoryPath}#{rootPath}etc/profile.d/qt.sh",qtData)
+            linkName = case fileName
+                       when "qmake", "qtpaths"
+                           "#{fileName}#{majorVersion}"
+                       else
+                           "#{fileName}-qt#{majorVersion}"
+                       end
 
-        if isGreatestVersion
-            directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}", matchHidden: true).each do |filePath|
-
-                fileName = filePath.lchop(filePath[0..filePath.rindex("/")])
-
-                makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                            path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{fileName}",
-                            type:   :symbolicLinkByOverwrite)
-
-            end
+            makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{linkName}",
+                        type:   :symbolicLink)
         end
     end
 

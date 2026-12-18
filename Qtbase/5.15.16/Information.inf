@@ -67,6 +67,10 @@ PROVIDEDENVIRONMENT
     value: /usr/bin/qt${majorVersion}/qmake
     operation: set
 
+    name: QT_BINDIR
+    value: /usr/bin/qt${majorVersion}
+    operation: set
+
     name: CMAKE_PROGRAM_PATH
     value: /usr/bin/qt${majorVersion}
     operation: prepend

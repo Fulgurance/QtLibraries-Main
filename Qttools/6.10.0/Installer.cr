@@ -34,10 +34,10 @@ class Target < ISM::Software
             copyFile("#{buildDirectoryPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/qdbusviewer-qt#{majorVersion}.png")
             qdbusviewerData = <<-CODE
             [Desktop Entry]
-            Name=Qt5 QDbusViewer
+            Name=Qt#{majorVersion} QDbusViewer
             GenericName=D-Bus Debugger
             Comment=Debug D-Bus applications
-            Exec=/usr/qt#{majorVersion}/bin/qdbusviewer
+            Exec=/usr/bin/qt#{majorVersion}/qdbusviewer
             Icon=qdbusviewer-qt#{majorVersion}.png
             Terminal=false
             Encoding=UTF-8
@@ -51,13 +51,20 @@ class Target < ISM::Software
 
         makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
 
-        if isGreatestVersion
-            directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}", matchHidden: true).each do |filePath|
-                fileName = filePath.lchop(filePath[0..filePath.rindex("/")])
-                makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                            path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{fileName}",
-                            type:   :symbolicLinkByOverwrite)
-            end
+        directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+            fileName = File.basename(filePath)
+            next if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+
+            linkName = case fileName
+                       when "qmake", "qtpaths"
+                           "#{fileName}#{majorVersion}"
+                       else
+                           "#{fileName}-qt#{majorVersion}"
+                       end
+
+            makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{linkName}",
+                        type:   :symbolicLink)
         end
     end
 

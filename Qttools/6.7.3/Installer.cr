@@ -35,9 +35,9 @@ class Target < ISM::Software
                         "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/assistant-qt#{majorVersion}.png")
             assistantData = <<-CODE
             [Desktop Entry]
-            Name=Qt5 Assistant
-            Comment=Shows Qt5 documentation and examples
-            Exec=/usr/qt#{majorVersion}/bin/assistant
+            Name=Qt#{majorVersion} Assistant
+            Comment=Shows Qt#{majorVersion} documentation and examples
+            Exec=/usr/bin/qt#{majorVersion}/assistant
             Icon=assistant-qt#{majorVersion}.png
             Terminal=false
             Encoding=UTF-8
@@ -52,10 +52,10 @@ class Target < ISM::Software
             copyFile("#{buildDirectoryPath}/src/designer/src/designer/images/designer.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/designer-qt#{majorVersion}.png")
             designerData = <<-CODE
             [Desktop Entry]
-            Name=Qt5 Designer
+            Name=Qt#{majorVersion} Designer
             GenericName=Interface Designer
-            Comment=Design GUIs for Qt5 applications
-            Exec=/usr/qt#{majorVersion}/bin/designer
+            Comment=Design GUIs for Qt#{majorVersion} applications
+            Exec=/usr/bin/qt#{majorVersion}/designer
             Icon=designer-qt#{majorVersion}.png
             MimeType=application/x-designer;
             Terminal=false
@@ -71,9 +71,9 @@ class Target < ISM::Software
             copyFile("#{buildDirectoryPath}/src/linguist/linguist/images/icons/linguist-128-32.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/linguist-qt#{majorVersion}.png")
             linguistData = <<-CODE
             [Desktop Entry]
-            Name=Qt5 Linguist
-            Comment=Add translations to Qt5 applications
-            Exec=/usr/qt#{majorVersion}/bin/linguist
+            Name=Qt#{majorVersion} Linguist
+            Comment=Add translations to Qt#{majorVersion} applications
+            Exec=/usr/bin/qt#{majorVersion}/linguist
             Icon=linguist-qt#{majorVersion}.png
             MimeType=text/vnd.trolltech.linguist;application/x-linguist;
             Terminal=false
@@ -89,10 +89,10 @@ class Target < ISM::Software
             copyFile("#{buildDirectoryPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/qdbusviewer-qt#{majorVersion}.png")
             qdbusviewerData = <<-CODE
             [Desktop Entry]
-            Name=Qt5 QDbusViewer
+            Name=Qt#{majorVersion} QDbusViewer
             GenericName=D-Bus Debugger
             Comment=Debug D-Bus applications
-            Exec=/usr/qt#{majorVersion}/bin/qdbusviewer
+            Exec=/usr/bin/qt#{majorVersion}/qdbusviewer
             Icon=qdbusviewer-qt#{majorVersion}.png
             Terminal=false
             Encoding=UTF-8
@@ -106,13 +106,20 @@ class Target < ISM::Software
 
         makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
 
-        if isGreatestVersion
-            directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}", matchHidden: true).each do |filePath|
-                fileName = filePath.lchop(filePath[0..filePath.rindex("/")])
-                makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                            path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{fileName}",
-                            type:   :symbolicLinkByOverwrite)
-            end
+        directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+            fileName = File.basename(filePath)
+            next if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+
+            linkName = case fileName
+                       when "qmake", "qtpaths"
+                           "#{fileName}#{majorVersion}"
+                       else
+                           "#{fileName}-qt#{majorVersion}"
+                       end
+
+            makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{linkName}",
+                        type:   :symbolicLink)
         end
     end
 
