@@ -140,3 +140,23 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/lib/qt6/libexec/ensure_pro_file.cmake
+    type:         file
+    user:         root
+    group:        root
+    mode:         0644
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib/qt6/libexec/qt-cmake-private-install.cmake
+    type:         file
+    user:         root
+    group:        root
+    mode:         0644
+    capabilities:
+    acl:
+    selinux:
+        label: policy
