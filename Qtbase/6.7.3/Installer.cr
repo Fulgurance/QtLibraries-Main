@@ -53,16 +53,16 @@ class Target < ISM::Software
 
         runCmakeCommand(arguments:      "--install #{buildDirectoryPath}",
                         path:           mainWorkDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
+                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/etc/profile.d")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/etc/profile.d")
 
-        if File.exists?("#{Ism.settings.rootPath}etc/profile.d/qt.sh")
+        if File.exists?("#{rootPath}etc/profile.d/qt.sh")
             copyFile(   "/etc/profile.d/qt.sh",
-                        "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/profile.d/qt.sh")
+                        "#{builtSoftwareDirectoryPath}#{rootPath}etc/profile.d/qt.sh")
         else
-            generateEmptyFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/profile.d/qt.sh")
+            generateEmptyFile("#{builtSoftwareDirectoryPath}#{rootPath}etc/profile.d/qt.sh")
         end
 
         qtData = <<-CODE
@@ -74,15 +74,15 @@ class Target < ISM::Software
         pathappend /usr/lib/qt#{majorVersion}/qml QML2_IMPORT_PATH
         pathappend $QT#{majorVersion}DIR/lib/qml QML2_IMPORT_PATH
         CODE
-        fileUpdateContent("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/profile.d/qt.sh",qtData)
+        fileUpdateContent("#{builtSoftwareDirectoryPath}#{rootPath}etc/profile.d/qt.sh",qtData)
 
         if isGreatestVersion
-            directoryContent("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qt#{majorVersion}", matchHidden: true).each do |filePath|
+            directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}", matchHidden: true).each do |filePath|
 
                 fileName = filePath.lchop(filePath[0..filePath.rindex("/")])
 
                 makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                            path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/#{fileName}",
+                            path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{fileName}",
                             type:   :symbolicLinkByOverwrite)
 
             end

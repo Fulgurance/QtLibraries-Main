@@ -22,15 +22,15 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "INSTALL_ROOT=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "INSTALL_ROOT=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/pixmaps")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications")
 
         if option("Assistant")
             copyFile(   "#{buildDirectoryPath}/src/assistant/assistant/images/assistant-128.png",
-                        "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/pixmaps/assistant-qt#{majorVersion}.png")
+                        "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/assistant-qt#{majorVersion}.png")
             assistantData = <<-CODE
             [Desktop Entry]
             Name=Qt5 Assistant
@@ -42,12 +42,12 @@ class Target < ISM::Software
             Type=Application
             Categories=Qt;Development;Documentation;
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/assistant-qt#{majorVersion}.desktop",assistantData)
+            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/assistant-qt#{majorVersion}.desktop",assistantData)
         else
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qt#{majorVersion}/assistant")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}/assistant")
         end
         if option("Designer")
-            copyFile("#{buildDirectoryPath}/src/designer/src/designer/images/designer.png","#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/pixmaps/designer-qt#{majorVersion}.png")
+            copyFile("#{buildDirectoryPath}/src/designer/src/designer/images/designer.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/designer-qt#{majorVersion}.png")
             designerData = <<-CODE
             [Desktop Entry]
             Name=Qt5 Designer
@@ -61,12 +61,12 @@ class Target < ISM::Software
             Type=Application
             Categories=Qt;Development;
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/designer-qt#{majorVersion}.desktop",designerData)
+            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/designer-qt#{majorVersion}.desktop",designerData)
         else
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qt#{majorVersion}/designer")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}/designer")
         end
         if option("Linguist")
-            copyFile("#{buildDirectoryPath}/src/linguist/linguist/images/icons/linguist-128-32.png","#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/pixmaps/linguist-qt#{majorVersion}.png")
+            copyFile("#{buildDirectoryPath}/src/linguist/linguist/images/icons/linguist-128-32.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/linguist-qt#{majorVersion}.png")
             linguistData = <<-CODE
             [Desktop Entry]
             Name=Qt5 Linguist
@@ -79,12 +79,12 @@ class Target < ISM::Software
             Type=Application
             Categories=Qt;Development;
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/linguist-qt#{majorVersion}.desktop",linguistData)
+            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/linguist-qt#{majorVersion}.desktop",linguistData)
         else
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qt#{majorVersion}/linguist")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}/linguist")
         end
         if option("Qdbusviewer")
-            copyFile("#{buildDirectoryPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png","#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/pixmaps/qdbusviewer-qt#{majorVersion}.png")
+            copyFile("#{buildDirectoryPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/qdbusviewer-qt#{majorVersion}.png")
             qdbusviewerData = <<-CODE
             [Desktop Entry]
             Name=Qt5 QDbusViewer
@@ -97,18 +97,18 @@ class Target < ISM::Software
             Type=Application
             Categories=Qt;Development;Debugger;
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/qdbusviewer-qt#{majorVersion}.desktop",qdbusviewerData)
+            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/qdbusviewer-qt#{majorVersion}.desktop",qdbusviewerData)
         else
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qt#{majorVersion}/qdbusviewer")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}/qdbusviewer")
         end
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
 
         if isGreatestVersion
-            directoryContent("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/qt#{majorVersion}", matchHidden: true).each do |filePath|
+            directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}", matchHidden: true).each do |filePath|
                 fileName = filePath.lchop(filePath[0..filePath.rindex("/")])
                 makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                            path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/bin/#{fileName}",
+                            path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{fileName}",
                             type:   :symbolicLinkByOverwrite)
             end
         end

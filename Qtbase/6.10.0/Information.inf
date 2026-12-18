@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtbase
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @GraphicsLibraries-Main:Mesa>=23.1.6
 KERNELDEPENDENCIES
 OPTIONS
