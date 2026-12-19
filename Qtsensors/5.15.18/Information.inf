@@ -14,8 +14,3 @@ DEPENDENCIES
         @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
         @QtLibraries-Main:Qtdeclarative>=5.0.0 ~ <6.0.0
         @QtLibraries-Main:Qtsvg>=5.0.0 ~ <6.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

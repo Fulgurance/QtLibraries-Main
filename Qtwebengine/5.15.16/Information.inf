@@ -14,8 +14,3 @@ DEPENDENCIES
         @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
         @BaseLibraries-Main:Html5lib>=1.1.0
         @Utilities-Main:Cups>=2.4.6
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

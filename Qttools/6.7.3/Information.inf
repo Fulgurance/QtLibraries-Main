@@ -14,28 +14,15 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
         @ProgrammingLanguages-Main:Llvm>=18.1.8(Clang)
-KERNELDEPENDENCIES
 OPTIONS
     name: Assistant
     description: Enable assistant support
-    dependencies:
-    kernelDependencies:
 
     name: Designer
     description: Enable designer support
-    dependencies:
-    kernelDependencies:
 
     name: Linguist
     description: Enable linguist support
-    dependencies:
-    kernelDependencies:
 
     name: Qdbusviewer
     description: Enable assistant support
-    dependencies:
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

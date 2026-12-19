@@ -13,28 +13,15 @@ WEBSITE
 DEPENDENCIES
         @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
         @ProgrammingLanguages-Main:Llvm>=16.0.5(Clang)
-KERNELDEPENDENCIES
 OPTIONS
     name: Assistant
     description: Enable assistant support
-    dependencies:
-    kernelDependencies:
 
     name: Designer
     description: Enable designer support
-    dependencies:
-    kernelDependencies:
 
     name: Linguist
     description: Enable linguist support
-    dependencies:
-    kernelDependencies:
 
     name: Qdbusviewer
     description: Enable assistant support
-    dependencies:
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

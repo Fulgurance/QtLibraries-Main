@@ -14,8 +14,3 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @QtLibraries-Main:Qtquicktimeline>=6.0.0 ~ <7.0.0
         @GraphicsLibraries-Main:Assimp>=5.4.3
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
