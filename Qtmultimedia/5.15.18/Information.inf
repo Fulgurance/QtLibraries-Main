@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtmultimedia
 DEPENDENCIES
-        @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
-        @QtLibraries-Main:Qtquick3d>=5.0.0 ~ <6.0.0
+    @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
+    @QtLibraries-Main:Qtquick3d>=5.0.0 ~ <6.0.0

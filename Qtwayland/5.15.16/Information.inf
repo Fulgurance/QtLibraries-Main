@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtwayland
 DEPENDENCIES
-        @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
+    @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0

@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qttools
 DEPENDENCIES
-        @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
-        @ProgrammingLanguages-Main:Llvm>=16.0.5(Clang)
+    @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
+    @ProgrammingLanguages-Main:Llvm>=16.0.5(Clang)
 OPTIONS
     name: Assistant
     description: Enable assistant support

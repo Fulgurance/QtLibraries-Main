@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtbase
 DEPENDENCIES
-        @GraphicsLibraries-Main:Mesa>=23.1.6
+    @GraphicsLibraries-Main:Mesa>=23.1.6
 OPTIONS
     name: Harfbuzz
     description: Enable harfbuzz support
