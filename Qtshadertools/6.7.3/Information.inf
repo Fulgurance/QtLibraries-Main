@@ -1,5 +1,3 @@
-PORT
-    QtLibraries-Main
 NAME
     Qtshadertools
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt APIs and Tools for Graphics Pipelines
+    Compiles and packages graphics shaders for use with different Qt rendering backends.
 WEBSITE
     https://invent.kde.org/qt/qt/qtshadertools
 DEPENDENCIES

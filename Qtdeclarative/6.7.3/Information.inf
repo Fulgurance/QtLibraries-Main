@@ -1,5 +1,3 @@
-PORT
-    QtLibraries-Main
 NAME
     Qtdeclarative
 VERSION
@@ -7,9 +5,11 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt Declarative (Quick 2)
+    Builds declarative user interfaces with QML and the Qt Quick rendering framework.
 WEBSITE
     https://invent.kde.org/qt/qt/qtdeclarative
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @QtLibraries-Main:Qtshadertools>=6.0.0 ~ <7.0.0
+MULTIPLEVERSIONS
+    major

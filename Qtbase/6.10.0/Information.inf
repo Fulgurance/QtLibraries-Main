@@ -1,5 +1,3 @@
-PORT
-    QtLibraries-Main
 NAME
     Qtbase
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Cross-platform application development framework
+    Supplies core Qt classes, networking, graphical widgets and the application event loop.
 WEBSITE
     https://invent.kde.org/qt/qt/qtbase
 DEPENDENCIES
@@ -71,3 +69,5 @@ PROVIDEDENVIRONMENT
     name: CMAKE_PROGRAM_PATH
     value: /usr/bin/qt${majorVersion}
     operation: prepend
+MULTIPLEVERSIONS
+    major

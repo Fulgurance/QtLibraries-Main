@@ -1,5 +1,3 @@
-PORT
-    QtLibraries-Main
 NAME
     Qtquick3d
 VERSION
@@ -7,10 +5,12 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt module and API for defining 3D content in Qt QuickTools
+    Renders interactive three-dimensional scenes inside Qt Quick user interfaces.
 WEBSITE
     https://invent.kde.org/qt/qt/qtquick3d
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @QtLibraries-Main:Qtquicktimeline>=6.0.0 ~ <7.0.0
     @GraphicsLibraries-Main:Assimp>=5.4.3
+MULTIPLEVERSIONS
+    major

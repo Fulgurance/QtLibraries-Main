@@ -1,5 +1,3 @@
-PORT
-    QtLibraries-Main
 NAME
     Qtwayland
 VERSION
@@ -7,8 +5,10 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Wayland platform plugin for Qt
+    Connects Qt clients to Wayland displays and supports building custom compositors.
 WEBSITE
     https://invent.kde.org/qt/qt/qtwayland
 DEPENDENCIES
     @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
+MULTIPLEVERSIONS
+    major

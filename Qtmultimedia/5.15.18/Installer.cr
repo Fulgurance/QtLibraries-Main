@@ -28,7 +28,10 @@ class Target < ISM::Software
 
         directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
             fileName = File.basename(filePath)
-            next if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+
+            if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+                next
+            end
 
             linkName = case fileName
                        when "qmake", "qtpaths"

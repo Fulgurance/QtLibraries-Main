@@ -1,5 +1,3 @@
-PORT
-    QtLibraries-Main
 NAME
     Qtpositioning
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Physical position determination library for the Qt framework
+    Reports geographical coordinates and location updates from positioning devices.
 WEBSITE
     https://invent.kde.org/qt/qt/qtpositioning
 DEPENDENCIES
