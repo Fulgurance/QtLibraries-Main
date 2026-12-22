@@ -8,7 +8,7 @@ class Target < ISM::Software
     def configure
         super
 
-        runCmakeCommand(arguments:      "-B #{buildDirectoryPath}                                           \
+        runCmakeCommand(arguments:      "-B #{buildPath}                                           \
                                         -G Ninja                                                            \
                                         -DCMAKE_INSTALL_PREFIX=/usr                                         \
                                         -DINSTALL_ARCHDATADIR=/usr/lib/qt#{majorVersion}                    \
@@ -27,40 +27,40 @@ class Target < ISM::Software
                                         -DQT_BUILD_TESTS_BY_DEFAULT=OFF                                     \
                                         -DQT_BUILD_EXAMPLES=OFF                                             \
                                         -DFEATURE_rpath=OFF                                                 \
-                                        -DFEATURE_dbus=#{option("Dbus") ? "ON" : "OFF"}                     \
-                                        -DFEATURE_dbus_linked=#{option("Dbus") ? "ON" : "OFF"}              \
-                                        -DFEATURE_openssl=#{option("Openssl") ? "ON" : "OFF"}               \
-                                        -DFEATURE_openssl_linked=#{option("Openssl") ? "ON" : "OFF"}        \
+                                        -DFEATURE_dbus=#{option(name: "Dbus") ? "ON" : "OFF"}                     \
+                                        -DFEATURE_dbus_linked=#{option(name: "Dbus") ? "ON" : "OFF"}              \
+                                        -DFEATURE_openssl=#{option(name: "Openssl") ? "ON" : "OFF"}               \
+                                        -DFEATURE_openssl_linked=#{option(name: "Openssl") ? "ON" : "OFF"}        \
                                         -DFEATURE_system_freetype=ON                                        \
-                                        -DFEATURE_harfbuzz=#{option("Harfbuzz") ? "ON" : "OFF"}             \
-                                        -DFEATURE_system_harfbuzz=#{option("Harfbuzz") ? "ON" : "OFF"}      \
-                                        -DFEATURE_sql_sqlite=#{option("Sqlite") ? "ON" : "OFF"}             \
-                                        -DFEATURE_system_sqlite=#{option("Sqlite") ? "ON" : "OFF"}          \
-                                        -DFEATURE_xcb=#{option("Xcb") ? "ON" : "OFF"}                       \
-                                        -DFEATURE_cups=#{option("Cups") ? "ON" : "OFF"}                     \
+                                        -DFEATURE_harfbuzz=#{option(name: "Harfbuzz") ? "ON" : "OFF"}             \
+                                        -DFEATURE_system_harfbuzz=#{option(name: "Harfbuzz") ? "ON" : "OFF"}      \
+                                        -DFEATURE_sql_sqlite=#{option(name: "Sqlite") ? "ON" : "OFF"}             \
+                                        -DFEATURE_system_sqlite=#{option(name: "Sqlite") ? "ON" : "OFF"}          \
+                                        -DFEATURE_xcb=#{option(name: "Xcb") ? "ON" : "OFF"}                       \
+                                        -DFEATURE_cups=#{option(name: "Cups") ? "ON" : "OFF"}                     \
                                         -DFEATURE_system_zlib=ON                                            \
-                                        -DFEATURE_system_pcre2=#{option("Pcre2") ? "ON" : "OFF"}",
-                        path:           mainWorkDirectoryPath,)
+                                        -DFEATURE_system_pcre2=#{option(name: "Pcre2") ? "ON" : "OFF"}",
+                        path:           sourcePath,)
     end
 
     def build
         super
 
-        runCmakeCommand(arguments:      "--build #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath)
+        runCmakeCommand(arguments:      "--build #{buildPath}",
+                        path:           sourcePath)
     end
 
     def prepareInstallation
         super
 
-        runCmakeCommand(arguments:      "--install #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+        runCmakeCommand(arguments:      "--install #{buildPath}",
+                        path:           sourcePath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
+        createDirectory(path: "#{stagedPath}/usr/bin")
 
-        directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
-            fileName = File.basename(filePath)
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+            fileName = pathBasename(path: filePath)
 
             if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
                 next
@@ -73,8 +73,8 @@ class Target < ISM::Software
                            "#{fileName}-qt#{majorVersion}"
                        end
 
-            makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{linkName}",
+            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+                        path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end
     end

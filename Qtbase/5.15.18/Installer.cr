@@ -3,7 +3,7 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr                                              \
+        runConfigureCommand(arguments:  "--prefix=/usr                                              \
                                     --archdatadir=/usr/lib/qt#{majorVersion}                    \
                                     --bindir=/usr/bin/qt#{majorVersion}                         \
                                     --plugindir=/usr/lib/qt#{majorVersion}/plugins              \
@@ -17,34 +17,34 @@ class Target < ISM::Software
                                     --sysconfdir=/etc/xdg                           \
                                     --confirm-license                               \
                                     --opensource                                    \
-                                    #{option("Dbus") ? "--dbus-linked" : ""}        \
-                                    #{option("Openssl") ? "--openssl-linked" : ""}  \
-                                    #{option("Harfbuzz") ? "-system-harfbuzz" : ""} \
-                                    #{option("Sqlite") ? "-system-sqlite" : ""}     \
-                                    #{option("Xcb") ? "-xcb" : ""}                  \
-                                    #{option("Cups") ? "-cups" : ""}                \
+                                    #{option(name: "Dbus") ? "--dbus-linked" : ""}        \
+                                    #{option(name: "Openssl") ? "--openssl-linked" : ""}  \
+                                    #{option(name: "Harfbuzz") ? "-system-harfbuzz" : ""} \
+                                    #{option(name: "Sqlite") ? "-system-sqlite" : ""}     \
+                                    #{option(name: "Xcb") ? "-xcb" : ""}                  \
+                                    #{option(name: "Cups") ? "-cups" : ""}                \
                                     --nomake=examples                               \
                                     --no-rpath                                      \
                                     --syslog",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "INSTALL_ROOT=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "INSTALL_ROOT=#{stagedPath} install",
+                    path:       buildPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
+        createDirectory(path: "#{stagedPath}/usr/bin")
 
-        directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
-            fileName = File.basename(filePath)
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+            fileName = pathBasename(path: filePath)
 
             if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
                 next
@@ -57,8 +57,8 @@ class Target < ISM::Software
                            "#{fileName}-qt#{majorVersion}"
                        end
 
-            makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{linkName}",
+            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+                        path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end
     end

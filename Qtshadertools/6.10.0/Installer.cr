@@ -8,29 +8,29 @@ class Target < ISM::Software
     def configure
         super
 
-        runCmakeCommand(arguments:      "-B #{buildDirectoryPath}   \
+        runCmakeCommand(arguments:      "-B #{buildPath}   \
                                         -G Ninja",
-                        path:           mainWorkDirectoryPath)
+                        path:           sourcePath)
     end
 
     def build
         super
 
-        runCmakeCommand(arguments:      "--build #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath)
+        runCmakeCommand(arguments:      "--build #{buildPath}",
+                        path:           sourcePath)
     end
 
     def prepareInstallation
         super
 
-        runCmakeCommand(arguments:      "--install #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+        runCmakeCommand(arguments:      "--install #{buildPath}",
+                        path:           sourcePath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
+        createDirectory(path: "#{stagedPath}/usr/bin")
 
-        directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
-            fileName = File.basename(filePath)
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+            fileName = pathBasename(path: filePath)
 
             if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
                 next
@@ -43,8 +43,8 @@ class Target < ISM::Software
                            "#{fileName}-qt#{majorVersion}"
                        end
 
-            makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{linkName}",
+            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+                        path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end
     end

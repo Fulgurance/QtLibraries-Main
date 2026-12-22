@@ -8,30 +8,30 @@ class Target < ISM::Software
     def configure
         super
 
-        runCmakeCommand(arguments:      "-B #{buildDirectoryPath}   \
+        runCmakeCommand(arguments:      "-B #{buildPath}   \
                                         -G Ninja",
-                        path:           mainWorkDirectoryPath)
+                        path:           sourcePath)
     end
 
     def build
         super
 
-        runCmakeCommand(arguments:      "--build #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath)
+        runCmakeCommand(arguments:      "--build #{buildPath}",
+                        path:           sourcePath)
     end
 
     def prepareInstallation
         super
 
-        runCmakeCommand(arguments:      "--install #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+        runCmakeCommand(arguments:      "--install #{buildPath}",
+                        path:           sourcePath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications")
+        createDirectory(path: "#{stagedPath}usr/share/pixmaps")
+        createDirectory(path: "#{stagedPath}usr/share/applications")
 
-        if option("Qdbusviewer")
-            copyFile("#{buildDirectoryPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/qdbusviewer-qt#{majorVersion}.png")
+        if option(name: "Qdbusviewer")
+            copyFile(path: "#{buildPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png",targetPath: "#{stagedPath}usr/share/pixmaps/qdbusviewer-qt#{majorVersion}.png")
             qdbusviewerData = <<-CODE
             [Desktop Entry]
             Name=Qt#{majorVersion} QDbusViewer
@@ -44,15 +44,15 @@ class Target < ISM::Software
             Type=Application
             Categories=Qt;Development;Debugger;
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/qdbusviewer-qt#{majorVersion}.desktop",qdbusviewerData)
+            writeFile(path: "#{stagedPath}usr/share/applications/qdbusviewer-qt#{majorVersion}.desktop",data: qdbusviewerData)
         else
-            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}/qdbusviewer")
+            deleteFile(path: "#{stagedPath}/usr/bin/qt#{majorVersion}/qdbusviewer")
         end
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin")
+        createDirectory(path: "#{stagedPath}/usr/bin")
 
-        directoryContent("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/qt#{majorVersion}").each do |filePath|
-            fileName = File.basename(filePath)
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+            fileName = pathBasename(path: filePath)
 
             if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
                 next
@@ -65,8 +65,8 @@ class Target < ISM::Software
                            "#{fileName}-qt#{majorVersion}"
                        end
 
-            makeLink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/#{linkName}",
+            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+                        path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end
     end
