@@ -3,30 +3,31 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr                                              \
-                                    --archdatadir=/usr/lib/qt#{majorVersion}                    \
-                                    --bindir=/usr/bin/qt#{majorVersion}                         \
-                                    --plugindir=/usr/lib/qt#{majorVersion}/plugins              \
-                                    --qmldir=/usr/lib/qt#{majorVersion}/qml                     \
-                                    --libexecdir=/usr/lib/qt#{majorVersion}/libexec             \
-                                    --importdir=/usr/lib/qt#{majorVersion}/imports              \
-                                    --headerdir=/usr/include/qt#{majorVersion}                  \
-                                    --datadir=/usr/share/qt#{majorVersion}                      \
-                                    --docdir=/usr/share/doc/qt#{majorVersion}                   \
-                                    --translationdir=/usr/share/qt#{majorVersion}/translations  \
-                                    --sysconfdir=/etc/xdg                           \
-                                    --confirm-license                               \
-                                    --opensource                                    \
-                                    #{option(name: "Dbus") ? "--dbus-linked" : ""}        \
-                                    #{option(name: "Openssl") ? "--openssl-linked" : ""}  \
-                                    #{option(name: "Harfbuzz") ? "-system-harfbuzz" : ""} \
-                                    #{option(name: "Sqlite") ? "-system-sqlite" : ""}     \
-                                    #{option(name: "Xcb") ? "-xcb" : ""}                  \
-                                    #{option(name: "Cups") ? "-cups" : ""}                \
-                                    --nomake=examples                               \
-                                    --no-rpath                                      \
-                                    --syslog",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                                              \
+                                 --archdatadir=/usr/lib/qt#{majorVersion}                    \
+                                 --bindir=/usr/bin/qt#{majorVersion}                         \
+                                 --plugindir=/usr/lib/qt#{majorVersion}/plugins              \
+                                 --qmldir=/usr/lib/qt#{majorVersion}/qml                     \
+                                 --libexecdir=/usr/lib/qt#{majorVersion}/libexec             \
+                                 --importdir=/usr/lib/qt#{majorVersion}/imports              \
+                                 --headerdir=/usr/include/qt#{majorVersion}                  \
+                                 --datadir=/usr/share/qt#{majorVersion}                      \
+                                 --docdir=/usr/share/doc/qt#{majorVersion}                   \
+                                 --translationdir=/usr/share/qt#{majorVersion}/translations  \
+                                 --sysconfdir=/etc/xdg                           \
+                                 --confirm-license                               \
+                                 --opensource                                    \
+                                 #{option(name: "Dbus") ? "--dbus-linked" : ""}        \
+                                 #{option(name: "Openssl") ? "--openssl-linked" : ""}  \
+                                 #{option(name: "Harfbuzz") ? "-system-harfbuzz" : ""} \
+                                 #{option(name: "Sqlite") ? "-system-sqlite" : ""}     \
+                                 #{option(name: "Xcb") ? "-xcb" : ""}                  \
+                                 #{option(name: "Cups") ? "-cups" : ""}                \
+                                 --nomake=examples                               \
+                                 --no-rpath                                      \
+                                 --syslog",
+                     path: buildPath)
     end
     
     def build

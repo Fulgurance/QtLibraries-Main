@@ -63,3 +63,13 @@ PROVIDEDENVIRONMENT
     operation: prepend
 MULTIPLEVERSIONS
     major
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --archdatadir=/usr/lib/qt${majorVersion} --bindir=/usr/bin/qt${majorVersion} --plugindir=/usr/lib/qt${majorVersion}/plugins --qmldir=/usr/lib/qt${majorVersion}/qml --libexecdir=/usr/lib/qt${majorVersion}/libexec --importdir=/usr/lib/qt${majorVersion}/imports --headerdir=/usr/include/qt${majorVersion} --datadir=/usr/share/qt${majorVersion} --docdir=/usr/share/doc/qt${majorVersion} --translationdir=/usr/share/qt${majorVersion}/translations --sysconfdir=/etc/xdg --confirm-license --opensource {{--dbus-linked|}} {{--openssl-linked|}} {{-system-harfbuzz|}} {{-system-sqlite|}} {{-xcb|}} {{-cups|}} --nomake=examples --no-rpath --syslog
+    phases: Configure
