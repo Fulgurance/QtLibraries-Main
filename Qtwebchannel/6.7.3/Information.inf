@@ -10,7 +10,5 @@ WEBSITE
     https://invent.kde.org/qt/qt/qtwebchannel
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
-MULTIPLEVERSIONS
-    major
+    @QtLibraries-Main:Qtbase[6]>=6.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.0.0

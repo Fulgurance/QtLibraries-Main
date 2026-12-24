@@ -9,7 +9,5 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qtspeech
 DEPENDENCIES
-    @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
-    @QtLibraries-Main:Qtmultimedia>=5.0.0 ~ <6.0.0
-MULTIPLEVERSIONS
-    major
+    @QtLibraries-Main:Qtbase[5]>=5.0.0
+    @QtLibraries-Main:Qtmultimedia[5]>=5.0.0

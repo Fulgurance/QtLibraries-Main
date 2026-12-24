@@ -10,7 +10,5 @@ WEBSITE
     https://invent.kde.org/qt/qt/qtquick3d
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-    @QtLibraries-Main:Qtquicktimeline>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtquicktimeline[6]>=6.0.0
     @GraphicsLibraries-Main:Assimp>=5.4.3
-MULTIPLEVERSIONS
-    major

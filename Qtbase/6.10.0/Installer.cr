@@ -11,15 +11,15 @@ class Target < ISM::Software
         runCmakeCommand(arguments:      "-B #{buildPath}                                           \
                                         -G Ninja                                                            \
                                         -DCMAKE_INSTALL_PREFIX=/usr                                         \
-                                        -DINSTALL_ARCHDATADIR=/usr/lib/qt#{majorVersion}                    \
-                                        -DINSTALL_BINDIR=/usr/bin/qt#{majorVersion}                         \
-                                        -DINSTALL_PLUGINSDIR=/usr/lib/qt#{majorVersion}/plugins             \
-                                        -DINSTALL_QMLDIR=/usr/lib/qt#{majorVersion}/qml                     \
-                                        -DINSTALL_LIBEXECDIR=/usr/lib/qt#{majorVersion}/libexec             \
-                                        -DINSTALL_INCLUDEDIR=/usr/include/qt#{majorVersion}                 \
-                                        -DINSTALL_DATADIR=/usr/share/qt#{majorVersion}                      \
-                                        -DINSTALL_DOCDIR=/usr/share/doc/qt#{majorVersion}                   \
-                                        -DINSTALL_TRANSLATIONSDIR=/usr/share/qt#{majorVersion}/translations \
+                                        -DINSTALL_ARCHDATADIR=/usr/lib/qt#{versionFamily}                    \
+                                        -DINSTALL_BINDIR=/usr/bin/qt#{versionFamily}                         \
+                                        -DINSTALL_PLUGINSDIR=/usr/lib/qt#{versionFamily}/plugins             \
+                                        -DINSTALL_QMLDIR=/usr/lib/qt#{versionFamily}/qml                     \
+                                        -DINSTALL_LIBEXECDIR=/usr/lib/qt#{versionFamily}/libexec             \
+                                        -DINSTALL_INCLUDEDIR=/usr/include/qt#{versionFamily}                 \
+                                        -DINSTALL_DATADIR=/usr/share/qt#{versionFamily}                      \
+                                        -DINSTALL_DOCDIR=/usr/share/doc/qt#{versionFamily}                   \
+                                        -DINSTALL_TRANSLATIONSDIR=/usr/share/qt#{versionFamily}/translations \
                                         -DINSTALL_SYSCONFDIR=/etc/xdg                                       \
                                         -DQT_UNITY_BUILD=ON                                                 \
                                         -DQT_FEATURE_relocatable=OFF                                        \
@@ -59,21 +59,21 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}/usr/bin")
 
-        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{versionFamily}").each do |filePath|
             fileName = pathBasename(path: filePath)
 
-            if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+            if fileName == "qmake#{versionFamily}" || fileName == "qtpaths#{versionFamily}"
                 next
             end
 
             linkName = case fileName
                        when "qmake", "qtpaths"
-                           "#{fileName}#{majorVersion}"
+                           "#{fileName}#{versionFamily}"
                        else
-                           "#{fileName}-qt#{majorVersion}"
+                           "#{fileName}-qt#{versionFamily}"
                        end
 
-            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+            createSymlink(   target: "/usr/bin/qt#{versionFamily}/#{fileName}",
                         path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end

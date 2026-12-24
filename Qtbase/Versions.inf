@@ -1,0 +1,17 @@
+MULTIPLEVERSIONS
+    Family
+VERSIONS
+    name: 5
+    releases:
+        5.0.0
+        5.15.16
+        5.15.18
+
+    name: 6
+    releases:
+        6.0.0
+        6.7.0
+        6.7.3
+        6.8.0
+        6.10.0
+        6.11.0

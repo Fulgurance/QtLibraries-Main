@@ -1,0 +1,12 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 6
+    releases:
+        6.0.0
+        6.7.3
+        6.10.0
+
+    name: 7
+    releases:
+        7.0.0

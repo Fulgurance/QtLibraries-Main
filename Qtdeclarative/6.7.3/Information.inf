@@ -11,5 +11,3 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @QtLibraries-Main:Qtshadertools>=6.0.0 ~ <7.0.0
-MULTIPLEVERSIONS
-    major

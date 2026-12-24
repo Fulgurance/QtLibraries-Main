@@ -56,18 +56,16 @@ OPTIONS
     description: Enable pcre2 support
     active: true
     dependencies:
-        @BaseLibraries-Main:Pcre2>=10.42.0
+        @BaseLibraries-Main:Pcre2>=10.42
 PROVIDEDENVIRONMENT
     name: QMAKE
-    value: /usr/bin/qt${majorVersion}/qmake
+    value: /usr/bin/qt${versionFamily}/qmake
     operation: set
 
     name: QT_BINDIR
-    value: /usr/bin/qt${majorVersion}
+    value: /usr/bin/qt${versionFamily}
     operation: set
 
     name: CMAKE_PROGRAM_PATH
-    value: /usr/bin/qt${majorVersion}
+    value: /usr/bin/qt${versionFamily}
     operation: prepend
-MULTIPLEVERSIONS
-    major

@@ -29,21 +29,21 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}/usr/bin")
 
-        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{versionFamily}").each do |filePath|
             fileName = pathBasename(path: filePath)
 
-            if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+            if fileName == "qmake#{versionFamily}" || fileName == "qtpaths#{versionFamily}"
                 next
             end
 
             linkName = case fileName
                        when "qmake", "qtpaths"
-                           "#{fileName}#{majorVersion}"
+                           "#{fileName}#{versionFamily}"
                        else
-                           "#{fileName}-qt#{majorVersion}"
+                           "#{fileName}-qt#{versionFamily}"
                        end
 
-            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+            createSymlink(   target: "/usr/bin/qt#{versionFamily}/#{fileName}",
                         path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end

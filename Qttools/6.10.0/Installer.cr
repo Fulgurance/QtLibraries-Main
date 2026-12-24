@@ -31,41 +31,41 @@ class Target < ISM::Software
         createDirectory(path: "#{stagedPath}usr/share/applications")
 
         if option(name: "Qdbusviewer")
-            copyFile(path: "#{buildPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png",targetPath: "#{stagedPath}usr/share/pixmaps/qdbusviewer-qt#{majorVersion}.png")
+            copyFile(path: "#{buildPath}/src/qdbus/qdbusviewer/images/qdbusviewer-128.png",targetPath: "#{stagedPath}usr/share/pixmaps/qdbusviewer-qt#{versionFamily}.png")
             qdbusviewerData = <<-CODE
             [Desktop Entry]
-            Name=Qt#{majorVersion} QDbusViewer
+            Name=Qt#{versionFamily} QDbusViewer
             GenericName=D-Bus Debugger
             Comment=Debug D-Bus applications
-            Exec=/usr/bin/qt#{majorVersion}/qdbusviewer
-            Icon=qdbusviewer-qt#{majorVersion}.png
+            Exec=/usr/bin/qt#{versionFamily}/qdbusviewer
+            Icon=qdbusviewer-qt#{versionFamily}.png
             Terminal=false
             Encoding=UTF-8
             Type=Application
             Categories=Qt;Development;Debugger;
             CODE
-            writeFile(path: "#{stagedPath}usr/share/applications/qdbusviewer-qt#{majorVersion}.desktop",data: qdbusviewerData)
+            writeFile(path: "#{stagedPath}usr/share/applications/qdbusviewer-qt#{versionFamily}.desktop",data: qdbusviewerData)
         else
-            deleteFile(path: "#{stagedPath}/usr/bin/qt#{majorVersion}/qdbusviewer")
+            deleteFile(path: "#{stagedPath}/usr/bin/qt#{versionFamily}/qdbusviewer")
         end
 
         createDirectory(path: "#{stagedPath}/usr/bin")
 
-        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{versionFamily}").each do |filePath|
             fileName = pathBasename(path: filePath)
 
-            if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+            if fileName == "qmake#{versionFamily}" || fileName == "qtpaths#{versionFamily}"
                 next
             end
 
             linkName = case fileName
                        when "qmake", "qtpaths"
-                           "#{fileName}#{majorVersion}"
+                           "#{fileName}#{versionFamily}"
                        else
-                           "#{fileName}-qt#{majorVersion}"
+                           "#{fileName}-qt#{versionFamily}"
                        end
 
-            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+            createSymlink(   target: "/usr/bin/qt#{versionFamily}/#{fileName}",
                         path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end

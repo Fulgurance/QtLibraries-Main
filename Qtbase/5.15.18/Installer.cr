@@ -5,16 +5,16 @@ class Target < ISM::Software
 
         runLocalTool(name: "Configure",
                      arguments: "--prefix=/usr                                              \
-                                 --archdatadir=/usr/lib/qt#{majorVersion}                    \
-                                 --bindir=/usr/bin/qt#{majorVersion}                         \
-                                 --plugindir=/usr/lib/qt#{majorVersion}/plugins              \
-                                 --qmldir=/usr/lib/qt#{majorVersion}/qml                     \
-                                 --libexecdir=/usr/lib/qt#{majorVersion}/libexec             \
-                                 --importdir=/usr/lib/qt#{majorVersion}/imports              \
-                                 --headerdir=/usr/include/qt#{majorVersion}                  \
-                                 --datadir=/usr/share/qt#{majorVersion}                      \
-                                 --docdir=/usr/share/doc/qt#{majorVersion}                   \
-                                 --translationdir=/usr/share/qt#{majorVersion}/translations  \
+                                 --archdatadir=/usr/lib/qt#{versionFamily}                    \
+                                 --bindir=/usr/bin/qt#{versionFamily}                         \
+                                 --plugindir=/usr/lib/qt#{versionFamily}/plugins              \
+                                 --qmldir=/usr/lib/qt#{versionFamily}/qml                     \
+                                 --libexecdir=/usr/lib/qt#{versionFamily}/libexec             \
+                                 --importdir=/usr/lib/qt#{versionFamily}/imports              \
+                                 --headerdir=/usr/include/qt#{versionFamily}                  \
+                                 --datadir=/usr/share/qt#{versionFamily}                      \
+                                 --docdir=/usr/share/doc/qt#{versionFamily}                   \
+                                 --translationdir=/usr/share/qt#{versionFamily}/translations  \
                                  --sysconfdir=/etc/xdg                           \
                                  --confirm-license                               \
                                  --opensource                                    \
@@ -44,21 +44,21 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}/usr/bin")
 
-        dirContent(path: "#{stagedPath}/usr/bin/qt#{majorVersion}").each do |filePath|
+        dirContent(path: "#{stagedPath}/usr/bin/qt#{versionFamily}").each do |filePath|
             fileName = pathBasename(path: filePath)
 
-            if fileName == "qmake#{majorVersion}" || fileName == "qtpaths#{majorVersion}"
+            if fileName == "qmake#{versionFamily}" || fileName == "qtpaths#{versionFamily}"
                 next
             end
 
             linkName = case fileName
                        when "qmake", "qtpaths"
-                           "#{fileName}#{majorVersion}"
+                           "#{fileName}#{versionFamily}"
                        else
-                           "#{fileName}-qt#{majorVersion}"
+                           "#{fileName}-qt#{versionFamily}"
                        end
 
-            createSymlink(   target: "/usr/bin/qt#{majorVersion}/#{fileName}",
+            createSymlink(   target: "/usr/bin/qt#{versionFamily}/#{fileName}",
                         path:   "#{stagedPath}/usr/bin/#{linkName}",
                         type:   :symbolicLink)
         end

@@ -1,0 +1,12 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 5
+    releases:
+        5.0.0
+        5.15.16
+        5.15.18
+
+    name: 6
+    releases:
+        6.0.0
