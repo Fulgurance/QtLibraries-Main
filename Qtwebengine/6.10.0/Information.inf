@@ -11,5 +11,5 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @QtLibraries-Main:Qtbase[6]>=6.0.0
-    @PythonLibraries-Main:Html5lib>=1.1.0
+    @PythonLibraries-Main:Html5lib>=1.1
     @Utilities-Main:Cups>=2.4.6

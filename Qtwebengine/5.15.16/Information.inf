@@ -10,5 +10,5 @@ WEBSITE
     https://invent.kde.org/qt/qt/qtwebengine
 DEPENDENCIES
     @QtLibraries-Main:Qtbase[5]>=5.0.0
-    @PythonLibraries-Main:Html5lib>=1.1.0
+    @PythonLibraries-Main:Html5lib>=1.1
     @Utilities-Main:Cups>=2.4.6
