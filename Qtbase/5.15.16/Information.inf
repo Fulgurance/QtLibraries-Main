@@ -10,17 +10,28 @@ WEBSITE
     https://invent.kde.org/qt/qt/qtbase
 DEPENDENCIES
     @GraphicsLibraries-Main:Mesa>=23.1.6
+BUILDDEPENDENCIES
+    @GraphicsLibraries-Main:Mesa>=23.1.6
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Harfbuzz
     description: Enable harfbuzz support
     active: true
     dependencies:
         @GraphicsLibraries-Main:Harfbuzz>=8.1.1
+    buildDependencies:
+        @GraphicsLibraries-Main:Harfbuzz>=8.1.1
 
     name: Sqlite
     description: Enable sqlite support
     active: true
     dependencies:
+        @DatabaseLibraries-Main:Sqlite>=3.42.0
+    buildDependencies:
         @DatabaseLibraries-Main:Sqlite>=3.42.0
 
     name: Xcb
@@ -32,11 +43,19 @@ OPTIONS
         @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
         @XorgBase-Main:Xcb-Util-Renderutil>=0.3.10
         @XorgBase-Main:Xcb-Util-Wm>=0.4.2
+    buildDependencies:
+        @XorgBase-Main:Libxkbcommon>=1.5.0(Libxcb)
+        @XorgBase-Main:Xcb-Util-Image>=0.4.1
+        @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
+        @XorgBase-Main:Xcb-Util-Renderutil>=0.3.10
+        @XorgBase-Main:Xcb-Util-Wm>=0.4.2
 
     name: Dbus
     description: Enable dbus support
     active: true
     dependencies:
+        @Utilities-Main:Dbus>=1.14.8
+    buildDependencies:
         @Utilities-Main:Dbus>=1.14.8
 
     name: Openssl
@@ -44,10 +63,14 @@ OPTIONS
     active: true
     dependencies:
         @SecuritySoftwares-Main:Openssl>=3.1.2
+    buildDependencies:
+        @SecuritySoftwares-Main:Openssl>=3.1.2
 
     name: Cups
     description: Enable cups support
     dependencies:
+        @Utilities-Main:Cups>=2.4.6
+    buildDependencies:
         @Utilities-Main:Cups>=2.4.6
 PROVIDEDENVIRONMENT
     name: QMAKE

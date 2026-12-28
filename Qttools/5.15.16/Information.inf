@@ -11,6 +11,14 @@ WEBSITE
 DEPENDENCIES
     @QtLibraries-Main:Qtbase[5]>=5.0.0
     @ProgrammingLanguages-Main:Llvm>=16.0.5(Clang)
+BUILDDEPENDENCIES
+    @QtLibraries-Main:Qtbase[5]>=5.0.0
+    @ProgrammingLanguages-Main:Llvm>=16.0.5(Clang)
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Assistant
     description: Enable assistant support

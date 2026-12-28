@@ -9,9 +9,15 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/qt/qt/qttools
 DEPENDENCIES
+    @QtLibraries-Main:Qtbase[6]>=6.0.0
+    @ProgrammingLanguages-Main:Llvm>=18.1.8(Clang)
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @QtLibraries-Main:Qtbase[6]>=6.0.0
     @ProgrammingLanguages-Main:Llvm>=18.1.8(Clang)
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Assistant
     description: Enable assistant support
