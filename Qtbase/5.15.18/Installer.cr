@@ -27,20 +27,20 @@ class Target < ISM::Software
                                  --nomake=examples                               \
                                  --no-rpath                                      \
                                  --syslog",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
     
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "INSTALL_ROOT=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         createDirectory(path: "#{stagedPath}/usr/bin")
 

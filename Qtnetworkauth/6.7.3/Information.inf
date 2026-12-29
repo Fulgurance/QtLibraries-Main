@@ -12,11 +12,7 @@ DEPENDENCIES
     @QtLibraries-Main:Qtbase[6]>=6.0.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-
     @QtLibraries-Main:Qtbase[6]>=6.0.0
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make

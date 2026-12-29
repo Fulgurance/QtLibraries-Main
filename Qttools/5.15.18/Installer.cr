@@ -1,14 +1,9 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
-        runQmakeCommand(arguments:  "..",
+        runQmakeCommand(arguments:  "#{sourcePath}",
                         path:       buildPath,
                         environment:    {"LLVM_INSTALL_DIR" => "#{get(variable: "LLVM_DIR")}"})
     end
