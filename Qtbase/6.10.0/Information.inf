@@ -93,3 +93,5 @@ PROVIDEDENVIRONMENT
     name: CMAKE_PROGRAM_PATH
     value: /usr/bin/qt${versionFamily}
     operation: prepend
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd

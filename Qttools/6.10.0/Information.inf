@@ -21,3 +21,5 @@ BUILDDEPENDENCIES
 OPTIONS
     name: Qdbusviewer
     description: Enable assistant support
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

@@ -94,3 +94,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --archdatadir=/usr/lib/qt${versionFamily} --bindir=/usr/bin/qt${versionFamily} --plugindir=/usr/lib/qt${versionFamily}/plugins --qmldir=/usr/lib/qt${versionFamily}/qml --libexecdir=/usr/lib/qt${versionFamily}/libexec --importdir=/usr/lib/qt${versionFamily}/imports --headerdir=/usr/include/qt${versionFamily} --datadir=/usr/share/qt${versionFamily} --docdir=/usr/share/doc/qt${versionFamily} --translationdir=/usr/share/qt${versionFamily}/translations --sysconfdir=/etc/xdg --confirm-license --opensource {{--dbus-linked|}} {{--openssl-linked|}} {{-system-harfbuzz|}} {{-system-sqlite|}} {{-xcb|}} {{-cups|}} --nomake=examples --no-rpath --syslog
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd
